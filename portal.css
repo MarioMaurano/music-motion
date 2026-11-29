@@ -7,7 +7,7 @@
 footer{border-top:1px solid var(--border);background:var(--panel);padding:34px 26px 40px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;margin-top:40px}
 footer p{font-size:var(--fs-sm);margin:2px 0}
 footer .foot-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:8px}
-footer .foot-links a{font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;text-transform:uppercase;color:var(--textm)}
+footer .foot-links a{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;text-transform:uppercase;color:var(--textm)}
 footer .foot-links a:hover{color:var(--gold)}
 
 /* hero del portal: marca grande */
@@ -19,17 +19,17 @@ footer .foot-links a:hover{color:var(--gold)}
 .hero-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 
 /* botón principal (relleno) y secundario (contorno) — mismo trazo que .btn-launch */
-.btn-main{display:inline-flex;align-items:center;gap:8px;font-family:var(--ff-mono);font-size:.8rem;letter-spacing:1px;padding:10px 18px;border:1px solid var(--gold);border-radius:var(--rad);color:#0a0a10;background:var(--gold);font-weight:500;transition:all .15s}
+.btn-main{display:inline-flex;align-items:center;gap:8px;font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;padding:10px 18px;border:1px solid var(--gold);border-radius:var(--rad);color:#0a0a10;background:var(--gold);font-weight:500;transition:all .15s}
 .btn-main:hover{filter:brightness(1.08)}
 [data-theme="clear"] .btn-main{color:#f6efda}
 
 /* tarjetas de producto: la .app de la suite + estado + pie de tarjeta */
 .prod{display:flex;flex-direction:column}
-.prod .status{font-family:var(--ff-mono);font-size:.66rem;letter-spacing:1px;text-transform:uppercase;color:var(--textd);margin-top:4px}
+.prod .status{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;text-transform:uppercase;color:var(--textd);margin-top:4px}
 .prod .status b{color:var(--teal);font-weight:500}
 .prod .status b.soon{color:var(--violet)}
 .prod .apps-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.prod .apps-list span,.prod .apps-list a{font-family:var(--ff-mono);font-size:.68rem;letter-spacing:.5px;padding:3px 8px;border:1px solid var(--border);border-radius:20px;color:var(--textm)}
+.prod .apps-list span,.prod .apps-list a{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:.5px;padding:3px 8px;border:1px solid var(--border);border-radius:20px;color:var(--textm)}
 /* 2026-10-16 (Mario): los nombres de las apps llevan a la página de cada una */
 .prod .apps-list a{text-decoration:none;transition:color .15s,border-color .15s,background .15s}
 .prod .apps-list a:hover,.prod .apps-list a:focus-visible{color:var(--c,var(--gold));border-color:var(--c,var(--gold));outline:none}
@@ -38,13 +38,13 @@ footer .foot-links a:hover{color:var(--gold)}
 /* bloques de idea (presentación) */
 .ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:26px}
 .idea{background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);padding:18px 20px}
-.idea .tag{font-family:var(--ff-mono);font-size:.72rem;letter-spacing:2px;text-transform:uppercase;color:var(--violet);font-weight:500}
+.idea .tag{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:2px;text-transform:uppercase;color:var(--violet);font-weight:500}
 .idea h3{margin:6px 0 8px;font-size:1.1rem;color:var(--text)}
 .idea p{font-size:var(--fs-sm);margin:0}
 
 /* lista de requisitos / condiciones */
 .plain{list-style:none;margin-top:10px}
-.plain li{font-size:var(--fs-sm);color:var(--textm);padding:4px 0 4px 15px;position:relative}
+.plain li{font-size:var(--fs-sm);color:var(--text);padding:4px 0 4px 15px;position:relative}
 .plain li::before{content:"";position:absolute;left:2px;top:12px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
 
 /* fila producto en descargas */
@@ -71,14 +71,14 @@ footer .foot-links a:hover{color:var(--gold)}
   align-items:center;justify-content:center;font-family:var(--ff-display);
   font-weight:800;font-size:1.5rem;letter-spacing:2px;color:var(--textd)}
 .ficha .datos{flex:1;min-width:0}
-.ficha .cargo{font-family:var(--ff-mono);font-size:.7rem;letter-spacing:2px;
+.ficha .cargo{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:2px;
   text-transform:uppercase;color:var(--gold);font-weight:500}
 .ficha h3{font-family:var(--ff-display);font-size:1.3rem;font-weight:700;
   color:var(--text);margin:5px 0 12px;line-height:1.2}
 .ficha dl{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:0;font-size:var(--fs-sm)}
-.ficha dt{font-family:var(--ff-mono);font-size:.66rem;letter-spacing:1.5px;
+.ficha dt{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1.5px;
   text-transform:uppercase;color:var(--textd);padding-top:3px;white-space:nowrap}
-.ficha dd{margin:0;color:var(--textm)}
+.ficha dd{margin:0;color:var(--text)}
 .ficha dd a{color:var(--gold)}
 .ficha .pend{color:var(--textd);font-style:italic}
 @media (max-width:620px){.ficha{flex-direction:column;gap:16px}
@@ -93,7 +93,7 @@ footer .foot-links a:hover{color:var(--gold)}
   padding:20px 22px;margin-top:22px;max-width:680px}
 .formam .campos{display:grid;grid-template-columns:1fr 1fr;gap:13px 16px}
 .formam label{display:flex;flex-direction:column;gap:5px;font-family:var(--ff-mono);
-  font-size:.66rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--textd)}
+  font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--textd)}
 .formam label.ancho{grid-column:1/-1}
 .formam input,.formam textarea{font-family:var(--ff-text);font-size:var(--fs-sm);
   color:var(--text);background:var(--bg);border:1px solid var(--border);
@@ -102,9 +102,9 @@ footer .foot-links a:hover{color:var(--gold)}
 .formam textarea{min-height:110px;resize:vertical;line-height:1.5}
 .formam .trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .formam .pie{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:16px}
-.formam .nota{font-size:.72rem;color:var(--textd);margin:0;max-width:none}
+.formam .nota{font-size:.82rem;color:var(--textm);margin:0;max-width:none}
 .formam button[type=submit]{display:inline-flex;align-items:center;gap:8px;
-  font-family:var(--ff-mono);font-size:.8rem;letter-spacing:1px;padding:10px 20px;
+  font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;padding:10px 20px;
   border:1px solid var(--gold);border-radius:var(--rad);color:#0a0a10;
   background:var(--gold);font-weight:500;cursor:pointer;transition:all .15s}
 .formam button[type=submit]:hover{filter:brightness(1.08)}
@@ -122,7 +122,7 @@ footer .foot-links a:hover{color:var(--gold)}
 
 /* tarjeta-enlace del indice de contactos: la .vent-item del sitio, pero clicable entera */
 a.vent-item{display:block;color:inherit}
-a.vent-item .flecha{display:block;margin-top:10px;font-family:var(--ff-mono);font-size:.72rem;
+a.vent-item .flecha{display:block;margin-top:10px;font-family:var(--ff-mono);font-size:.82rem;
   letter-spacing:1px;text-transform:uppercase;color:var(--gold)}
 a.vent-item:hover .flecha{text-decoration:underline}
 
@@ -135,7 +135,9 @@ a.vent-item:hover .flecha{text-decoration:underline}
 .mmc:hover .mmc-nav{opacity:1}
 .mmc-prev{left:8px}
 .mmc-next{right:8px}
-.mmc-cap{position:absolute;left:0;right:0;bottom:0;padding:8px 10px 6px;font-family:var(--ff-mono);font-size:.7rem;letter-spacing:1px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.mmc-cap{position:absolute;left:0;right:0;bottom:0;padding:8px 10px 6px;font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
 .mmc-dots{display:flex;gap:6px;justify-content:center;margin-top:8px}
 .mmc-dot{width:8px;height:8px;border-radius:50%;border:1px solid var(--border);background:transparent;padding:0;cursor:pointer;transition:all .15s}
 .mmc-dot.on{background:var(--gold);border-color:var(--gold)}
+
+/* 2026-11-29 (Mario): ningún texto por debajo de .82rem; texto de lectura con la tinta principal. Ver site.css. */
