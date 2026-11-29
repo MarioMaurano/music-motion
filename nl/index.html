@@ -310,6 +310,44 @@
     </div>
 
   </div>
+
+  <!-- 2026-11-29 (Mario: «para las licencias personales deberíamos hacerlo en productos? con la misma filosofía de Duarte»):
+       primero lo que la persona hace con la suite, después cuánto cuesta; precios los publicados (FAQ · Qué es Music Motion · Salieri). -->
+  <style>
+    #productos .historia{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:16px}
+    #productos .hist{margin:0;background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column}
+    #productos .hist img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:left top}
+    #productos .hist figcaption{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;color:var(--text)}
+    #productos .hist figcaption b{font-family:var(--ff-display);font-size:1.1rem}
+    #productos .precios{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:14px}
+    #productos .precio{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--c);border-radius:0 0 var(--rad) var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:6px;color:var(--text)}
+    #productos .precio .cifra{font-family:var(--ff-display);font-size:1.6rem;line-height:1.15;color:var(--c)}
+    #productos h3.sec{font-family:var(--ff-display);font-size:1.35rem;margin:46px 0 4px}
+    #productos p{max-width:none}
+  </style>
+  <h3 class="sec" id="que-haces"><span class="tr">Wat je met de suite doet</span></h3>
+  <div class="historia">
+    <figure class="hist"><img src="../media/keyboard.webp" alt="" loading="lazy">
+      <figcaption><b><span class="tr">Je speelt</span></b><span class="tr">Met het toetsenbord van de computer of met de muis. Re♯ en Mi♭ zijn twee verschillende noten.</span></figcaption></figure>
+    <figure class="hist"><img src="../media/score.webp" alt="" loading="lazy">
+      <figcaption><b><span class="tr">Je schrijft je muziek</span></b><span class="tr">In de Score, noot per noot, of door ze op het klavier te spelen.</span></figcaption></figure>
+    <figure class="hist"><img src="../media/console.webp" alt="" loading="lazy">
+      <figcaption><b><span class="tr">Je hoort ze zuiver</span></b><span class="tr">Meer dan zestig pythagorische instrumenten, met hun mengtafel.</span></figcaption></figure>
+    <figure class="hist"><img src="../media/score-hoja.webp" alt="" loading="lazy">
+      <figcaption><b><span class="tr">Je drukt ze af of deelt ze</span></b><span class="tr">Op papier, als pdf of als .mmf-bestand.</span></figcaption></figure>
+  </div>
+
+  <h3 class="sec" id="cuanto-cuesta"><span class="tr">Wat het kost</span></h3>
+  <p class="lead"><span class="tr"><b>Partituren bekijken en schrijven is gratis. Om ze te horen, kies je een optie.</b></span></p>
+  <div class="precios">
+    <div class="precio" style="--c:var(--teal)"><b class="cifra"><span class="tr">Gratis</span></b><b><span class="tr">7 dagen cadeau</span></b><span class="tr">De eerste keer dat je je aanmeldt met je e-mail, om alles te proberen.</span></div>
+    <div class="precio" style="--c:var(--gold)"><b class="cifra"><span class="tr">€ 10</span></b><b><span class="tr">100 gebruiksdagen</span></b><span class="tr">Voor wie ze af en toe gebruikt: elke dag dat je ze opent, telt als één. De dagen vervallen niet.</span></div>
+    <div class="precio" style="--c:var(--gold)"><b class="cifra"><span class="tr">€ 29</span></b><b><span class="tr">Een volledig jaar</span></b><span class="tr">Voor wie elke dag studeert of lesgeeft.</span></div>
+  </div>
+  <div class="launch">
+    <a class="btn-launch" href="suite/index.html" data-local="../website/index.html"><span class="tr">▶ Naar de suite</span></a>
+  </div>
+  <p><span class="tr">Is het voor een school? → <a href="colegios.html"><b>Licenties voor de hele school</b></a></span></p>
 </section>
 
 <!-- ───────────── DESCARGAS ───────────── -->
@@ -336,8 +374,7 @@
     <a href="../faq.html?lang=nl"><span class="tr">FAQ</span></a>
     <a href="contacto.html"><span class="tr">Contact</span></a>
   </div>
-  <span class="foot-rights">© 2001–2026 Music Motion · <span class="tr">m Δ° m, Music Motion ScoreSuite® en Cosmic Keyboard® zijn geregistreerde merken (BOIP 1544147 · 1558210 · 1558216) · alle rechten voorbehouden</span></span>
-  <span class="foot-legal">Mario Maurano Junior · Emiel Vanderveldestraat 132, 2830 Willebroek, <span class="tr">België · Ondernemingsnummer / btw: BE 1042.920.442</span></span><!-- 2026-10-10 (Mario): datos legales de la eenmanszaak (KBO activo e IVA desde 01-10-2026) -->
+  <span class="foot-rights">© 2001–2026 Music Motion · <a href="contacto.html#marcas"><span class="tr">Gedeponeerde merken</span></a> · <a href="contacto.html#aviso-legal"><span class="tr">Juridische informatie</span></a></span><!-- 2026-10-10 (Mario): datos legales de la eenmanszaak (KBO activo e IVA desde 01-10-2026) -->
 </footer>
 
 <script src="../mm-theme.js"></script>

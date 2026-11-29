@@ -310,6 +310,44 @@
     </div>
 
   </div>
+
+  <!-- 2026-11-29 (Mario: «para las licencias personales deberíamos hacerlo en productos? con la misma filosofía de Duarte»):
+       primero lo que la persona hace con la suite, después cuánto cuesta; precios los publicados (FAQ · Qué es Music Motion · Salieri). -->
+  <style>
+    #productos .historia{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:16px}
+    #productos .hist{margin:0;background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column}
+    #productos .hist img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:left top}
+    #productos .hist figcaption{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;color:var(--text)}
+    #productos .hist figcaption b{font-family:var(--ff-display);font-size:1.1rem}
+    #productos .precios{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:14px}
+    #productos .precio{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--c);border-radius:0 0 var(--rad) var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:6px;color:var(--text)}
+    #productos .precio .cifra{font-family:var(--ff-display);font-size:1.6rem;line-height:1.15;color:var(--c)}
+    #productos h3.sec{font-family:var(--ff-display);font-size:1.35rem;margin:46px 0 4px}
+    #productos p{max-width:none}
+  </style>
+  <h3 class="sec" id="que-haces"><span class="es">Qué haces con la suite</span><span class="en">What you do with the suite</span></h3>
+  <div class="historia">
+    <figure class="hist"><img src="media/keyboard.webp" alt="" loading="lazy">
+      <figcaption><b><span class="es">Tocas</span><span class="en">You play</span></b><span class="es">Con el teclado de la computadora o con el ratón. Re♯ y Mi♭ son dos notas distintas.</span><span class="en">With the computer keyboard or the mouse. D♯ and E♭ are two different notes.</span></figcaption></figure>
+    <figure class="hist"><img src="media/score.webp" alt="" loading="lazy">
+      <figcaption><b><span class="es">Escribes tu música</span><span class="en">You write your music</span></b><span class="es">En el Score, nota por nota, o tocándola en el teclado.</span><span class="en">In the Score, note by note, or by playing it on the keyboard.</span></figcaption></figure>
+    <figure class="hist"><img src="media/console.webp" alt="" loading="lazy">
+      <figcaption><b><span class="es">La oyes afinada</span><span class="en">You hear it in tune</span></b><span class="es">Más de sesenta instrumentos pitagóricos, con su consola de mezcla.</span><span class="en">More than sixty Pythagorean instruments, with their mixing desk.</span></figcaption></figure>
+    <figure class="hist"><img src="media/score-hoja.webp" alt="" loading="lazy">
+      <figcaption><b><span class="es">La imprimes o la compartes</span><span class="en">You print it or share it</span></b><span class="es">En papel, en PDF o como archivo .mmf.</span><span class="en">On paper, as a PDF or as an .mmf file.</span></figcaption></figure>
+  </div>
+
+  <h3 class="sec" id="cuanto-cuesta"><span class="es">Cuánto cuesta</span><span class="en">What it costs</span></h3>
+  <p class="lead"><span class="es"><b>Ver y escribir partituras es gratis. Para oírlas, elige una opción.</b></span><span class="en"><b>Viewing and writing scores is free. To hear them, choose an option.</b></span></p>
+  <div class="precios">
+    <div class="precio" style="--c:var(--teal)"><b class="cifra"><span class="es">Gratis</span><span class="en">Free</span></b><b><span class="es">7 días de regalo</span><span class="en">7 days on the house</span></b><span class="es">Al entrar por primera vez con tu correo, para probarlo todo.</span><span class="en">The first time you sign in with your email, to try everything.</span></div>
+    <div class="precio" style="--c:var(--gold)"><b class="cifra"><span class="es">10 €</span><span class="en">€10</span></b><b><span class="es">100 días de uso</span><span class="en">100 days of use</span></b><span class="es">Para quien la usa de vez en cuando: cada día que la abres cuenta como uno. Los días no vencen.</span><span class="en">For occasional use: each day you open it counts as one. The days do not expire.</span></div>
+    <div class="precio" style="--c:var(--gold)"><b class="cifra"><span class="es">29 €</span><span class="en">€29</span></b><b><span class="es">Un año completo</span><span class="en">A full year</span></b><span class="es">Para quien estudia o enseña todos los días.</span><span class="en">For those who study or teach every day.</span></div>
+  </div>
+  <div class="launch">
+    <a class="btn-launch" href="suite/index.html" data-local="../website/index.html"><span class="es">▶ Entrar a la suite</span><span class="en">▶ Enter the suite</span></a>
+  </div>
+  <p><span class="es">¿Es para un colegio? → <a href="colegios.html"><b>Licencias para toda la escuela</b></a></span><span class="en">Is it for a school? → <a href="colegios.html"><b>Licences for the whole school</b></a></span></p>
 </section>
 
 <!-- ───────────── DESCARGAS ───────────── -->
@@ -336,8 +374,7 @@
     <a href="faq.html"><span class="es">Preguntas</span><span class="en">FAQ</span></a>
     <a href="contacto.html"><span class="es">Contacto</span><span class="en">Contact</span></a>
   </div>
-  <span class="foot-rights">© 2001–2026 Music Motion · <span class="es">m Δ° m, Music Motion ScoreSuite® y Cosmic Keyboard® son marcas registradas (BOIP 1544147 · 1558210 · 1558216) · todos los derechos reservados</span><span class="en">m Δ° m, Music Motion ScoreSuite® and Cosmic Keyboard® are registered trademarks (BOIP 1544147 · 1558210 · 1558216) · all rights reserved</span></span>
-  <span class="foot-legal">Mario Maurano Junior · Emiel Vanderveldestraat 132, 2830 Willebroek, <span class="es">Bélgica · Nº de empresa / IVA: BE 1042.920.442</span><span class="en">Belgium · Company no. / VAT: BE 1042.920.442</span></span><!-- 2026-10-10 (Mario): datos legales de la eenmanszaak (KBO activo e IVA desde 01-10-2026) -->
+  <span class="foot-rights">© 2001–2026 Music Motion · <a href="contacto.html#marcas"><span class="es">Marcas registradas</span><span class="en">Trademarks</span></a> · <a href="contacto.html#aviso-legal"><span class="es">Aviso legal</span><span class="en">Legal notice</span></a></span><!-- 2026-10-10 (Mario): datos legales de la eenmanszaak (KBO activo e IVA desde 01-10-2026) -->
 </footer>
 
 <script src="mm-theme.js"></script>

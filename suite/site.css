@@ -189,7 +189,7 @@ p{color:var(--textm);margin:10px 0;max-width:68ch}
    La barra fina de las apps, traida al sitio: una sola linea, fondo panel,
    filo arriba. Reemplaza el pie alto de tres o cuatro parrafos. */
 footer.foot-bar{display:flex;flex-direction:row;align-items:center;justify-content:space-between;
-  flex-wrap:wrap;gap:6px 20px;padding:9px 26px;background:var(--panel);
+  flex-wrap:wrap;gap:8px 20px;padding:14px 26px 12px;background:var(--panel);
   border-top:1px solid var(--border);margin-top:40px}
 footer.foot-bar .foot-brand{display:inline-flex;align-items:center;gap:7px;color:var(--text);text-decoration:none}
 footer.foot-bar .foot-brand b{font-family:var(--ff-display);font-weight:700;font-size:.82rem;
@@ -197,11 +197,16 @@ footer.foot-bar .foot-brand b{font-family:var(--ff-display);font-weight:700;font
 footer.foot-bar .brand-logo-img{height:17px}
 footer.foot-bar .foot-id{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;color:var(--textm)}
 footer.foot-bar .foot-links{display:flex;gap:14px;flex-wrap:wrap;margin:0}
-footer.foot-bar .foot-links a{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;
-  text-transform:uppercase;color:var(--textm)}
+footer.foot-bar .foot-links a{font-family:var(--ff-text);font-size:.92rem;letter-spacing:0;
+  text-transform:none;color:var(--textm)}
 footer.foot-bar .foot-links a:hover{color:var(--gold)}
 footer.foot-bar .foot-legal{flex:1 1 100%;font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;color:var(--textd)} /* 2026-10-10 (Mario): datos legales KBO/IVA, renglon propio, mismo tamano que el (c) */
-footer.foot-bar .foot-rights{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;color:var(--textd)}
+footer.foot-bar .foot-rights{flex:1 1 100%;font-family:var(--ff-text);font-size:.82rem;letter-spacing:0;color:var(--textd);
+  border-top:1px solid var(--line);padding-top:8px;margin-top:2px}
+footer.foot-bar .foot-rights a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+footer.foot-bar .foot-rights a:hover{color:var(--gold)}
+/* 2026-11-29 (Mario: «el footer no se ve muy profesional»): enlaces en letra normal, y abajo una sola línea —
+   © · Marcas registradas · Aviso legal—; los datos de la empresa y las marcas viven en Contacto (#aviso-legal, #marcas). */
 @media (max-width:640px){footer.foot-bar{padding:10px 18px}}
 
 /* ── pantallas angostas (2026-09-30, Mario: «estas páginas se deben ver bien en tablet o phone») ──

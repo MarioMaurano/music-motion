@@ -83,43 +83,123 @@
     #colegios h3.sec{font-family:var(--ff-display);font-size:1.35rem;margin:46px 0 4px}
     #colegios .ideas .idea .tag{color:var(--teal)}
   </style>
-  <div class="eyebrow"><span class="es">Para instituciones</span><span class="en">For institutions</span></div>
-  <h2><span class="es">Colegios y conservatorios</span><span class="en">Schools and conservatories</span></h2>
-  <p class="lead"><span class="es"><b>Música en el aula, con una licencia por año para todo el colegio.</b></span><span class="en"><b>Music in the classroom, with one licence per year for the whole school.</b></span></p>
+  <!-- 2026-11-29 (Mario: «sale cuánto vale… la parte lúdica no está presente o está escondida; debería ser al contrario: primero
+       qué ofrecemos, imágenes de la Gramatiquilla»): la página cuenta primero la historia de una clase con las ilustraciones de la
+       Gramatiquilla (Mario: «las imágenes están bien así»); el precio va después, con la tabla en un desplegable. Antes:
+       _HISTORY/sitio-letra-2026-11-29/colegios-antes-historia.html -->
+  <style>
+    .historia{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:22px}
+    .hist{margin:0;background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column}
+    .hist img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+    .hist figcaption{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;color:var(--text)}
+    .hist figcaption b{font-family:var(--ff-display);font-size:1.15rem;line-height:1.3}
+    .hist-go{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;color:var(--c,var(--teal));margin-top:4px}
+    .cuadernos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:18px}
+    .cuaderno{display:flex;gap:16px;align-items:flex-start}
+    .cuaderno img{width:140px;flex:none;border-radius:4px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+    .cuaderno h4{margin:0 0 6px;font-family:var(--ff-display);font-size:1.15rem}
+    .cuaderno p{margin:0 0 8px}
+    .recibes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+    .recibe{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--teal);border-radius:0 0 var(--rad) var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:6px;color:var(--text)}
+    .recibe .num{width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-weight:700}
+    .recibe b{font-family:var(--ff-display);font-size:1.1rem}
+    #colegios p,#colegios .lead,#colegios h1,#colegios h2{max-width:none}   /* 2026-11-29 (Mario): el texto ocupa el mismo ancho que las imágenes */
+    .maquinas{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:14px}
+    .maquina{display:flex;flex-direction:column;gap:8px;text-decoration:none;font-family:var(--ff-mono);font-size:.9rem;letter-spacing:1px;color:var(--c,var(--teal))}
+    .maquina img{display:block;width:100%;aspect-ratio:1093/644;object-fit:cover;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 2px 12px rgba(0,0,0,.18);transition:transform .15s}
+    .maquina:hover img{transform:translateY(-2px)}
+    details.precios{margin-top:16px}
+    details.precios>summary{cursor:pointer;font-family:var(--ff-mono);font-size:.9rem;letter-spacing:1px;color:var(--gold);padding:8px 0}
+  </style>
+  <div class="eyebrow"><span class="es">Para colegios y conservatorios</span><span class="en">For schools and conservatories</span></div>
+  <h2><span class="es">Música en el aula</span><span class="en">Music in the classroom</span></h2>
+  <p class="lead"><span class="es"><b>Un material completo para que cualquier maestro pueda dar clases de música, aunque la música no sea su especialidad.</b></span><span class="en"><b>A complete set of materials so that any teacher can give music lessons, even if music is not their subject.</b></span></p>
+  <p><span class="es">Cada clase trae su guía paso a paso para el maestro, de principio a fin, y al terminar el nivel los alumnos componen su primera canción. Son dos niveles de clases semanales, de 8 a 14 años, para sumar a lo que el colegio ya tiene. Se abre en el navegador: nada que instalar y sin cuentas para los alumnos.</span><span class="en">Every lesson comes with its step-by-step guide for the teacher, from start to finish, and by the end of the level the students compose their first song. There are two levels of weekly lessons, ages 8 to 14, to add to what the school already has. It opens in the browser: nothing to install and no student accounts.</span></p>
+  <div class="launch">
+    <a class="btn-launch es" style="--c:var(--teal)" href="suite/aula/aula-clase-1-es.html" data-local="../website/aula/aula-clase-1-es.html">Ver una clase</a><a class="btn-launch en" style="--c:var(--teal)" href="suite/ejercicios/index.html#aula" data-local="../website/ejercicios/index.html#aula">See a lesson</a>
+    <a class="btn-launch" style="--c:var(--gold)" href="#probar"><span class="es">Probar gratis</span><span class="en">Try it free</span></a>
+  </div>
+
+  <h3 class="sec" id="aula"><span class="es">Así es una clase</span><span class="en">What a lesson is like</span></h3>
+  <div class="historia">
+    <figure class="hist">
+      <img src="media/col-profe.webp" alt="" loading="lazy">
+      <figcaption><b><span class="es">Una puerta a la música</span><span class="en">A door into music</span></b>
+        <span class="es">El maestro sigue la guía de la clase y los niños descubren el sonido: escuchan, cuentan, leen y escriben.</span><span class="en">The teacher follows the lesson guide and the children discover sound: they listen, count, read and write.</span></figcaption>
+    </figure>
+    <figure class="hist">
+      <img src="media/col-seikilos.webp" alt="" loading="lazy">
+      <figcaption><b><span class="es">La canción más antigua del mundo</span><span class="en">The oldest song in the world</span></b>
+        <span class="es">Grabada en una columna hace casi dos mil años, vuelve a sonar en el aula.</span><span class="en">Carved on a column almost two thousand years ago, it sounds again in the classroom.</span>
+        <a class="hist-go" style="--c:var(--gold)" href="suite/seikilos-ninos.html" data-local="../website/seikilos-ninos.html"><span class="es">Seikilos para niños →</span><span class="en">Seikilos for children →</span></a></figcaption>
+    </figure>
+    <figure class="hist">
+      <img src="media/col-dados.webp" alt="" loading="lazy">
+      <figcaption><b><span class="es">Componer jugando, como Mozart</span><span class="en">Composing as a game, like Mozart</span></b>
+        <span class="es">La máquina de melodías propone los compases; dos dados por compás eligen el acompañamiento.</span><span class="en">The melody machine proposes the bars; two dice per bar choose the accompaniment.</span></figcaption>
+    </figure>
+    <figure class="hist">
+      <img src="media/col-opera.webp" alt="" loading="lazy">
+      <figcaption><b><span class="es">La ópera de la clase</span><span class="en">The class opera</span></b>
+        <span class="es">En el Nivel 2 la clase entera escribe y prepara su pequeña ópera.</span><span class="en">In Level 2 the whole class writes and prepares its own small opera.</span></figcaption>
+    </figure>
+    <figure class="hist">
+      <img src="media/col-coplas.webp" alt="" loading="lazy">
+      <figcaption><b><span class="es">El concierto</span><span class="en">The concert</span></b>
+        <span class="es">Los niños cantan la canción que compusieron, con su propia letra, frente al colegio.</span><span class="en">The children sing the song they composed, with their own lyrics, in front of the school.</span></figcaption>
+    </figure>
+    <figure class="hist">
+      <img src="media/col-casa.webp" alt="" loading="lazy">
+      <figcaption><b><span class="es">Y sigue en casa</span><span class="en">And it goes on at home</span></b>
+        <span class="es">Una hoja para que los padres jueguen en casa con sus hijos.</span><span class="en">A sheet so that parents can play at home with their children.</span></figcaption>
+    </figure>
+  </div>
+
+  <h3 class="sec"><span class="es">Dos niveles: las clases y su cuaderno</span><span class="en">Two levels: the lessons and their workbook</span></h3>
+  <p><span class="es">Cada nivel tiene dos partes que van juntas: <b>las clases</b>, que el colegio recibe con la guía para el maestro, y <b>la <i>Gramatiquilla Musical</i></b>, el cuaderno del alumno que acompaña cada clase. No hace falta saber música para darlas.</span><span class="en">Each level has two parts that go together: <b>the lessons</b>, which the school receives with the teacher’s guide, and <b><i>My Little Music Grammar</i></b>, the student workbook that goes with every lesson. No musical training is needed to teach them.</span></p>
+  <div class="cuadernos">
+    <div class="cuaderno">
+      <img src="media/gramatiquilla-n1.webp" alt="Gramatiquilla Musical · Nivel 1" loading="lazy">
+      <div><h4><span class="es">Nivel 1 · 8 a 12 años</span><span class="en">Level 1 · ages 8 to 12</span></h4>
+        <p><span class="es">Nueve clases de 50 minutos para escuchar, leer y contar: de «La escalera que canta» a la primera partitura.</span><span class="en">Nine 50-minute lessons to listen, read and count: from “The singing staircase” to the first score.</span></p>
+        <a class="hist-go" href="gramatiquilla-nivel-1.pdf"><span class="es">Ver el cuaderno →</span><span class="en">See the workbook →</span></a></div>
+    </div>
+    <div class="cuaderno">
+      <img src="media/gramatiquilla-n2.webp" alt="Gramatiquilla Musical · Nivel 2" loading="lazy">
+      <div><h4><span class="es">Nivel 2 · 9 a 14 años</span><span class="en">Level 2 · ages 9 to 14</span></h4>
+        <p><span class="es">Trece clases y una opcional para escribir y componer: una pequeña ópera de la clase y «La línea perdida», sobre la canción más antigua del mundo.</span><span class="en">Thirteen lessons and an optional one to write and compose: a small class opera and “The lost line”, about the oldest song in the world.</span></p>
+        <a class="hist-go" href="gramatiquilla-nivel-2.pdf"><span class="es">Ver el cuaderno →</span><span class="en">See the workbook →</span></a></div>
+    </div>
+  </div>
+
+  <h3 class="sec"><span class="es">Lo que recibe el colegio</span><span class="en">What the school receives</span></h3>
+  <div class="recibes">
+    <div class="recibe"><span class="num">1</span><b><span class="es">Las clases</span><span class="en">The lessons</span></b><span class="es">Con la guía para el maestro, paso a paso, clase por clase.</span><span class="en">With the teacher’s guide, step by step, lesson by lesson.</span></div>
+    <div class="recibe"><span class="num">2</span><b><span class="es">El cuaderno del alumno</span><span class="en">The student workbook</span></b><span class="es">La <i>Gramatiquilla Musical</i> en PDF para imprimir, lección por lección. La edición impresa está en Amazon.</span><span class="en"><i>My Little Music Grammar</i> as a PDF to print, lesson by lesson. The printed edition is on Amazon.</span></div>
+    <div class="recibe"><span class="num">3</span><b><span class="es">La hoja para los padres</span><span class="en">The parents’ sheet</span></b><span class="es">Para que la familia juegue en casa con la música de la clase.</span><span class="en">So the family can play at home with the music of the lesson.</span></div>
+    <div class="recibe"><span class="num">4</span><b><span class="es">Toda la ScoreSuite</span><span class="en">The whole ScoreSuite</span></b><span class="es">Las aplicaciones y las melodías de ejemplo, en el aula y en casa, en el idioma que prefiera.</span><span class="en">The applications and the example melodies, in class and at home, in the language you prefer.</span></div>
+  </div>
+  <p style="margin-top:22px"><span class="es"><b>Los niños componen con dos máquinas.</b> La máquina crea una melodía; los niños la escuchan, la cambian y eligen la suya, y la pueden imprimir en el Score. Toca una imagen para abrirla.</span><span class="en"><b>The children compose with two machines.</b> The machine creates a melody; the children listen to it, change it and choose their own, and they can print it in the Score. Tap a picture to open it.</span></p>
+  <div class="maquinas">
+    <a class="maquina" target="_blank" rel="noopener" href="suite/tragamonedas.html" data-local="../website/tragamonedas.html"><img src="media/maquina-melodias.webp" alt="La máquina de melodías" loading="lazy"><span class="es">La máquina de melodías →</span><span class="en">The melody machine →</span></a>
+    <a class="maquina" target="_blank" rel="noopener" style="--c:var(--rose)" href="suite/armonia-maquina.html#dados" data-local="../website/armonia-maquina.html#dados"><img src="media/maquina-dados.webp" alt="La máquina de los dados" loading="lazy"><span class="es">La máquina de los dados →</span><span class="en">The dice machine →</span></a>
+  </div>
+  <p style="margin-top:14px"><span class="es">Cada profesor puede adaptar los ejemplos a su curso, y vamos ampliando los temas según los pedidos que nos llegan.</span><span class="en">Each teacher can adapt the examples to the class, and we keep adding topics according to the requests we receive.</span></p>
+
+  <p><span class="es">Y algo que no ofrece ningún otro programa que conozcamos: Music Motion trabaja con <b>35 sonidos por octava</b>, ordenados por las quintas pitagóricas. Re♯ y Mi♭ son notas distintas, y los alumnos las oyen distintas: el aula escucha lo que los libros explican y el piano no deja oír.</span><span class="en">And something no other program we know of offers: Music Motion works with <b>35 sounds per octave</b>, ordered by Pythagorean fifths. D♯ and E♭ are different notes, and the students hear them as different: the class hears what textbooks explain and the piano cannot let you hear.</span></p>
+
+  <div class="launch">
+    <a class="btn-launch" style="--c:var(--teal)" href="suite/ejercicios/index.html#aula" data-local="../website/ejercicios/index.html#aula"><span class="es">Ver todas las clases</span><span class="en">See all the lessons</span></a>
+  </div>
+
+  <h3 class="sec"><span class="es">Cuánto cuesta</span><span class="en">What it costs</span></h3>
+  <p class="lead"><span class="es"><b>Desde 99 € al año</b>: una licencia por año para todo el colegio. Para un colegio de 350 alumnos, menos de 2 € por alumno al año.</span><span class="en"><b>From €99 a year</b>: one licence per year for the whole school. For a school of 350 students, less than €2 per student per year.</span></p>
   <p><span class="es">Escribir, leer y ver la partitura no cuesta nada; con la licencia, el <b>sonido</b> de todas las aplicaciones está abierto todo el curso.</span><span class="en">Writing, reading and viewing the score cost nothing; with the licence, the <b>sound</b> of all the applications is open for the whole school year.</span></p>
   <p><span class="es">Cada alumno y cada profesor entra <b>desde donde esté</b> —la computadora del aula, el teléfono, la tableta o la computadora de casa— <b>sin costo adicional</b>: todo está incluido en la licencia del colegio.</span><span class="en">Every student and every teacher gets in <b>from wherever they are</b> —the classroom computer, a phone, a tablet or the computer at home— <b>at no extra cost</b>: everything is included in the school licence.</span></p>
   <p><span class="es">Sin instalar nada y sin cuentas para los alumnos.</span><span class="en">Nothing to install and no student accounts.</span></p>
 
-  <h3 class="sec" id="aula"><span class="es">Para el aula</span><span class="en">For the classroom</span></h3>
-  <p><span class="es">Dos niveles de clases semanales para sumar al programa de música que el colegio ya tiene. No hace falta saber música para darlas.</span><span class="en">Two levels of weekly lessons to add to the music programme the school already has. No musical training is needed to teach them.</span></p>
-  <div class="ideas">
-    <div class="idea">
-      <div class="tag"><span class="es">Nivel 1</span><span class="en">Level 1</span></div>
-      <h3><span class="es">8 a 12 años</span><span class="en">Ages 8 to 12</span></h3>
-      <p><span class="es">Nueve clases de 50 minutos para escuchar, leer y contar: de «La escalera que canta» a la primera partitura.</span><span class="en">Nine 50-minute lessons to listen, read and count: from “The singing staircase” to the first score.</span></p>
-    </div>
-    <div class="idea">
-      <div class="tag"><span class="es">Nivel 2</span><span class="en">Level 2</span></div>
-      <h3><span class="es">9 a 14 años</span><span class="en">Ages 9 to 14</span></h3>
-      <p><span class="es">Trece clases y una opcional para escribir y componer: una pequeña ópera de la clase y «La línea perdida», sobre la canción más antigua del mundo.</span><span class="en">Thirteen lessons and an optional one to write and compose: a small class opera and “The lost line”, about the oldest song in the world.</span></p>
-    </div>
-    <div class="idea">
-      <div class="tag"><span class="es">Lo que recibe el colegio</span><span class="en">What the school receives</span></div>
-      <h3><span class="es">Todo, al inscribirse</span><span class="en">Everything, on enrolment</span></h3>
-      <p><span class="es">La guía paso a paso para el maestro, una hoja para que los padres jueguen en casa con sus hijos y las melodías de ejemplo, en el idioma que prefiera.</span><span class="en">The step-by-step guide for the teacher, a sheet for parents to play at home with their children, and the example melodies, in the language you prefer.</span></p>
-    </div>
-  </div>
-  <p style="margin-top:14px"><span class="es">Cada profesor puede adaptar los ejemplos a su curso, y vamos ampliando los temas según los pedidos que nos llegan.</span><span class="en">Each teacher can adapt the examples to the class, and we keep adding topics according to the requests we receive.</span></p>
-  <p><span class="es">Y algo que no ofrece ningún otro programa que conozcamos: Music Motion trabaja con <b>35 sonidos por octava</b>, ordenados por las quintas pitagóricas. Re♯ y Mi♭ son notas distintas, y los alumnos las oyen distintas: el aula escucha lo que los libros explican y el piano no deja oír.</span><span class="en">And something no other program we know of offers: Music Motion works with <b>35 sounds per octave</b>, ordered by Pythagorean fifths. D♯ and E♭ are different notes, and the students hear them as different: the class hears what textbooks explain and the piano cannot let you hear.</span></p>
-  <div class="launch">
-    <a class="btn-launch" style="--c:var(--teal)" href="suite/ejercicios/index.html#aula" data-local="../website/ejercicios/index.html#aula"><span class="es">Ver las clases</span><span class="en">See the lessons</span></a>
-    <a class="btn-launch" style="--c:var(--gold)" href="suite/seikilos-ninos.html" data-local="../website/seikilos-ninos.html"><span class="es">Ejemplo: Seikilos para niños</span><span class="en">Example: Seikilos for children</span></a>
-  </div>
-
-  <!-- 2026-10-29 (Mario: «da mejor impresión primero lo que obtienen y luego el precio, más chiquito»): cada tarjeta dice
-       para quién es y cuánta gente entra; el precio va abajo, más chico. Lo común a todas va una sola vez, arriba.
-       Los aparatos salen de LIC_TOPES (Colegios.gs): unas dos veces los alumnos, porque cada uno entra en el aula y en casa. Docente: 100 (Mario, 2026-10-29: «docente hasta 300 a 99 € es un error»; antes 300, más que el colegio de 99 alumnos). -->
-  <h3 class="sec"><span class="es">Qué incluye cada licencia</span><span class="en">What each licence includes</span></h3>
+  <details class="precios"><summary><span class="es">Ver todas las licencias y sus precios</span><span class="en">See all the licences and their prices</span></summary>
+  <h3 class="sec" style="margin-top:14px"><span class="es">Qué incluye cada licencia</span><span class="en">What each licence includes</span></h3>
   <p><span class="es">Todas las licencias traen <b>toda la ScoreSuite</b> y el programa <b>Música en el aula</b>, <b>un solo código</b> para todos (sin cuentas ni contraseñas) y el <b>informe de uso</b> del colegio, durante un año escolar completo.</span><span class="en">Every licence includes <b>the whole ScoreSuite</b> and the <b>Music in the classroom</b> programme, <b>a single code</b> for everyone (no accounts or passwords) and the school’s <b>usage report</b>, for a full school year.</span></p>
   <div class="planes">
     <div class="plan plan-doc">
@@ -160,7 +240,8 @@
       <p class="precio"><b>800 €</b> <span class="es">al año</span><span class="en">a year</span></p>
     </div>
   </div>
-  <p style="margin-top:14px"><span class="es"><b>Precios para educación</b>, sin IVA, para un año escolar completo. Están pensados para que una escuela pública pueda pagarlos y para que el proyecto se sostenga y siga creciendo: para un colegio de 350 alumnos, <b>menos de 2 € por alumno al año</b>. La licencia se obtiene <b>por contacto directo</b> con Music Motion: no está en la tienda en línea.</span><span class="en"><b>Education prices</b>, excluding VAT, for a full school year. They are set so that a public school can afford them and the project can sustain itself and keep growing: for a school of 350 students, <b>less than €2 per student per year</b>. The licence is available <b>by direct contact</b> with Music Motion: it is not in the online shop.</span></p>
+  </details>
+  <p style="margin-top:14px"><span class="es"><b>Precios para educación</b>, sin IVA, para un año escolar completo. Están pensados para que una escuela pública pueda pagarlos y para que el proyecto se sostenga y siga creciendo. La licencia se obtiene <b>por contacto directo</b> con Music Motion: no está en la tienda en línea.</span><span class="en"><b>Education prices</b>, excluding VAT, for a full school year. They are set so that a public school can afford them and the project can sustain itself and keep growing. The licence is available <b>by direct contact</b> with Music Motion: it is not in the online shop.</span></p>
   <!-- 2026-11-06 (Mario): la frase del precio va debajo de los precios, de ahora en adelante; los colegios privados, a consultar -->
   <p><span class="es"><b>El precio es bajo porque queremos que llegue a todos, no porque valga poco.</b> Estos precios son para colegios públicos y entidades oficiales. Colegios privados: consúltenos.</span><span class="en"><b>The price is low because we want it to reach everyone, not because it is worth little.</b> These prices are for public schools and official bodies. Private schools: please contact us.</span></p>
   <p><span class="es">La licencia dura hasta el final del curso. Antes de que venza les avisamos por correo para renovarla; si no se renueva, la suite deja de sonar, pero nada se borra.</span><span class="en">The licence lasts until the end of the school year. Before it expires we let you know by email so you can renew it; if it is not renewed, the suite stops sounding, but nothing is deleted.</span></p>
@@ -201,9 +282,11 @@
     <a class="btn-launch" style="--c:var(--gold)" href="suite/seikilos.html" data-local="../website/seikilos.html"><span class="es">Ver el Seikilos</span><span class="en">See the Seikilos</span></a>
   </div>
 
-  <h3 class="sec"><span class="es">Probarlo antes</span><span class="en">Try it first</span></h3>
+  <h3 class="sec" id="probar"><span class="es">Probarlo antes</span><span class="en">Try it first</span></h3>
   <p><span class="es">No hace falta pedir permiso ni dejar datos: la suite está en línea y se abre desde el navegador. Cualquier profesor puede entrar, escribir un ejercicio y oírlo antes de hablar con nadie. Los primeros siete días de uso de cada correo son de regalo.</span><span class="en">There is no permission to ask for and no form to fill in: the suite is online and opens from the browser. Any teacher can go in, write an exercise and hear it before talking to anyone. The first seven days of use for every address are on the house.</span></p>
+  <p><span class="es"><b>Para probarlo con un grupo:</b> un estudio de caso de 60 días con la suite completa. En <i>Conocer Music Motion</i> está todo para empezar, paso a paso, en cinco idiomas.</span><span class="en"><b>To try it with a group:</b> a 60-day case study with the whole suite. <i>Discover Music Motion</i> has everything to get started, step by step, in five languages.</span></p>
   <div class="launch">
+    <a class="btn-launch es" style="--c:var(--teal)" href="conocer.html">Conocer Music Motion · piloto de 60 días</a><a class="btn-launch en" style="--c:var(--teal)" href="discover.html">Discover Music Motion · 60-day pilot</a>
     <a class="btn-launch" href="suite/index.html" data-local="../website/index.html"><span class="es">Abrir la suite</span><span class="en">Open the suite</span></a>
     <a class="btn-launch mm-form" href="https://docs.google.com/forms/d/15fMlCeq7spPq_xjUL2G9yruYXRRh9AgTXIvW1IdlOho/viewform" target="_blank" rel="noopener"><span class="es">Pedir la licencia del colegio</span><span class="en">Request a school licence</span></a>
   </div>
@@ -244,8 +327,7 @@
     <a href="descargas.html"><span class="es">Descargas</span><span class="en">Downloads</span></a>
     <a href="contacto.html"><span class="es">Contacto</span><span class="en">Contact</span></a>
   </div>
-  <span class="foot-rights">© 2001–2026 Music Motion · <span class="es">m Δ° m, Music Motion ScoreSuite® y Cosmic Keyboard® son marcas registradas (BOIP 1544147 · 1558210 · 1558216) · todos los derechos reservados</span><span class="en">m Δ° m, Music Motion ScoreSuite® and Cosmic Keyboard® are registered trademarks (BOIP 1544147 · 1558210 · 1558216) · all rights reserved</span></span>
-  <span class="foot-legal">Mario Maurano Junior · Emiel Vanderveldestraat 132, 2830 Willebroek, <span class="es">Bélgica · Nº de empresa / IVA: BE 1042.920.442</span><span class="en">Belgium · Company no. / VAT: BE 1042.920.442</span></span><!-- 2026-10-10 (Mario): datos legales de la eenmanszaak (KBO activo e IVA desde 01-10-2026) -->
+  <span class="foot-rights">© 2001–2026 Music Motion · <a href="contacto.html#marcas"><span class="es">Marcas registradas</span><span class="en">Trademarks</span></a> · <a href="contacto.html#aviso-legal"><span class="es">Aviso legal</span><span class="en">Legal notice</span></a></span><!-- 2026-10-10 (Mario): datos legales de la eenmanszaak (KBO activo e IVA desde 01-10-2026) -->
 </footer>
 
 <script src="mm-theme.js"></script>
