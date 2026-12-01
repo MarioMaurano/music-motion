@@ -51,6 +51,25 @@
 .caminos .app h3{font-size:1.12rem}
 .caminos .app p,.caminos .app li{font-size:var(--fs-sm)}
 @media(max-width:900px){.caminos{grid-template-columns:1fr}}
+/* 2026-12-01 (Mario: a la primera pagina «le falta algo»; Colegios llama la atencion con sus ilustraciones):
+   imagen principal en #inicio, franja «hoy / con Music Motion» y una ilustracion por puerta. Imagenes en media/ini-*.webp
+   (originales en Business/_Landing-Pages/imagenes-inicio). Antes: _HISTORY/sitio — antes de las ilustraciones del inicio 2026-12-01/ */
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero-img{margin:0}
+.hero-img img{display:block;width:100%;height:auto;aspect-ratio:1400/1045;object-fit:cover;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.22)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:26px}}
+.hoy-con{margin-top:34px;background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);padding:4px 22px}
+.hoy-con .fila{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;padding:14px 0;font-size:var(--fs-sm);color:var(--text)}
+.hoy-con .fila+.fila{border-top:1px solid var(--border)}
+.hoy-con .flecha{color:var(--gold);font-size:1.3rem}
+@media(max-width:640px){.hoy-con .fila{grid-template-columns:1fr;gap:4px}.hoy-con .flecha{transform:rotate(90deg);justify-self:start}}
+.puertas .app{overflow:hidden}
+.puertas .puerta-img{display:block;width:calc(100% + 40px);max-width:none;margin:-18px -20px 14px;aspect-ratio:16/9;object-fit:cover;border-radius:0;border-bottom:1px solid var(--border)}
+.puertas .app.ninos,.puertas .app.ancho{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);padding:0;gap:0;align-items:stretch}
+.puertas .app.ninos .puerta-img,.puertas .app.ancho .puerta-img{width:100%;height:100%;margin:0;grid-row:auto;border-bottom:none;border-right:1px solid var(--border)}
+.puerta-txt{padding:18px 22px;align-self:center}
+.puertas .app.ninos img.ico{float:right;width:64px;height:64px;border-radius:16px;margin:0 0 8px 14px;grid-row:auto}
+@media(max-width:640px){.puertas .app.ninos,.puertas .app.ancho{grid-template-columns:1fr}.puertas .app.ninos .puerta-img,.puertas .app.ancho .puerta-img{height:auto;aspect-ratio:16/9;border-right:none;border-bottom:1px solid var(--border)}}
 </style>
 
 <!-- 2026-10-08 · icono de inicio: grupo web (ver _Brand/iconos-de-inicio.md) -->
@@ -99,23 +118,42 @@
 <!-- 2026-10-07 (Mario: «como hacer sentir desde la primera pagina que no necesitas ser un experto»):
      primero lo que se puede hacer, despues la teoria. La explicacion pitagorica baja a #por-que. -->
 <section id="inicio">
-  <img class="hero-logo logo-ondark" src="../mm-logo.svg" alt="m Δ° m — Music Motion">
-  <img class="hero-logo logo-onlight" src="../mm-logo-dark.svg" alt="m Δ° m — Music Motion">
-  <div class="eyebrow"><span class="tr">Pour les musiciens, les étudiants et les curieux</span></div>
-  <h1>
-    
-    <span class="tr">Ce que l’<span class="hl">oreille</span> chante, la&nbsp;<span class="hl">formule</span> l’écrit.</span>
-  </h1>
-  <p class="lead">
-    
-    <span class="tr">Ouvrez, jouez et écoutez. Cela fonctionne dans le navigateur de votre ordinateur, de votre tablette ou de votre téléphone : <b>rien à installer, rien à apprendre d’abord</b>.</span>
-  </p>
-  <div class="hero-links">
-    <a class="btn-main" id="btn-demo" href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="tr">▶ L’écouter maintenant — gratuit</span></a>
-    <a class="btn-launch" href="#empezar" style="--c:var(--teal)"><span class="tr">Que souhaitez-vous faire ? ↓</span></a>
-    <a class="btn-launch" href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite" style="--c:var(--gold)"><span class="tr">Découvrez ce que vous pouvez faire →</span></a>
+  <!-- 2026-12-01 (Mario, estilo Duarte: el visitante es el protagonista y alguien lo guia): texto a la izquierda,
+       la imagen principal a la derecha; debajo la franja «hoy / con Music Motion». -->
+  <div class="hero-grid">
+  <div class="hero-txt">
+    <img class="hero-logo logo-ondark" src="../mm-logo.svg" alt="m Δ° m — Music Motion">
+    <img class="hero-logo logo-onlight" src="../mm-logo-dark.svg" alt="m Δ° m — Music Motion">
+    <div class="eyebrow"><span class="tr">Pour les musiciens, les étudiants et les curieux</span></div>
+    <h1>
+      
+      <span class="tr">Ce que l’<span class="hl">oreille</span> chante, la&nbsp;<span class="hl">formule</span> l’écrit.</span>
+    </h1>
+    <p class="lead">
+      
+      <span class="tr">Vous jouez sur le clavier de votre ordinateur et la musique s’écrit toute seule, accordée comme votre oreille l’entend. <b>Pas besoin de vous y connaître en informatique</b> : vous ouvrez la page et l’application vous guide pas à pas.</span>
+    </p>
+    <div class="hero-links">
+      <a class="btn-main" id="btn-demo" href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="tr">▶ L’écouter maintenant — gratuit</span></a>
+      <a class="btn-launch" href="#empezar" style="--c:var(--teal)"><span class="tr">Que souhaitez-vous faire ? ↓</span></a>
+      <a class="btn-launch" href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite" style="--c:var(--gold)"><span class="tr">Découvrez ce que vous pouvez faire →</span></a>
+    </div>
+    <p class="tranquilo"><span class="tr">Si vous savez lire la musique, vous savez déjà l’utiliser. Le clavier de votre ordinateur est l’instrument.</span></p>
   </div>
-  <p class="tranquilo"><span class="tr">Si vous savez lire la musique, vous savez déjà l’utiliser. Le clavier de votre ordinateur est l’instrument.</span></p>
+  <figure class="hero-img"><img src="../media/ini-principal.webp" alt="" width="1400" height="1045"></figure>
+  </div>
+  <div class="hoy-con">
+    <div class="fila">
+      <div><b><span class="tr">Aujourd’hui :</span></b> <span class="tr">vous pensez que c’est réservé aux experts en informatique.</span></div>
+      <div class="flecha" aria-hidden="true">→</div>
+      <div><b><span class="tr">Avec Music Motion :</span></b> <span class="tr">des exercices guidés, l’un après l’autre, à votre rythme ; l’application Coach vous accompagne.</span></div>
+    </div>
+    <div class="fila">
+      <div><b><span class="tr">Aujourd’hui :</span></b> <span class="tr">l’accordeur vous indique Mi♭ alors que vous avez joué Ré♯.</span></div>
+      <div class="flecha" aria-hidden="true">→</div>
+      <div><b><span class="tr">Avec Music Motion :</span></b> <span class="tr">chaque note avec son vrai nom, dans l’accordeur, sur le clavier et dans la partition.</span></div>
+    </div>
+  </div>
 </section>
 
 <!-- ───────────── QUE QUIERES HACER ───────────── -->
@@ -126,32 +164,39 @@
   <div class="apps puertas">
     <!-- 2026-10-19 (Mario: «no encuentro el tragamonedas… debería encontrarlo fácilmente un niño»): la puerta de los niños, primera y a lo ancho -->
     <div class="app prod ninos" style="--c:#ff6f91">
-      <img src="../icons/mm-traga-192.png" alt="">
+      <img class="puerta-img" src="../media/ini-maquina.webp" alt="" loading="lazy">
+      <div class="puerta-txt">
+      <img class="ico" src="../icons/mm-traga-192.png" alt="">
       <div class="tag"><span class="tr">Pour les enfants</span></div>
       <h3><span class="tr">La Machine à mélodies</span></h3>
       <p><span class="tr">Tire le levier et la machine te donne une nouvelle mélodie, à écouter et à jouer au clavier. Avec des prix, des lumières et un chien qui s’appelle Canelo. Elle s’installe sur le téléphone comme une application.</span></p>
       <div class="launch"><a class="btn-launch" href="../suite/tragamonedas.html" data-local="../website/tragamonedas.html"><span class="tr">▶ Tirer le levier</span></a></div>
+      </div>
     </div>
     <div class="app prod" style="--c:var(--teal)">
+      <img class="puerta-img" src="../media/ini-afinar.webp" alt="" loading="lazy">
       <div class="tag"><span class="tr">Accorder</span></div>
       <h3><span class="tr">Accorder mon instrument</span></h3>
-      <p><span class="tr">L’accordeur affiche chaque note avec son vrai nom : Do♯ n’est pas Ré♭. Il utilise le microphone, sur l’ordinateur ou sur le téléphone.</span></p>
+      <p><span class="tr">L’accordeur affiche chaque note avec son vrai nom : Do♯ n’est pas Ré♭. Il utilise le microphone, sur l’ordinateur ou sur le téléphone. Gratuit, et il s’installe sur le téléphone comme une application.</span></p>
       <div class="launch"><a class="btn-launch" href="https://tuner.mariomaurano.com/" target="_blank" rel="noopener"><span class="tr">▶ Ouvrir l’accordeur</span></a></div>
     </div>
     <!-- 2026-11-20 (Mario): Pulse, el metrónomo gratis, junto al afinador -->
     <div class="app prod" style="--c:var(--rose)">
+      <img class="puerta-img" src="../media/ini-pulse.webp" alt="" loading="lazy">
       <div class="tag"><span class="tr">Garder le pulse</span></div>
       <h3><span class="tr">Pulse, le métronome</span></h3>
       <p><span class="tr">Touchez le cercle au rythme que vous avez en tête : Pulse trouve le tempo et continue tout seul, avec lumière et clic. Gratuit, et il s’installe sur le téléphone comme une application.</span></p>
       <div class="launch"><a class="btn-launch" href="../pulse/" data-local="../website/pulse.html"><span class="tr">▶ Ouvrir Pulse</span></a></div>
     </div>
     <div class="app prod" style="--c:var(--gold)">
+      <img class="puerta-img" src="../media/ini-tocar.webp" alt="" loading="lazy">
       <div class="tag"><span class="tr">Jouer</span></div>
       <h3><span class="tr">Jouer et écouter</span></h3>
       <p><span class="tr">Votre clavier devient un instrument accordé à l’oreille, avec plus de soixante sons : du piano au violon, de l’orgue à la voix.</span></p>
       <div class="launch"><a class="btn-launch" href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="tr">▶ Jouer maintenant</span></a></div>
     </div>
     <div class="app prod" style="--c:var(--violet)">
+      <img class="puerta-img" src="../media/ini-practicar.webp" alt="" loading="lazy">
       <div class="tag"><span class="tr">S’exercer</span></div>
       <h3><span class="tr">S’exercer avec accompagnement</span></h3>
       <p><span class="tr">Chantez ou jouez votre partie avec le piano qui sonne. Changez la tonalité ou l’instrument, et enregistrez-vous pour vous réécouter. Pour les chanteurs et les instrumentistes.</span></p>
@@ -159,10 +204,13 @@
     </div>
     <!-- 2026-11-20 (Mario): con Pulse son cinco puertas; Enseñar va a lo ancho, abajo, para no dejar un hueco -->
     <div class="app prod ancho" style="--c:var(--blue)">
+      <img class="puerta-img" src="../media/ini-ensenar.webp" alt="" loading="lazy">
+      <div class="puerta-txt">
       <div class="tag"><span class="tr">Enseigner</span></div>
       <h3><span class="tr">Enseigner</span></h3>
       <p><span class="tr">Écrivez vos exercices dans une partition qui sonne et partagez-les avec vos élèves. Pour les académies et les écoles : une licence par an pour toute l’école, à partir de 99 €.</span></p>
       <div class="launch"><a class="btn-launch" href="#aprender"><span class="tr">▶ Enseigner avec Music Motion ↓</span></a></div>
+      </div>
     </div>
   </div>
 </section>
@@ -234,83 +282,19 @@
 
 <!-- ───────────── PRODUCTOS ───────────── -->
 <section id="productos">
-  <div class="eyebrow"><span class="tr">Les applications</span></div>
-  <h2><span class="tr">Deux outils, un seul accord — et un métronome</span></h2>
-  <p><span class="tr">Ce que vous accordez dans l’un sonne de la même façon dans l’autre : sous les deux se trouve la même table de hauteurs, écrite en rapports exacts.</span></p>
-
-  <div class="apps">
-
-    <div class="app prod" style="--c:var(--teal)">
-      <div class="tag">⊞ Pythagorean Tuner</div>
-      <h3><span class="tr">L’accordeur</span></h3>
-      <div class="status"><b>●</b> <span class="tr">en ligne · gratuit</span></div>
-      <a href="https://tuner.mariomaurano.com/" target="_blank" rel="noopener"><img src="../media/tuner.webp" alt="Pythagorean Tuner" loading="lazy" style="display:block;width:100%;max-width:520px;height:auto;border:1px solid var(--border);border-radius:var(--rad);margin:12px 0"></a>
-      <p class="note" style="border-left-color:var(--teal)"><span class="tr"><b>Le premier accordeur non tempéré</b>, sur votre ordinateur ou votre téléphone — vous pouvez le télécharger, offert par Music Motion.</span></p>
-      <p><span class="tr">Le seul accordeur qui affiche la véritable orthographe musicale : Do♯ ≠ Ré♭. Intonation pythagoricienne pure, avec dièses, bémols, doubles altérations et position tonale. Pour guitare, violon, alto, violoncelle et contrebasse, et un mode libre pour tout instrument.</span></p>
-      <ul>
-        <li><span class="tr">Indicateur ♭♭ ♭ ● ♯ ♯♯ : la note avec son nom exact, pas la plus proche</span></li>
-        <li><span class="tr">La4 = 440 Hz, réglable (415 · 430 · 432 · 440 · 442 · 466)</span></li>
-        <li><span class="tr">Depuis le microphone, traité sur votre appareil : rien n’est enregistré ni envoyé. Rien à installer.</span></li>
-      </ul>
-      <div class="launch">
-        <a class="btn-launch" href="https://tuner.mariomaurano.com/" target="_blank" rel="noopener"><span class="tr">▶ Ouvrir le Tuner</span></a>
-      </div>
-    </div>
-
-    <!-- 2026-11-21 (Mario): «en Products se puede poner ONLINE Pulse, que es gratis y lo puedes bajar al teléfono y usar también como metrónomo» -->
-    <div class="app prod" style="--c:var(--rose)">
-      <div class="tag">⊞ Pulse</div>
-      <h3><span class="tr">Le métronome</span></h3>
-      <div class="status"><b>●</b> <span class="tr">en ligne · gratuit</span></div>
-      <p class="note" style="border-left-color:var(--rose)"><span class="tr"><b>Un métronome qui trouve votre tempo</b>, sur l’ordinateur ou sur le téléphone — gratuit, un cadeau de Music Motion.</span></p>
-      <p><span class="tr">Tapez sur le cercle à la vitesse que vous avez en tête : Pulse trouve le tempo et continue tout seul, avec lumière et clic. Et si vous connaissez déjà le chiffre, vous le réglez avec − et +, comme sur n’importe quel métronome.</span></p>
-      <ul>
-        <li><span class="tr">Il s’installe sur le téléphone comme une application, et reste à portée de main pour étudier</span></li>
-        <li><span class="tr">Lumière et clic : on le suit à l’œil ou à l’oreille</span></li>
-        <li><span class="tr">Sans compte, et rien à installer sur l’ordinateur</span></li>
-      </ul>
-      <div class="launch">
-        <a class="btn-launch" href="../pulse/" data-local="../website/pulse.html"><span class="tr">▶ Ouvrir Pulse</span></a>
-      </div>
-    </div>
-
-    <div class="app prod" style="--c:var(--gold)">
-      <div class="tag">⊞ ScoreSuite</div>
-      <h3><span class="tr">La suite</span></h3>
-      <div class="status"><b>●</b> <span class="tr">v.2 · en ligne · s’enrichit de nouvelles leçons</span></div>
-      <p><span class="tr">Six applications de navigateur qui dialoguent en temps réel : un moteur sonore pythagoricien, un éditeur de partitions qui joue par degrés, une console de mixage, un banc de timbres, un copiste <a href="https://musicmotionsuite.com/faq.html?lang=fr#midi" title="Questions fréquentes">MIDI</a> et un coach qui enseigne la composition sans théorie préalable.</span></p>
-      <div class="apps-list">
-        <a href="suite/keyboard.html" data-local="../website/keyboard.html">Cosmic Keyboard</a><a href="suite/score.html" data-local="../website/score.html">Score Editor</a><a href="suite/console.html" data-local="../website/console.html">Console</a><a href="suite/register.html" data-local="../website/register.html">Register Response</a><a href="suite/player.html" data-local="../website/player.html">Player</a><a href="suite/coach.html" data-local="../website/coach.html">Coach</a>
-      </div>
-
-      <div class="mmc" data-mmc>
-        <div class="mmc-stage">
-          <img class="mmc-img on" src="../media/keyboard.webp" data-name="Cosmic Keyboard" alt="Cosmic Keyboard" loading="lazy">
-          <img class="mmc-img" src="../media/score.webp" data-name="Score Editor" alt="Score Editor" loading="lazy">
-          <img class="mmc-img" src="../media/console.webp" data-name="Console" alt="Console" loading="lazy">
-          <img class="mmc-img" src="../media/register.webp" data-name="Register Response" alt="Register Response" loading="lazy">
-          <img class="mmc-img" src="../media/player.webp" data-name="Player" alt="Player" loading="lazy">
-          <img class="mmc-img" src="../media/coach.webp" data-name="Coach" alt="Coach" loading="lazy">
-          <button class="mmc-nav mmc-prev" type="button" aria-label="Anterior">‹</button>
-          <button class="mmc-nav mmc-next" type="button" aria-label="Siguiente">›</button>
-          <div class="mmc-cap" aria-live="polite">Cosmic Keyboard</div>
-        </div>
-        <div class="mmc-dots" role="tablist"></div>
-      </div>
-      <ul>
-        <li><span class="tr">Plus de soixante instruments, tous pythagoriciens — le piano compris</span></li>
-        <li><span class="tr">Guide d’utilisation, raccourcis et bibliothèque d’instruments, en espagnol, anglais, français, néerlandais et allemand</span></li>
-        <li><span class="tr">Son propre format, <a href="suite/mmf.html" data-local="../website/mmf.html">MMF</a> — l’œuvre avec son accord exact et son interprétation à l’intérieur —, avec trois œuvres à télécharger et à ouvrir</span></li>
-      </ul>
-      <div class="launch">
-        <a class="btn-launch" href="suite/index.html" data-local="../website/index.html"><span class="tr">▶ Entrer dans la suite</span></a>
-        <a class="btn-launch" href="../apps/mmk-scorekeyboard.html" data-local="../_BASE/mmk-scorekeyboard.html" style="--c:var(--blue)"><img src="../icons/mm-suite-192.png" alt="" aria-hidden="true" style="height:1.6em;width:auto;vertical-align:-.45em;margin-right:7px;border-radius:5px"><span class="tr">Votre clavier où Ré♯ ≠ Mi♭ →</span></a>
-      </div>
-      <p class="tocalo" style="margin:14px 0 0;font-size:.95rem;color:var(--textm)"><span class="tr">Jouez tout de suite : le clavier de votre ordinateur est l’instrument. <a href="suite/keyboard-shortcuts.html" data-local="../website/keyboard-shortcuts.html" style="color:var(--gold)">Voir les raccourcis →</a></span></p>
-    </div>
-
+  <!-- 2026-12-01 (Mario: «se me hace que Las apps y La Suite dicen lo mismo» → maqueta → «procede»): el afinador y Pulse
+       ya estan en las puertas de #empezar; aqui queda una sola seccion «La suite» (resumen + enlace a la pagina La Suite y
+       a los instrumentos), luego que haces con ella y cuanto cuesta. Antes: _HISTORY/sitio — antes de las ilustraciones
+       del inicio 2026-12-01/index-antes-la-suite.html (tarjetas del afinador, de Pulse y la de la suite con el carrusel). -->
+  <div class="eyebrow"><span class="tr">La suite</span></div>
+  <h2><span class="tr">Six applications qui dialoguent entre elles</span></h2>
+  <p><span class="tr">Dans le navigateur et en temps réel : un moteur sonore pythagoricien, un éditeur de partitions qui joue par degrés, une console de mixage, un banc de timbres, un copiste <a href="https://musicmotionsuite.com/faq.html?lang=fr#midi" title="Questions fréquentes">MIDI</a> et l’application Coach, qui enseigne la composition sans théorie préalable.</span></p>
+  <p><span class="tr"><a href="suite/instruments.html" data-local="../website/instruments.html"><b>Plus de soixante instruments</b></a>, tous pythagoriciens — le piano compris.</span></p>
+  <div class="launch" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:18px">
+    <a class="btn-launch" href="suite/index.html" data-local="../website/index.html"><span class="tr">Voir les six applications une par une →</span></a>
+    <a class="btn-launch" href="../apps/mmk-scorekeyboard.html" data-local="../_BASE/mmk-scorekeyboard.html" style="--c:var(--blue)"><img src="../icons/mm-suite-192.png" alt="" aria-hidden="true" style="height:1.6em;width:auto;vertical-align:-.45em;margin-right:7px;border-radius:5px"><span class="tr">Votre clavier où Ré♯ ≠ Mi♭ →</span></a>
   </div>
-
+  <p class="tocalo" style="margin:14px 0 0;font-size:.95rem;color:var(--textm)"><span class="tr">Jouez tout de suite : le clavier de votre ordinateur est l’instrument. <a href="suite/keyboard-shortcuts.html" data-local="../website/keyboard-shortcuts.html" style="color:var(--gold)">Voir les raccourcis →</a></span></p>
   <!-- 2026-11-29 (Mario: «para las licencias personales deberíamos hacerlo en productos? con la misma filosofía de Duarte»):
        primero lo que la persona hace con la suite, después cuánto cuesta; precios los publicados (FAQ · Qué es Music Motion · Salieri). -->
   <style>
@@ -324,6 +308,7 @@
     #productos .precio .cifra{font-family:var(--ff-display);font-size:1.6rem;line-height:1.15;color:var(--c)}
     #productos h3.sec{font-family:var(--ff-display);font-size:1.35rem;margin:46px 0 4px}
     #productos p{max-width:none}
+    #productos .hist-go{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;color:var(--gold);margin-top:4px}
   </style>
   <h3 class="sec" id="que-haces"><span class="tr">Ce que vous faites avec la suite</span></h3>
   <div class="historia">
@@ -332,7 +317,7 @@
     <figure class="hist"><img src="../media/score.webp" alt="" loading="lazy">
       <figcaption><b><span class="tr">Vous écrivez votre musique</span></b><span class="tr">Dans le Score, note par note, ou en la jouant au clavier.</span></figcaption></figure>
     <figure class="hist"><img src="../media/console.webp" alt="" loading="lazy">
-      <figcaption><b><span class="tr">Vous l’entendez juste</span></b><span class="tr">Plus de soixante instruments pythagoriciens, avec leur table de mixage.</span></figcaption></figure>
+      <figcaption><b><span class="tr">Vous l’entendez juste</span></b><span class="tr">Plus de soixante instruments pythagoriciens, avec leur table de mixage.</span><a class="hist-go" href="suite/instruments.html" data-local="../website/instruments.html"><span class="tr">Voir les instruments →</span></a></figcaption></figure>
     <figure class="hist"><img src="../media/score-hoja.webp" alt="" loading="lazy">
       <figcaption><b><span class="tr">Vous l’imprimez ou la partagez</span></b><span class="tr">Sur papier, en PDF ou comme fichier .mmf.</span></figcaption></figure>
   </div>

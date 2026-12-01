@@ -68,27 +68,171 @@
 </header>
 
 <main>
+<!-- 2026-12-01 (Mario: «un buen diseño le daría una identidad propia… ¿cómo lo hacemos más Duarte like?» → maqueta → «me gusta mucho, procede»):
+     la página cuenta una historia: la idea grande (#inicio), por qué suena distinto (#por-que, Pitágoras y la música de las esferas),
+     el viaje en cuatro pasos (#viaje), los dos guías (#guias: la aplicación Coach y Salieri), el elenco de las seis apps (#apps),
+     y después lo de siempre: las ventajas una por una, cómo empezar y los temas. Imágenes: media/suite-*.webp (originales en
+     Business/_Landing-Pages/imagenes-suite). Antes: _HISTORY/sitio — antes de la pagina La Suite ilustrada 2026-12-01/ -->
+<style>
+.st-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.st-hero-img{margin:0}
+.st-hero-img img{display:block;width:100%;height:auto;aspect-ratio:1400/1045;object-fit:cover;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.22)}
+@media(max-width:900px){.st-grid{grid-template-columns:1fr;gap:26px}}
+.st-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.st-links .btn-main{display:inline-block;background:var(--gold);color:#fff;padding:13px 22px;border-radius:8px;font-weight:600;text-decoration:none}
+[data-theme="dark"] .st-links .btn-main,[data-theme="gray"] .st-links .btn-main,[data-theme="contrast"] .st-links .btn-main{color:#14120c}
+.st-hilo{display:block;width:100%;height:40px;margin:6px 0 0}
+.st-panel{background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.st-panel>img{display:block;width:100%;height:100%;min-height:280px;object-fit:cover}
+.st-panel .st-txt{padding:30px 32px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.st-panel h2{margin:0;font-size:1.7rem;line-height:1.2}
+.st-panel p{margin:0;max-width:none}
+.st-panel.inv{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.st-panel.inv>img{order:2}
+.st-panel.coach{border-left:6px solid var(--violet)}
+.st-panel.salieri{border-left:6px solid var(--rose);margin-top:20px}
+@media(max-width:820px){.st-panel,.st-panel.inv{grid-template-columns:1fr}.st-panel.inv>img{order:0}.st-panel>img{aspect-ratio:16/10;min-height:0}}
+.st-pasos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+@media(max-width:980px){.st-pasos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.st-pasos{grid-template-columns:1fr}}
+.st-paso{background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column}
+.st-paso img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:1px solid var(--border)}
+.st-paso .st-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex-grow:1}
+.st-paso h3{margin:0;font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.st-n{flex:0 0 30px;height:30px;border-radius:50%;background:var(--gold);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-weight:700;font-size:.95rem}
+.st-paso p{margin:0;font-size:var(--fs-sm);flex-grow:1;max-width:none}
+.st-det{font-family:var(--ff-mono);font-size:.78rem;letter-spacing:.5px;color:var(--textm);border-top:1px solid var(--border);padding-top:9px}
+.st-elenco{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:20px}
+.st-app{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--c);border-radius:var(--rad);padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.st-ini{flex:0 0 50px;height:50px;border-radius:14px;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-weight:800;font-size:1.15rem}
+.st-app .st-nom{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1.5px;color:var(--c);text-transform:uppercase}
+.st-app p{margin:3px 0 6px;font-size:var(--fs-sm);max-width:none}
+.st-app .st-ls{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--ff-mono);font-size:.8rem;letter-spacing:.5px}
+.st-app .st-ls a{color:var(--c);text-decoration:none}
+.st-fin{background:var(--gold);color:#fff;border-radius:var(--rad);padding:30px 34px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.st-fin h2{margin:0;color:#fff;font-size:1.7rem}
+.st-fin p{margin:4px 0 0;color:#fff;max-width:none}
+.st-fin a{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none}
+.st-fin .a1{background:#fff;color:#5A3B0A}
+.st-fin .a2{color:#fff;border:2px solid #fff}
+</style>
 
 <!-- ───────────── INICIO ───────────── -->
 <section id="inicio">
-  <div class="eyebrow"><span class="es">Suite de afinación pitagórica</span><span class="en">Pythagorean tuning suite</span></div>
+  <div class="st-grid">
+  <div>
+  <div class="eyebrow"><span class="es">La ScoreSuite · Music Motion v.2</span><span class="en">The ScoreSuite · Music Motion v.2</span></div>
   <h1>
-    <span class="es">La ScoreSuite — seis aplicaciones que <span class="hl">se escuchan entre sí</span>.</span>
-    <span class="en">The ScoreSuite — six applications that <span class="hl">listen to each other</span>.</span>
+    <span class="es">Tocas, y la <span class="hl">orquesta</span> te sigue.</span>
+    <span class="en">You play, and the <span class="hl">orchestra</span> follows you.</span>
   </h1>
   <p class="lead">
-    <span class="es">Funcionan en el navegador y comparten una misma base: la <a href="https://sites.google.com/view/when-sound-becomes-music/espa%C3%B1ol/sonido-natural/geometr%C3%ADa-del-sonido/intervalos-pitag%C3%B3ricos" target="_blank" rel="noopener" title="El libro — para profundizar">afinación pitagórica</a> pura, de proporciones de 2 y 3, sin los redondeos del temperamento. Lo que se toca en una, las demás lo reciben en el acto: el teclado suena, la partitura lo escribe y la consola lo equilibra.</span>
-    <span class="en">They run in the browser and share one base: pure <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener" title="The book — to go deeper">Pythagorean tuning</a>, from ratios of 2 and 3, without <a href="https://musicmotionsuite.com/faq.html#temperado" title="Frequently asked questions">equal temperament</a>'s rounding. What is played in one, the others receive at once: the keyboard sounds it, the score writes it and the console balances it.</span>
+    <span class="es">Seis aplicaciones en el navegador que trabajan juntas: lo que tocas en tu teclado se escribe en la partitura y suena con más de sesenta instrumentos afinados de oído. <b>No necesitas instalar nada ni saber de informática</b>: la aplicación Coach te guía paso a paso.</span>
+    <span class="en">Six browser apps that work together: what you play on your keyboard is written into the score and sounds with more than sixty instruments tuned by ear. <b>You don’t need to install anything or know about computers</b>: the Coach app guides you step by step.</span>
   </p>
-  <div class="note">
-    <span class="es"><b>Filosofía:</b> sentir primero, nombrar después. Encuentras tu «casa» (la nota o el pulso) tocando; los nombres y la teoría llegan como andamiaje cuando ya lo sientes, guiados por el <b style="color:var(--violet)">Coach</b>.</span>
-    <span class="en"><b>Philosophy:</b> feel first, name later. You find your "home" (the note or the pulse) by playing; names and theory arrive as scaffolding once you feel it, guided by the <b style="color:var(--violet)">Coach</b>.</span>
+  <div class="st-links">
+    <a class="btn-main" href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="es">▶ Escúchalo ahora — gratis</span><span class="en">▶ Hear it now — free</span></a>
+    <a class="btn-launch" href="#viaje" style="--c:var(--teal)"><span class="es">Cómo funciona ↓</span><span class="en">How it works ↓</span></a>
   </div>
-  <p class="small" style="margin-top:16px;color:var(--textd)">
-    <span class="pill mono">mm-sync</span>
-    <span class="es">Las aplicaciones se conectan por un canal común: tocas en una y las demás responden. Corren en el navegador, <b>desde cualquier lugar con internet</b> — en compu, tablet o teléfono, sin instalar nada.</span>
-    <span class="en">The apps connect over one shared channel: play in one and the others respond. They run in the browser, <b>from anywhere with an internet connection</b> — on computer, tablet or phone, nothing to install.</span>
-  </p>
+  </div>
+  <figure class="st-hero-img"><img src="media/suite-principal.webp" alt="" width="1400" height="1045"></figure>
+  </div>
+  <svg class="st-hilo" viewBox="0 0 1136 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C 140 2, 280 38, 420 20 S 700 2, 840 20 S 1060 38, 1136 20" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/><circle cx="420" cy="20" r="5" fill="var(--gold)"/><circle cx="840" cy="20" r="5" fill="var(--gold)"/></svg>
+</section>
+
+<!-- ───────────── POR QUÉ SUENA DISTINTO ───────────── -->
+<section id="por-que">
+  <div class="st-panel">
+    <img src="media/suite-esferas.webp" alt="" loading="lazy">
+    <div class="st-txt">
+      <div class="eyebrow"><span class="es">Por qué suena distinto</span><span class="en">Why it sounds different</span></div>
+      <h2><span class="es">La afinación de Pitágoras, hace 2.500 años</span><span class="en">Pythagoras’ tuning, 2,500 years ago</span></h2>
+      <p><span class="es">Pitágoras dividió una cuerda y escuchó: la mitad suena una octava más alta, y dos tercios, una quinta. Imaginó que los planetas giraban sonando en esas mismas proporciones: la música de las esferas.</span><span class="en">Pythagoras divided a string and listened: half of it sounds an octave higher, and two thirds, a fifth. He imagined the planets turning and sounding in those same ratios: the music of the spheres.</span></p>
+      <p><span class="es">Con esas proporciones exactas, sin redondeos, está afinada toda la suite. Por eso <b>Re♯ y Mi♭ son dos notas distintas</b>, como las oye un violinista o un cantante.</span><span class="en">The whole suite is tuned to those exact ratios, without rounding. That is why <b>D♯ and E♭ are two different notes</b>, as a violinist or a singer hears them.</span></p>
+      <p><span class="es"><a href="https://sites.google.com/view/when-sound-becomes-music/espa%C3%B1ol/sonido-natural/geometr%C3%ADa-del-sonido/intervalos-pitag%C3%B3ricos" target="_blank" rel="noopener"><b>Qué es la afinación pitagórica →</b></a></span><span class="en"><a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener"><b>What Pythagorean tuning is →</b></a></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── EL VIAJE EN CUATRO PASOS ───────────── -->
+<section id="viaje">
+  <div class="eyebrow"><span class="es">Cómo funciona</span><span class="en">How it works</span></div>
+  <h2><span class="es">Tu viaje en cuatro pasos</span><span class="en">Your journey in four steps</span></h2>
+  <p><span class="es">De la primera nota a la obra terminada. Cada paso lo hace una aplicación, y todas se escuchan entre sí.</span><span class="en">From the first note to the finished piece. Each step is done by one app, and they all listen to each other.</span></p>
+  <div class="st-pasos">
+    <div class="st-paso"><img src="media/suite-tocas.webp" alt="" loading="lazy"><div class="st-b">
+      <h3><span class="st-n">1</span><span class="es">Tocas</span><span class="en">You play</span></h3>
+      <p><span class="es">Tu teclado se vuelve un instrumento afinado de oído: Re♯ y Mi♭ son dos teclas distintas.</span><span class="en">Your keyboard becomes an instrument tuned by ear: D♯ and E♭ are two different keys.</span></p>
+      <div class="st-det"><span class="es">Cosmic Keyboard · modo Tonal y Axiomático · más de 60 instrumentos</span><span class="en">Cosmic Keyboard · Tonal and Axiomatic modes · more than 60 instruments</span></div>
+    </div></div>
+    <div class="st-paso"><img src="media/suite-escribes.webp" alt="" loading="lazy"><div class="st-b">
+      <h3><span class="st-n">2</span><span class="es">Escribes</span><span class="en">You write</span></h3>
+      <p><span class="es">Lo que tocas aparece en la partitura, nota por nota, en la tonalidad que eliges.</span><span class="en">What you play appears in the score, note by note, in the key you choose.</span></p>
+      <div class="st-det"><span class="es">Score Editor · teclado o ratón · grados en oro</span><span class="en">Score Editor · keyboard or mouse · degrees in gold</span></div>
+    </div></div>
+    <div class="st-paso"><img src="media/suite-orquesta.webp" alt="" loading="lazy"><div class="st-b">
+      <h3><span class="st-n">3</span><span class="es">La orquesta suena contigo</span><span class="en">The orchestra plays with you</span></h3>
+      <p><span class="es">Reparte la obra entre hasta 32 instrumentos y estudia tu parte con los demás sonando.</span><span class="en">Share the piece among up to 32 instruments and practise your part with the others playing.</span></p>
+      <div class="st-det"><span class="es">Console · 32 canales · solo y silencio · grabación WAV</span><span class="en">Console · 32 channels · solo and mute · WAV recording</span></div>
+    </div></div>
+    <div class="st-paso"><img src="media/suite-compartes.webp" alt="" loading="lazy"><div class="st-b">
+      <h3><span class="st-n">4</span><span class="es">Lo compartes</span><span class="en">You share it</span></h3>
+      <p><span class="es">Imprime la obra, envíala a tus alumnos o ábrela en otro programa.</span><span class="en">Print the piece, send it to your students or open it in another program.</span></p>
+      <div class="st-det">PDF · MMF · MusicXML · MIDI · WAV</div>
+    </div></div>
+  </div>
+</section>
+
+<!-- ───────────── LOS DOS GUÍAS ───────────── -->
+<section id="guias">
+  <div class="st-panel coach">
+    <img src="media/suite-coach.webp" alt="" loading="lazy">
+    <div class="st-txt">
+      <div class="eyebrow" style="color:var(--violet)"><span class="es">Tu guía</span><span class="en">Your guide</span></div>
+      <h2><span class="es">No estás solo: la aplicación Coach te acompaña</span><span class="en">You are not alone: the Coach app is by your side</span></h2>
+      <p><span class="es">Te propone ejercicios uno detrás de otro, te avisa cuando una nota choca y te explica por qué, en cinco idiomas. Para quien empieza desde cero y para quien ya estudia armonía, contrapunto y orquestación.</span><span class="en">It suggests exercises one after another, warns you when a note clashes and explains why, in five languages. For those starting from scratch and for those already studying harmony, counterpoint and orchestration.</span></p>
+      <div class="st-links" style="margin-top:6px"><a class="btn-launch" href="coach.html" style="--c:var(--violet)"><span class="es">Conocer la aplicación Coach →</span><span class="en">Meet the Coach app →</span></a></div>
+    </div>
+  </div>
+  <div class="st-panel salieri inv">
+    <img src="media/suite-salieri.webp" alt="" loading="lazy">
+    <div class="st-txt">
+      <div class="eyebrow" style="color:var(--rose)"><span class="es">Para escuelas de música y conservatorios</span><span class="en">For music schools and conservatories</span></div>
+      <h2><span class="es">Y cuando quieras más, te espera Salieri</span><span class="en">And when you want more, Salieri awaits you</span></h2>
+      <p><span class="es">En el Salieri Atelier, el maestro exigente de la suite te enseña contrapunto, armonía, orquestación y dirección, con las máquinas de fugas y de armonía. Corrige como un maestro de verdad: con paciencia, pero sin dejar pasar una quinta paralela.</span><span class="en">In the Salieri Atelier, the suite’s demanding master teaches you counterpoint, harmony, orchestration and conducting, with the fugue and harmony machines. He corrects like a real master: patiently, but without letting a parallel fifth slip by.</span></p>
+      <div class="st-links" style="margin-top:6px"><a class="btn-launch" href="coach.html#salieri" style="--c:var(--rose)"><span class="es">Conocer el Salieri Atelier →</span><span class="en">Meet the Salieri Atelier →</span></a></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ───────────── APPS ───────────── -->
+<section id="apps">
+  <div class="eyebrow"><span class="es">Las apps</span><span class="en">The apps</span></div>
+  <h2><span class="es">Seis aplicaciones, un solo instrumento</span><span class="en">Six apps, one instrument</span></h2>
+  <p><span class="es">Cada aplicación hace una cosa y la hace bien; juntas forman el instrumento.</span><span class="en">Each app does one thing and does it well; together they form the instrument.</span></p>
+  <div class="st-elenco">
+    <div class="st-app" style="--c:var(--blue)"><div class="st-ini">K</div><div><div class="st-nom">Cosmic Keyboard</div>
+      <p><span class="es">El instrumento: suena todo lo que tocas, afinado de oído.</span><span class="en">The instrument: everything you play sounds, tuned by ear.</span></p>
+      <div class="st-ls"><a href="../apps/mmk-scorekeyboard.html"><span class="es">▶ Abrir</span><span class="en">▶ Open</span></a><a href="keyboard.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a><a href="keyboard-shortcuts.html"><span class="es">⌨ Atajos</span><span class="en">⌨ Shortcuts</span></a></div></div></div>
+    <div class="st-app" style="--c:var(--gold)"><div class="st-ini">S</div><div><div class="st-nom">Score Editor</div>
+      <p><span class="es">La partitura: escribe y toca por grados de la tonalidad.</span><span class="en">The score: write and play by degrees of the key.</span></p>
+      <div class="st-ls"><a href="../apps/mm-score-page.html?demo&amp;file=../suite/demos/seikilos.mmf&amp;page"><span class="es">▶ Demo: Seikilos</span><span class="en">▶ Demo: Seikilos</span></a><a href="score.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a><a href="score-shortcuts.html"><span class="es">⌨ Atajos</span><span class="en">⌨ Shortcuts</span></a></div></div></div>
+    <div class="st-app" style="--c:var(--teal)"><div class="st-ini">C</div><div><div class="st-nom">Console</div>
+      <p><span class="es">La mezcla: cada instrumento en su lugar y a su volumen.</span><span class="en">The mix: each instrument in its place and at its volume.</span></p>
+      <div class="st-ls"><a href="console.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a></div></div></div>
+    <div class="st-app" style="--c:var(--rose)"><div class="st-ini">R</div><div><div class="st-nom">Register Response</div>
+      <p><span class="es">El timbre: cómo responde cada registro del instrumento.</span><span class="en">The timbre: how each register of the instrument responds.</span></p>
+      <div class="st-ls"><a href="register.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a></div></div></div>
+    <div class="st-app" style="--c:#6aa832"><div class="st-ini">P</div><div><div class="st-nom">Player</div>
+      <p><span class="es">El copista: abre un archivo MIDI y lo vuelve partitura.</span><span class="en">The copyist: opens a MIDI file and turns it into a score.</span></p>
+      <div class="st-ls"><a href="player.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a></div></div></div>
+    <div class="st-app" style="--c:var(--violet)"><div class="st-ini">Co</div><div><div class="st-nom">Coach</div>
+      <p><span class="es">El guía: ejercicios y consejos, a tu ritmo.</span><span class="en">The guide: exercises and advice, at your own pace.</span></p>
+      <div class="st-ls"><a href="coach.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a><a href="ejercicios/index.html"><span class="es">Ejercicios →</span><span class="en">Exercises →</span></a></div></div></div>
+  </div>
 </section>
 
 <!-- ───────────── VENTAJAS ───────────── -->
@@ -175,125 +319,6 @@
       <div style="--c:var(--violet)"><span class="es"><b>Escuelas de música y conservatorios:</b> contrapunto, armonía, orquestación y dirección con Salieri, el maestro exigente de la suite, y las máquinas de fugas y de armonía. <a href="coach.html#salieri">Conocer el Music School Coach →</a></span><span class="en"><b>Music schools and conservatoires:</b> counterpoint, harmony, orchestration and conducting with Salieri, the suite's demanding master, and the fugue and harmony machines. <a href="coach.html#salieri">Meet the Music School Coach →</a></span></div>
     </div>
     <p><span class="es">La suite puede usarla todo el mundo. Los colegios, las escuelas de música y los conservatorios tienen además un programa propio, con condiciones especiales para todo el curso, que se acuerdan directamente con Music Motion. <a href="../contacto.html">Contacto →</a> · <a href="../colegios.html">El programa para colegios →</a></span><span class="en">The suite is for everybody to use. Schools, music schools and conservatoires also have a programme of their own, with special terms for the whole school year, arranged directly with Music Motion. <a href="../contacto.html">Contact →</a> · <a href="../colegios.html">The schools programme →</a></span></p>
-  </div>
-</section>
-
-<!-- ───────────── APPS ───────────── -->
-<section id="apps">
-  <div class="eyebrow"><span class="es">Las apps</span><span class="en">The apps</span></div>
-  <h2><span class="es">Una herramienta para cada función</span><span class="en">One tool per role</span></h2>
-  <p><span class="es">Cada aplicación hace una cosa y la hace bien; juntas forman el instrumento.</span><span class="en">Each app does one thing well; together they form the instrument.</span></p>
-
-  <div class="apps">
-
-    <div class="app" style="--c:var(--blue)">
-      <div class="app-media" data-label="Cosmic Keyboard">
-        <img src="media/keyboard.webp" alt="Cosmic Keyboard" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Cosmic Keyboard</div>
-      <h3><span class="es">El motor de sonido</span><span class="en">The sound engine</span></h3>
-      <p><span class="es">El corazón: la única aplicación que produce sonido para toda la suite. Cada tecla está dividida — arriba la altura pitagórica pura, abajo una franja temperada (<a href="https://musicmotionsuite.com/faq.html#12-tet" title="Preguntas frecuentes">12-TET</a>) para comparar.</span><span class="en">The heart: the only app that makes sound for the whole suite. Each key is split — pure Pythagorean pitch on top, an equal-tempered (<a href="https://musicmotionsuite.com/faq.html#12-tet" title="Frequently asked questions">12-TET</a>) strip below to compare.</span></p>
-      <ul>
-        <li><span class="es">Sistemas: Axiomático (pitagórico), 12-TET y Tonal (por grados)</span><span class="en">Systems: Axiomatic (Pythagorean), 12-TET and Tonal (by degree)</span></li>
-        <li><span class="es">↑/↓ inflexionan la nota sostenida por apotome (tope ♯♯/♭♭)</span><span class="en">↑/↓ inflect the held note by an apotome (capped at ♯♯/♭♭)</span></li>
-        <li><span class="es">Fila HiFi: reverb · tono · calidez · balance L/R</span><span class="en">HiFi row: reverb · tone · warmth · L/R balance</span></li>
-      </ul>
-      <p class="tocalo" style="margin:14px 0 0;font-size:.95rem;color:var(--textm)"><span class="es">Tócalo ya: el teclado de tu computadora es el instrumento. <a href="keyboard-shortcuts.html" style="color:var(--gold)">Ver los atajos →</a></span><span class="en">Play it right away: your computer keyboard is the instrument. <a href="keyboard-shortcuts.html" style="color:var(--gold)">See the shortcuts →</a></span></p>
-      <a class="card-link" href="../apps/mmk-scorekeyboard.html"><span class="es">▶ Abrir →</span><span class="en">▶ Open →</span></a>
-      <a class="card-link" href="keyboard.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a>
-      <a class="card-link" href="keyboard-shortcuts.html"><span class="es">⌨ Atajos →</span><span class="en">⌨ Shortcuts →</span></a>
-      </div>
-    </div>
-
-    <div class="app" style="--c:var(--gold)">
-      <div class="app-media" data-label="Score Editor">
-        <img src="media/score.webp" alt="Score Editor" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Score Editor</div>
-      <h3><span class="es">La partitura</span><span class="en">The score</span></h3>
-      <p><span class="es">Escribes música por canales. Su minikeyboard en modo TODAL permite tocar por grados de la tonalidad (en Fa mayor, el grado IV suena Si♭, de forma automática).</span><span class="en">You write music by channels. Its minikeyboard in TODAL mode lets you play by scale degrees (in F major, degree IV sounds B♭, automatically).</span></p>
-      <p><span class="es">Imprime en papel o en PDF, y saca las <b>partes por instrumento</b>: se eligen los canales en el panel y el botón PRINT VIEW los abre maquetados como la hoja.</span><span class="en">It prints on paper or to PDF, and extracts <b>parts by instrument</b>: pick the channels in the panel and the PRINT VIEW button opens them laid out as the sheet.</span></p>
-      <ul>
-        <li><span class="es">Resolución diatónica por armadura, etiquetas de grado en oro</span><span class="en">Diatonic resolution by key signature, gold degree labels</span></li>
-        <li><span class="es">Botón de modo: WRITE → TODAL PLAY → TODAL WRITE</span><span class="en">Mode button: WRITE → TODAL PLAY → TODAL WRITE</span></li>
-        <li><span class="es">Eliges la tónica y la armadura se ajusta sola</span><span class="en">Pick the tonic and the key signature sets itself</span></li>
-      </ul>
-      <p class="tocalo" style="margin:14px 0 0;font-size:.95rem;color:var(--textm)"><span class="es">Escúchalo ya: el <i>Epitafio de Seikilos</i> (siglo I), con su letra en griego atada a las notas y la traducción debajo, suena solo en la demo. Con <b>PAGE</b> lo ves como hoja y con <b>PRINT</b> lo imprimes.</span><span class="en">Hear it now: the <i>Epitaph of Seikilos</i> (1st century), with its Greek lyrics tied to the notes and the translation below, plays by itself in the demo. With <b>PAGE</b> you see it as a sheet and with <b>PRINT</b> you print it.</span></p>
-      <a class="card-link" href="../apps/mm-score-page.html?demo&amp;file=../suite/demos/seikilos.mmf&amp;page"><span class="es">▶ Demo: Seikilos →</span><span class="en">▶ Demo: Seikilos →</span></a>
-      <a class="card-link" href="score.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a>
-      <a class="card-link" href="score-shortcuts.html"><span class="es">⌨ Atajos →</span><span class="en">⌨ Shortcuts →</span></a>
-      </div>
-    </div>
-
-    <div class="app" style="--c:var(--teal)">
-      <div class="app-media" data-label="Console">
-        <img src="media/console.webp" alt="Console" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Console</div>
-      <h3><span class="es">La mezcla</span><span class="en">The mixer</span></h3>
-      <p><span class="es">El equilibrio entre los instrumentos de la partitura: volumen y silencio por canal, y el volumen maestro común a la suite.</span><span class="en">The balance between the score's instruments: per-channel volume and mute, plus the master volume shared across the suite.</span></p>
-      <ul>
-        <li><span class="es">Faders por canal y master</span><span class="en">Per-channel faders + master</span></li>
-        <li><span class="es">Transporte de reproducción (play/pausa/stop)</span><span class="en">Playback transport (play/pause/stop)</span></li>
-      </ul>
-      <a class="card-link" href="console.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a>
-      </div>
-    </div>
-
-    <div class="app" style="--c:var(--rose)">
-      <div class="app-media" data-label="Register Response">
-        <img src="media/register.webp" alt="Register Response" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Register Response</div>
-      <h3><span class="es">La respuesta del registro</span><span class="en">Register response</span></h3>
-      <p><span class="es">Explora cómo responde cada registro del instrumento a lo largo del teclado.</span><span class="en">Explore how each register of the instrument responds across the keyboard.</span></p>
-      <ul>
-        <li><span class="es">Banco de pruebas de timbre y registro</span><span class="en">Timbre & register test bench</span></li>
-      </ul>
-      <a class="card-link" href="register.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a>
-      </div>
-    </div>
-
-    <div class="app" style="--c:#6aa832">
-      <div class="app-media" data-label="Player">
-        <img src="media/player.webp" alt="Player" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Player</div>
-      <h3><span class="es">El copista</span><span class="en">The Copyist</span></h3>
-      <p><span class="es">Carga <a href="https://musicmotionsuite.com/faq.html#midi" title="Preguntas frecuentes">MIDI</a> y lo acuña como MMF — el formato nativo, con la identidad pitagórica exacta de cada nota. Transporte maestro de la suite; suena en el Cosmic.</span><span class="en">Loads <a href="https://musicmotionsuite.com/faq.html#midi" title="Frequently asked questions">MIDI</a> and mints it as MMF — the native format, with each note's exact Pythagorean identity. The suite's master transport; it sounds through the Cosmic.</span></p>
-      <ul>
-        <li><span class="es">MIDI → MMF organizado por la armadura del archivo</span><span class="en">MIDI → MMF organized by the file's key signature</span></li>
-        <li><span class="es">Score Intelligence: identifica la obra y sus tempos (con Claude)</span><span class="en">Score Intelligence: identifies the piece and its tempos (with Claude)</span></li>
-      </ul>
-      <a class="card-link" href="player.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a>
-      </div>
-    </div>
-
-    <div class="app" style="--c:var(--violet)">
-      <div class="app-media" data-label="Coach">
-        <img src="media/coach.webp" alt="Coach" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Coach</div>
-      <h3><span class="es">El asesor</span><span class="en">The advisor</span></h3>
-      <p><span class="es">Escucha la suite en silencio y aparece cuando hace falta. Y ahora además <b>enseña</b>: conduce el juego de composición, donde empiezas con una melodía modelo y terminas con una obra a cuatro voces escrita por ti, sin haber estudiado teoría.</span><span class="en">Listens to the suite silently and surfaces when needed. And now it also <b>teaches</b>: it leads the composition game, where you start from a model melody and end with a four-voice piece written by you, without having studied theory.</span></p>
-      <ul>
-        <li><span class="es">🎓 en las 4 apps: un clic lo despierta o lo duerme — nunca es una imposición</span><span class="en">🎓 in all 4 apps: one click wakes or sleeps it — never imposed</span></li>
-        <li><span class="es"><b>Nivel 1 completo</b>: seis etapas, de la melodía al cuarteto, y una ★ al terminar</span><span class="en"><b>Level 1 complete</b>: six stages, from melody to quartet, and a ★ at the end</span></li>
-        <li><span class="es">Te avisa de los saltos difíciles y de las <a href="https://sites.google.com/view/when-sound-becomes-music/espa%C3%B1ol/sonido-natural/geometr%C3%ADa-del-sonido/quinta-perfecta" target="_blank" rel="noopener" title="El libro — para profundizar">quintas</a> paralelas — avisos, nunca bloqueos</span><span class="en">It flags hard leaps and parallel <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-fifth" target="_blank" rel="noopener" title="The book — to go deeper">fifths</a> — warnings, never blocks</span></li>
-        <li><span class="es">Solfeo básico, técnico (vigila las apps) y estilos (Barroco, Clásico…)</span><span class="en">Basic solfège, technical (watches the apps) and styles (Baroque, Classical…)</span></li>
-        <li><span class="es">El pulso rítmico: latido visible y tap-tempo</span><span class="en">The rhythmic pulse: visible beat + tap-tempo</span></li>
-      </ul>
-      <a class="card-link" href="coach.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a>
-      <a class="card-link" href="ejercicios/index.html"><span class="es">Ejercicios →</span><span class="en">Exercises →</span></a>
-      </div>
-    </div>
-
   </div>
 </section>
 
@@ -402,6 +427,15 @@
     <span class="en"><b>Ready to practise?</b> The <a href="ejercicios/index.html">Exercises</a> take you step by step: you play the piece from the keyboard and then write it in the Score.</span>
   </div>
 
+</section>
+
+<!-- ───────────── EMPIEZA HOY ───────────── -->
+<section id="empieza" style="border-bottom:none">
+  <div class="st-fin">
+    <div><h2><span class="es">Empieza hoy</span><span class="en">Start today</span></h2>
+      <p><span class="es">Ver y escribir partituras es gratis. Para oírlas, tienes 7 días de regalo.</span><span class="en">Viewing and writing scores is free. To hear them, you get 7 days on the house.</span></p></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="a1" href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="es">▶ Escúchalo ahora — gratis</span><span class="en">▶ Hear it now — free</span></a><a class="a2" href="../index.html#cuanto-cuesta"><span class="es">Cuánto cuesta →</span><span class="en">How much it costs →</span></a></div>
+  </div>
 </section>
 
 </main>

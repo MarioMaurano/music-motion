@@ -68,27 +68,171 @@
 </header>
 
 <main>
+<!-- 2026-12-01 (Mario: «un buen diseño le daría una identidad propia… ¿cómo lo hacemos más Duarte like?» → maqueta → «me gusta mucho, procede»):
+     la página cuenta una historia: la idea grande (#inicio), por qué suena distinto (#por-que, Pitágoras y la música de las esferas),
+     el viaje en cuatro pasos (#viaje), los dos guías (#guias: la aplicación Coach y Salieri), el elenco de las seis apps (#apps),
+     y después lo de siempre: las ventajas una por una, cómo empezar y los temas. Imágenes: media/suite-*.webp (originales en
+     Business/_Landing-Pages/imagenes-suite). Antes: _HISTORY/sitio — antes de la pagina La Suite ilustrada 2026-12-01/ -->
+<style>
+.st-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.st-hero-img{margin:0}
+.st-hero-img img{display:block;width:100%;height:auto;aspect-ratio:1400/1045;object-fit:cover;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.22)}
+@media(max-width:900px){.st-grid{grid-template-columns:1fr;gap:26px}}
+.st-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.st-links .btn-main{display:inline-block;background:var(--gold);color:#fff;padding:13px 22px;border-radius:8px;font-weight:600;text-decoration:none}
+[data-theme="dark"] .st-links .btn-main,[data-theme="gray"] .st-links .btn-main,[data-theme="contrast"] .st-links .btn-main{color:#14120c}
+.st-hilo{display:block;width:100%;height:40px;margin:6px 0 0}
+.st-panel{background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.st-panel>img{display:block;width:100%;height:100%;min-height:280px;object-fit:cover}
+.st-panel .st-txt{padding:30px 32px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.st-panel h2{margin:0;font-size:1.7rem;line-height:1.2}
+.st-panel p{margin:0;max-width:none}
+.st-panel.inv{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.st-panel.inv>img{order:2}
+.st-panel.coach{border-left:6px solid var(--violet)}
+.st-panel.salieri{border-left:6px solid var(--rose);margin-top:20px}
+@media(max-width:820px){.st-panel,.st-panel.inv{grid-template-columns:1fr}.st-panel.inv>img{order:0}.st-panel>img{aspect-ratio:16/10;min-height:0}}
+.st-pasos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+@media(max-width:980px){.st-pasos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.st-pasos{grid-template-columns:1fr}}
+.st-paso{background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column}
+.st-paso img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:1px solid var(--border)}
+.st-paso .st-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex-grow:1}
+.st-paso h3{margin:0;font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.st-n{flex:0 0 30px;height:30px;border-radius:50%;background:var(--gold);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-weight:700;font-size:.95rem}
+.st-paso p{margin:0;font-size:var(--fs-sm);flex-grow:1;max-width:none}
+.st-det{font-family:var(--ff-mono);font-size:.78rem;letter-spacing:.5px;color:var(--textm);border-top:1px solid var(--border);padding-top:9px}
+.st-elenco{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:20px}
+.st-app{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--c);border-radius:var(--rad);padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.st-ini{flex:0 0 50px;height:50px;border-radius:14px;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-weight:800;font-size:1.15rem}
+.st-app .st-nom{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1.5px;color:var(--c);text-transform:uppercase}
+.st-app p{margin:3px 0 6px;font-size:var(--fs-sm);max-width:none}
+.st-app .st-ls{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--ff-mono);font-size:.8rem;letter-spacing:.5px}
+.st-app .st-ls a{color:var(--c);text-decoration:none}
+.st-fin{background:var(--gold);color:#fff;border-radius:var(--rad);padding:30px 34px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.st-fin h2{margin:0;color:#fff;font-size:1.7rem}
+.st-fin p{margin:4px 0 0;color:#fff;max-width:none}
+.st-fin a{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none}
+.st-fin .a1{background:#fff;color:#5A3B0A}
+.st-fin .a2{color:#fff;border:2px solid #fff}
+</style>
 
 <!-- ───────────── INICIO ───────────── -->
 <section id="inicio">
-  <div class="eyebrow"><span class="tr">Suite in pythagoreischer Stimmung</span></div>
+  <div class="st-grid">
+  <div>
+  <div class="eyebrow"><span class="tr">Die ScoreSuite · Music Motion v.2</span></div>
   <h1>
     
-    <span class="tr">Die ScoreSuite — sechs Anwendungen, die <span class="hl">einander zuhören</span>.</span>
+    <span class="tr">Du spielst, und das <span class="hl">Orchester</span> folgt dir.</span>
   </h1>
   <p class="lead">
     
-    <span class="tr">Sie laufen im Browser und teilen eine gemeinsame Grundlage: die reine <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener" title="Das Buch — zum Vertiefen">pythagoreische Stimmung</a>, aus Verhältnissen von 2 und 3, ohne die Rundungen der <a href="https://musicmotionsuite.com/faq.html?lang=de#temperado" title="Häufige Fragen">gleichstufigen Stimmung</a>. Was in einer gespielt wird, empfangen die anderen sofort: Die Tastatur lässt es erklingen, die Partitur schreibt es auf, und das Mischpult gleicht es aus.</span>
+    <span class="tr">Sechs Browser-Apps, die zusammenarbeiten: Was du auf deiner Tastatur spielst, wird in die Partitur geschrieben und klingt mit mehr als sechzig nach Gehör gestimmten Instrumenten. <b>Du musst nichts installieren und dich nicht mit Computern auskennen</b>: Die Coach-App führt dich Schritt für Schritt.</span>
   </p>
-  <div class="note">
-    
-    <span class="tr"><b>Philosophie:</b> erst fühlen, dann benennen. Dein „Zuhause“ (den Ton oder den Puls) findest du beim Spielen; Namen und Theorie kommen als Gerüst, sobald du es fühlst, begleitet vom <b style="color:var(--violet)">Coach</b>.</span>
+  <div class="st-links">
+    <a class="btn-main" href="../../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="tr">▶ Jetzt anhören — kostenlos</span></a>
+    <a class="btn-launch" href="#viaje" style="--c:var(--teal)"><span class="tr">So funktioniert es ↓</span></a>
   </div>
-  <p class="small" style="margin-top:16px;color:var(--textd)">
-    <span class="pill mono">mm-sync</span>
-    
-    <span class="tr">Die Apps verbinden sich über einen einzigen gemeinsamen Kanal: Spielst du in einer, antworten die anderen. Sie laufen im Browser, <b>überall mit Internetverbindung</b> — auf Computer, Tablet oder Handy, ohne etwas zu installieren.</span>
-  </p>
+  </div>
+  <figure class="st-hero-img"><img src="../../suite/media/suite-principal.webp" alt="" width="1400" height="1045"></figure>
+  </div>
+  <svg class="st-hilo" viewBox="0 0 1136 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C 140 2, 280 38, 420 20 S 700 2, 840 20 S 1060 38, 1136 20" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/><circle cx="420" cy="20" r="5" fill="var(--gold)"/><circle cx="840" cy="20" r="5" fill="var(--gold)"/></svg>
+</section>
+
+<!-- ───────────── POR QUÉ SUENA DISTINTO ───────────── -->
+<section id="por-que">
+  <div class="st-panel">
+    <img src="../../suite/media/suite-esferas.webp" alt="" loading="lazy">
+    <div class="st-txt">
+      <div class="eyebrow"><span class="tr">Warum es anders klingt</span></div>
+      <h2><span class="tr">Die Stimmung des Pythagoras, vor 2500 Jahren</span></h2>
+      <p><span class="tr">Pythagoras teilte eine Saite und hörte zu: Die Hälfte klingt eine Oktave höher, zwei Drittel eine Quinte. Er stellte sich vor, dass die Planeten in denselben Verhältnissen kreisen und klingen: die Sphärenmusik.</span></p>
+      <p><span class="tr">Die ganze Suite ist in diesen exakten Verhältnissen gestimmt, ohne Rundungen. Deshalb sind <b>Dis und Es zwei verschiedene Töne</b>, so wie ein Geiger oder ein Sänger sie hört.</span></p>
+      <p><span class="tr"><a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener"><b>Was pythagoreische Stimmung ist →</b></a></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── EL VIAJE EN CUATRO PASOS ───────────── -->
+<section id="viaje">
+  <div class="eyebrow"><span class="tr">So funktioniert es</span></div>
+  <h2><span class="tr">Deine Reise in vier Schritten</span></h2>
+  <p><span class="tr">Vom ersten Ton bis zum fertigen Werk. Jeden Schritt übernimmt eine App, und alle hören aufeinander.</span></p>
+  <div class="st-pasos">
+    <div class="st-paso"><img src="../../suite/media/suite-tocas.webp" alt="" loading="lazy"><div class="st-b">
+      <h3><span class="st-n">1</span><span class="tr">Du spielst</span></h3>
+      <p><span class="tr">Deine Tastatur wird zu einem nach Gehör gestimmten Instrument: Dis und Es sind zwei verschiedene Tasten.</span></p>
+      <div class="st-det"><span class="tr">Cosmic Keyboard · Tonaler und Axiomatischer Modus · mehr als 60 Instrumente</span></div>
+    </div></div>
+    <div class="st-paso"><img src="../../suite/media/suite-escribes.webp" alt="" loading="lazy"><div class="st-b">
+      <h3><span class="st-n">2</span><span class="tr">Du schreibst</span></h3>
+      <p><span class="tr">Was du spielst, erscheint in der Partitur, Note für Note, in der Tonart, die du wählst.</span></p>
+      <div class="st-det"><span class="tr">Score Editor · Tastatur oder Maus · Stufen in Gold</span></div>
+    </div></div>
+    <div class="st-paso"><img src="../../suite/media/suite-orquesta.webp" alt="" loading="lazy"><div class="st-b">
+      <h3><span class="st-n">3</span><span class="tr">Das Orchester spielt mit dir</span></h3>
+      <p><span class="tr">Verteile das Werk auf bis zu 32 Instrumente und übe deine Stimme, während die anderen spielen.</span></p>
+      <div class="st-det"><span class="tr">Console · 32 Kanäle · Solo und Stumm · WAV-Aufnahme</span></div>
+    </div></div>
+    <div class="st-paso"><img src="../../suite/media/suite-compartes.webp" alt="" loading="lazy"><div class="st-b">
+      <h3><span class="st-n">4</span><span class="tr">Du teilst es</span></h3>
+      <p><span class="tr">Drucke das Werk aus, schick es deinen Schülern oder öffne es in einem anderen Programm.</span></p>
+      <div class="st-det">PDF · MMF · MusicXML · MIDI · WAV</div>
+    </div></div>
+  </div>
+</section>
+
+<!-- ───────────── LOS DOS GUÍAS ───────────── -->
+<section id="guias">
+  <div class="st-panel coach">
+    <img src="../../suite/media/suite-coach.webp" alt="" loading="lazy">
+    <div class="st-txt">
+      <div class="eyebrow" style="color:var(--violet)"><span class="tr">Dein Begleiter</span></div>
+      <h2><span class="tr">Du bist nicht allein: Die Coach-App begleitet dich</span></h2>
+      <p><span class="tr">Sie schlägt dir Übungen vor, eine nach der anderen, warnt dich, wenn eine Note nicht passt, und erklärt dir warum, in fünf Sprachen. Für alle, die bei null anfangen, und für alle, die schon Harmonielehre, Kontrapunkt und Orchestrierung studieren.</span></p>
+      <div class="st-links" style="margin-top:6px"><a class="btn-launch" href="coach.html" style="--c:var(--violet)"><span class="tr">Die Coach-App kennenlernen →</span></a></div>
+    </div>
+  </div>
+  <div class="st-panel salieri inv">
+    <img src="../../suite/media/suite-salieri.webp" alt="" loading="lazy">
+    <div class="st-txt">
+      <div class="eyebrow" style="color:var(--rose)"><span class="tr">Für Musikschulen und Konservatorien</span></div>
+      <h2><span class="tr">Und wenn du mehr willst, wartet Salieri auf dich</span></h2>
+      <p><span class="tr">Im Salieri Atelier lehrt dich der anspruchsvolle Meister der Suite Kontrapunkt, Harmonielehre, Orchestrierung und Dirigieren, mit den Fugen- und Harmoniemaschinen. Er korrigiert wie ein echter Meister: geduldig, aber ohne eine Quintparallele durchgehen zu lassen.</span></p>
+      <div class="st-links" style="margin-top:6px"><a class="btn-launch" href="coach.html#salieri" style="--c:var(--rose)"><span class="tr">Das Salieri Atelier kennenlernen →</span></a></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ───────────── APPS ───────────── -->
+<section id="apps">
+  <div class="eyebrow"><span class="tr">Die Apps</span></div>
+  <h2><span class="tr">Sechs Apps, ein Instrument</span></h2>
+  <p><span class="tr">Jede App macht eine Sache, und die macht sie gut; zusammen bilden sie das Instrument.</span></p>
+  <div class="st-elenco">
+    <div class="st-app" style="--c:var(--blue)"><div class="st-ini">K</div><div><div class="st-nom">Cosmic Keyboard</div>
+      <p><span class="tr">Das Instrument: Alles, was du spielst, klingt – nach Gehör gestimmt.</span></p>
+      <div class="st-ls"><a href="../../apps/mmk-scorekeyboard.html"><span class="tr">▶ Öffnen</span></a><a href="keyboard.html"><span class="tr">Details ansehen →</span></a><a href="keyboard-shortcuts.html"><span class="tr">⌨ Tastenkürzel</span></a></div></div></div>
+    <div class="st-app" style="--c:var(--gold)"><div class="st-ini">S</div><div><div class="st-nom">Score Editor</div>
+      <p><span class="tr">Die Partitur: nach Stufen der Tonart schreiben und spielen.</span></p>
+      <div class="st-ls"><a href="../../apps/mm-score-page.html?demo&amp;file=../suite/demos/seikilos.mmf&amp;page"><span class="tr">▶ Demo: Seikilos</span></a><a href="score.html"><span class="tr">Details ansehen →</span></a><a href="score-shortcuts.html"><span class="tr">⌨ Tastenkürzel</span></a></div></div></div>
+    <div class="st-app" style="--c:var(--teal)"><div class="st-ini">C</div><div><div class="st-nom">Console</div>
+      <p><span class="tr">Die Mischung: jedes Instrument an seinem Platz und in seiner Lautstärke.</span></p>
+      <div class="st-ls"><a href="console.html"><span class="tr">Details ansehen →</span></a></div></div></div>
+    <div class="st-app" style="--c:var(--rose)"><div class="st-ini">R</div><div><div class="st-nom">Register Response</div>
+      <p><span class="tr">Die Klangfarbe: wie jedes Register des Instruments reagiert.</span></p>
+      <div class="st-ls"><a href="register.html"><span class="tr">Details ansehen →</span></a></div></div></div>
+    <div class="st-app" style="--c:#6aa832"><div class="st-ini">P</div><div><div class="st-nom">Player</div>
+      <p><span class="tr">Der Kopist: öffnet eine MIDI-Datei und macht eine Partitur daraus.</span></p>
+      <div class="st-ls"><a href="player.html"><span class="tr">Details ansehen →</span></a></div></div></div>
+    <div class="st-app" style="--c:var(--violet)"><div class="st-ini">Co</div><div><div class="st-nom">Coach</div>
+      <p><span class="tr">Der Begleiter: Übungen und Ratschläge, in deinem Tempo.</span></p>
+      <div class="st-ls"><a href="coach.html"><span class="tr">Details ansehen →</span></a><a href="ejercicios/index.html"><span class="tr">Übungen →</span></a></div></div></div>
+  </div>
 </section>
 
 <!-- ───────────── VENTAJAS ───────────── -->
@@ -175,125 +319,6 @@
       <div style="--c:var(--violet)"><span class="tr"><b>Musikschulen und Konservatorien:</b> Kontrapunkt, Harmonielehre, Orchestrierung und Dirigieren mit Salieri, dem anspruchsvollen Meister der Suite, und die Fugen- und die Harmoniemaschine. <a href="coach.html#salieri">Den Music School Coach kennenlernen →</a></span></div>
     </div>
     <p><span class="tr">Die Suite steht allen offen. Schulen, Musikschulen und Konservatorien haben zudem ein eigenes Programm mit besonderen Bedingungen für das ganze Schuljahr, direkt mit Music Motion zu vereinbaren. <a href="../contacto.html">Kontakt →</a> · <a href="../colegios.html">Das Programm für Schulen →</a></span></p>
-  </div>
-</section>
-
-<!-- ───────────── APPS ───────────── -->
-<section id="apps">
-  <div class="eyebrow"><span class="tr">Die Apps</span></div>
-  <h2><span class="tr">Ein Werkzeug pro Aufgabe</span></h2>
-  <p><span class="tr">Jede App macht eine Sache gut; zusammen bilden sie das Instrument.</span></p>
-
-  <div class="apps">
-
-    <div class="app" style="--c:var(--blue)">
-      <div class="app-media" data-label="Cosmic Keyboard">
-        <img src="../../suite/media/keyboard.webp" alt="Cosmic Keyboard" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Cosmic Keyboard</div>
-      <h3><span class="tr">Die Klang-Engine</span></h3>
-      <p><span class="tr">Das Herz: die einzige App, die für die ganze Suite Klang erzeugt. Jede Taste ist geteilt — oben die reine pythagoreische Tonhöhe, unten ein gleichstufiger Streifen (<a href="https://musicmotionsuite.com/faq.html?lang=de#12-tet" title="Häufige Fragen">12-TET</a>) zum Vergleich.</span></p>
-      <ul>
-        <li><span class="tr">Systeme: Axiomatic (pythagoreisch), 12-TET und Tonal (nach Stufen)</span></li>
-        <li><span class="tr">↑/↓ alterieren den gehaltenen Ton um eine Apotome (begrenzt auf ♯♯/♭♭)</span></li>
-        <li><span class="tr">HiFi-Leiste: Hall · Klang · Wärme · Balance L/R</span></li>
-      </ul>
-      <p class="tocalo" style="margin:14px 0 0;font-size:.95rem;color:var(--textm)"><span class="tr">Spiel sofort los: Die Tastatur deines Computers ist das Instrument. <a href="keyboard-shortcuts.html" style="color:var(--gold)">Tastenkürzel ansehen →</a></span></p>
-      <a class="card-link" href="../../apps/mmk-scorekeyboard.html"><span class="tr">▶ Öffnen →</span></a>
-      <a class="card-link" href="keyboard.html"><span class="tr">Details ansehen →</span></a>
-      <a class="card-link" href="keyboard-shortcuts.html"><span class="tr">⌨ Tastenkürzel →</span></a>
-      </div>
-    </div>
-
-    <div class="app" style="--c:var(--gold)">
-      <div class="app-media" data-label="Score Editor">
-        <img src="../../suite/media/score.webp" alt="Score Editor" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Score Editor</div>
-      <h3><span class="tr">Die Partitur</span></h3>
-      <p><span class="tr">Hier schreibst du Musik nach Kanälen. Die Minitastatur im TODAL-Modus lässt dich nach Stufen spielen (in F-Dur klingt die IV. Stufe automatisch als B).</span></p>
-      <p><span class="tr">Der Score druckt auf Papier oder als PDF und zieht <b>Einzelstimmen</b> aus: Wähle die Kanäle im Panel, und der Button PRINT VIEW öffnet sie so gesetzt wie das Notenblatt.</span></p>
-      <ul>
-        <li><span class="tr">Diatonische Auflösung nach der Tonartvorzeichnung, goldene Stufenbezeichnungen</span></li>
-        <li><span class="tr">Mode-Button: WRITE → TODAL PLAY → TODAL WRITE</span></li>
-        <li><span class="tr">Wähle den Grundton, und die Tonartvorzeichnung stellt sich von selbst ein</span></li>
-      </ul>
-      <p class="tocalo" style="margin:14px 0 0;font-size:.95rem;color:var(--textm)"><span class="tr">Hör es dir gleich an: das <i>Seikilos-Epitaph</i> (1. Jahrhundert), mit seinem griechischen Text an die Noten gebunden und der Übersetzung darunter, spielt in der Demo von selbst. Mit <b>PAGE</b> siehst du es als Seite, mit <b>PRINT</b> druckst du es.</span></p>
-      <a class="card-link" href="../../apps/mm-score-page.html?demo&amp;file=../suite/demos/seikilos.mmf&amp;page"><span class="tr">▶ Demo: Seikilos →</span></a>
-      <a class="card-link" href="score.html"><span class="tr">Details ansehen →</span></a>
-      <a class="card-link" href="score-shortcuts.html"><span class="tr">⌨ Tastenkürzel →</span></a>
-      </div>
-    </div>
-
-    <div class="app" style="--c:var(--teal)">
-      <div class="app-media" data-label="Console">
-        <img src="../../suite/media/console.webp" alt="Console" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Console</div>
-      <h3><span class="tr">Das Mischpult</span></h3>
-      <p><span class="tr">Die Balance zwischen den Instrumenten der Partitur: Lautstärke und Stummschaltung pro Kanal, dazu die in der ganzen Suite geteilte Gesamtlautstärke.</span></p>
-      <ul>
-        <li><span class="tr">Fader pro Kanal + Master</span></li>
-        <li><span class="tr">Wiedergabesteuerung (Play/Pause/Stop)</span></li>
-      </ul>
-      <a class="card-link" href="console.html"><span class="tr">Details ansehen →</span></a>
-      </div>
-    </div>
-
-    <div class="app" style="--c:var(--rose)">
-      <div class="app-media" data-label="Register Response">
-        <img src="../../suite/media/register.webp" alt="Register Response" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Register Response</div>
-      <h3><span class="tr">Register Response</span></h3>
-      <p><span class="tr">Erkunde, wie jedes Register des Instruments über die ganze Klaviatur hinweg reagiert.</span></p>
-      <ul>
-        <li><span class="tr">Prüfstand für Klangfarbe und Register</span></li>
-      </ul>
-      <a class="card-link" href="register.html"><span class="tr">Details ansehen →</span></a>
-      </div>
-    </div>
-
-    <div class="app" style="--c:#6aa832">
-      <div class="app-media" data-label="Player">
-        <img src="../../suite/media/player.webp" alt="Player" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Player</div>
-      <h3><span class="tr">Der Kopist</span></h3>
-      <p><span class="tr">Lädt <a href="https://musicmotionsuite.com/faq.html?lang=de#midi" title="Häufige Fragen">MIDI</a> und prägt es als MMF — das native Format, mit der exakten pythagoreischen Identität jedes Tons. Die zentrale Wiedergabesteuerung der Suite; er erklingt über das Cosmic.</span></p>
-      <ul>
-        <li><span class="tr">MIDI → MMF, geordnet nach der Tonartvorzeichnung der Datei</span></li>
-        <li><span class="tr">Score Intelligence: erkennt das Stück und seine Tempi (mit Claude)</span></li>
-      </ul>
-      <a class="card-link" href="player.html"><span class="tr">Details ansehen →</span></a>
-      </div>
-    </div>
-
-    <div class="app" style="--c:var(--violet)">
-      <div class="app-media" data-label="Coach">
-        <img src="../../suite/media/coach.webp" alt="Coach" loading="lazy" onerror="this.classList.add('missing')">
-      </div>
-      <div class="app-body">
-      <div class="tag">⊞ Coach</div>
-      <h3><span class="tr">Der Berater</span></h3>
-      <p><span class="tr">Hört der Suite still zu und meldet sich, wenn es nötig ist. Und jetzt <b>unterrichtet</b> er auch: Er leitet das Kompositionsspiel, bei dem du von einer Modellmelodie ausgehst und mit einem vierstimmigen, von dir geschriebenen Stück endest, ohne Theorie studiert zu haben.</span></p>
-      <ul>
-        <li><span class="tr">🎓 in allen 4 Apps: ein Klick weckt ihn oder schickt ihn schlafen — nie aufgedrängt</span></li>
-        <li><span class="tr"><b>Level 1 vollständig</b>: sechs Etappen, von der Melodie bis zum Quartett, und am Ende ein ★</span></li>
-        <li><span class="tr">Er markiert schwierige Sprünge und parallele <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-fifth" target="_blank" rel="noopener" title="Das Buch — zum Vertiefen">Quinten</a> — Warnungen, niemals Sperren</span></li>
-        <li><span class="tr">Grundlagen der Musiklehre, technisch (beobachtet die Apps) und Stile (Barock, Klassik…)</span></li>
-        <li><span class="tr">Der rhythmische Puls: sichtbarer Schlag + Tap-Tempo</span></li>
-      </ul>
-      <a class="card-link" href="coach.html"><span class="tr">Details ansehen →</span></a>
-      <a class="card-link" href="ejercicios/index.html"><span class="tr">Übungen →</span></a>
-      </div>
-    </div>
-
   </div>
 </section>
 
@@ -402,6 +427,15 @@
     <span class="tr"><b>Bereit zum Üben?</b> Die <a href="ejercicios/index.html">Übungen</a> führen dich Schritt für Schritt: Du spielst das Stück auf der Tastatur und schreibst es dann im Score.</span>
   </div>
 
+</section>
+
+<!-- ───────────── EMPIEZA HOY ───────────── -->
+<section id="empieza" style="border-bottom:none">
+  <div class="st-fin">
+    <div><h2><span class="tr">Fang heute an</span></h2>
+      <p><span class="tr">Partituren ansehen und schreiben ist kostenlos. Um sie zu hören, bekommst du 7 Tage geschenkt.</span></p></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="a1" href="../../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="tr">▶ Jetzt anhören — kostenlos</span></a><a class="a2" href="../index.html#cuanto-cuesta"><span class="tr">Was es kostet →</span></a></div>
+  </div>
 </section>
 
 </main>

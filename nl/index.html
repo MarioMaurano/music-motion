@@ -51,6 +51,25 @@
 .caminos .app h3{font-size:1.12rem}
 .caminos .app p,.caminos .app li{font-size:var(--fs-sm)}
 @media(max-width:900px){.caminos{grid-template-columns:1fr}}
+/* 2026-12-01 (Mario: a la primera pagina «le falta algo»; Colegios llama la atencion con sus ilustraciones):
+   imagen principal en #inicio, franja «hoy / con Music Motion» y una ilustracion por puerta. Imagenes en media/ini-*.webp
+   (originales en Business/_Landing-Pages/imagenes-inicio). Antes: _HISTORY/sitio — antes de las ilustraciones del inicio 2026-12-01/ */
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero-img{margin:0}
+.hero-img img{display:block;width:100%;height:auto;aspect-ratio:1400/1045;object-fit:cover;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.22)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:26px}}
+.hoy-con{margin-top:34px;background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);padding:4px 22px}
+.hoy-con .fila{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;padding:14px 0;font-size:var(--fs-sm);color:var(--text)}
+.hoy-con .fila+.fila{border-top:1px solid var(--border)}
+.hoy-con .flecha{color:var(--gold);font-size:1.3rem}
+@media(max-width:640px){.hoy-con .fila{grid-template-columns:1fr;gap:4px}.hoy-con .flecha{transform:rotate(90deg);justify-self:start}}
+.puertas .app{overflow:hidden}
+.puertas .puerta-img{display:block;width:calc(100% + 40px);max-width:none;margin:-18px -20px 14px;aspect-ratio:16/9;object-fit:cover;border-radius:0;border-bottom:1px solid var(--border)}
+.puertas .app.ninos,.puertas .app.ancho{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);padding:0;gap:0;align-items:stretch}
+.puertas .app.ninos .puerta-img,.puertas .app.ancho .puerta-img{width:100%;height:100%;margin:0;grid-row:auto;border-bottom:none;border-right:1px solid var(--border)}
+.puerta-txt{padding:18px 22px;align-self:center}
+.puertas .app.ninos img.ico{float:right;width:64px;height:64px;border-radius:16px;margin:0 0 8px 14px;grid-row:auto}
+@media(max-width:640px){.puertas .app.ninos,.puertas .app.ancho{grid-template-columns:1fr}.puertas .app.ninos .puerta-img,.puertas .app.ancho .puerta-img{height:auto;aspect-ratio:16/9;border-right:none;border-bottom:1px solid var(--border)}}
 </style>
 
 <!-- 2026-10-08 · icono de inicio: grupo web (ver _Brand/iconos-de-inicio.md) -->
@@ -99,23 +118,42 @@
 <!-- 2026-10-07 (Mario: «como hacer sentir desde la primera pagina que no necesitas ser un experto»):
      primero lo que se puede hacer, despues la teoria. La explicacion pitagorica baja a #por-que. -->
 <section id="inicio">
-  <img class="hero-logo logo-ondark" src="../mm-logo.svg" alt="m Δ° m — Music Motion">
-  <img class="hero-logo logo-onlight" src="../mm-logo-dark.svg" alt="m Δ° m — Music Motion">
-  <div class="eyebrow"><span class="tr">Voor muzikanten, studenten en nieuwsgierigen</span></div>
-  <h1>
-    
-    <span class="tr">Wat het <span class="hl">oor</span> zingt, schrijft de&nbsp;<span class="hl">formule</span> op.</span>
-  </h1>
-  <p class="lead">
-    
-    <span class="tr">Open, speel en luister. Het werkt in de browser van je computer, tablet of telefoon: <b>niets te installeren en niets om eerst te leren</b>.</span>
-  </p>
-  <div class="hero-links">
-    <a class="btn-main" id="btn-demo" href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="tr">▶ Nu beluisteren — gratis</span></a>
-    <a class="btn-launch" href="#empezar" style="--c:var(--teal)"><span class="tr">Wat wil je doen? ↓</span></a>
-    <a class="btn-launch" href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite" style="--c:var(--gold)"><span class="tr">Ontdek wat je kunt doen →</span></a>
+  <!-- 2026-12-01 (Mario, estilo Duarte: el visitante es el protagonista y alguien lo guia): texto a la izquierda,
+       la imagen principal a la derecha; debajo la franja «hoy / con Music Motion». -->
+  <div class="hero-grid">
+  <div class="hero-txt">
+    <img class="hero-logo logo-ondark" src="../mm-logo.svg" alt="m Δ° m — Music Motion">
+    <img class="hero-logo logo-onlight" src="../mm-logo-dark.svg" alt="m Δ° m — Music Motion">
+    <div class="eyebrow"><span class="tr">Voor muzikanten, studenten en nieuwsgierigen</span></div>
+    <h1>
+      
+      <span class="tr">Wat het <span class="hl">oor</span> zingt, schrijft de&nbsp;<span class="hl">formule</span> op.</span>
+    </h1>
+    <p class="lead">
+      
+      <span class="tr">Je speelt op het toetsenbord van je computer en de muziek schrijft zichzelf, gestemd zoals je oor het hoort. <b>Je hoeft niets van computers te weten</b>: je opent de pagina en de app begeleidt je stap voor stap.</span>
+    </p>
+    <div class="hero-links">
+      <a class="btn-main" id="btn-demo" href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="tr">▶ Nu beluisteren — gratis</span></a>
+      <a class="btn-launch" href="#empezar" style="--c:var(--teal)"><span class="tr">Wat wil je doen? ↓</span></a>
+      <a class="btn-launch" href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite" style="--c:var(--gold)"><span class="tr">Ontdek wat je kunt doen →</span></a>
+    </div>
+    <p class="tranquilo"><span class="tr">Kun je noten lezen, dan kun je het al gebruiken. Het toetsenbord van je computer is het instrument.</span></p>
   </div>
-  <p class="tranquilo"><span class="tr">Kun je noten lezen, dan kun je het al gebruiken. Het toetsenbord van je computer is het instrument.</span></p>
+  <figure class="hero-img"><img src="../media/ini-principal.webp" alt="" width="1400" height="1045"></figure>
+  </div>
+  <div class="hoy-con">
+    <div class="fila">
+      <div><b><span class="tr">Vandaag:</span></b> <span class="tr">je denkt dat dit iets is voor computerexperts.</span></div>
+      <div class="flecha" aria-hidden="true">→</div>
+      <div><b><span class="tr">Met Music Motion:</span></b> <span class="tr">begeleide oefeningen, de ene na de andere, in je eigen tempo; de Coach-app staat je bij.</span></div>
+    </div>
+    <div class="fila">
+      <div><b><span class="tr">Vandaag:</span></b> <span class="tr">het stemapparaat zegt es terwijl je dis speelde.</span></div>
+      <div class="flecha" aria-hidden="true">→</div>
+      <div><b><span class="tr">Met Music Motion:</span></b> <span class="tr">elke noot met haar echte naam, in het stemapparaat, op het toetsenbord en in de partituur.</span></div>
+    </div>
+  </div>
 </section>
 
 <!-- ───────────── QUE QUIERES HACER ───────────── -->
@@ -126,32 +164,39 @@
   <div class="apps puertas">
     <!-- 2026-10-19 (Mario: «no encuentro el tragamonedas… debería encontrarlo fácilmente un niño»): la puerta de los niños, primera y a lo ancho -->
     <div class="app prod ninos" style="--c:#ff6f91">
-      <img src="../icons/mm-traga-192.png" alt="">
+      <img class="puerta-img" src="../media/ini-maquina.webp" alt="" loading="lazy">
+      <div class="puerta-txt">
+      <img class="ico" src="../icons/mm-traga-192.png" alt="">
       <div class="tag"><span class="tr">Voor kinderen</span></div>
       <h3><span class="tr">De Melodiemachine</span></h3>
       <p><span class="tr">Trek aan de hendel en de machine geeft je een nieuwe melodie om te beluisteren en op het toetsenbord te spelen. Met prijzen, lichtjes en een hond die Canelo heet. Je installeert hem op je telefoon zoals een app.</span></p>
       <div class="launch"><a class="btn-launch" href="../suite/tragamonedas.html" data-local="../website/tragamonedas.html"><span class="tr">▶ Trek aan de hendel</span></a></div>
+      </div>
     </div>
     <div class="app prod" style="--c:var(--teal)">
+      <img class="puerta-img" src="../media/ini-afinar.webp" alt="" loading="lazy">
       <div class="tag"><span class="tr">Stemmen</span></div>
       <h3><span class="tr">Mijn instrument stemmen</span></h3>
-      <p><span class="tr">Het stemapparaat toont elke noot met haar echte naam: cis is geen des. Het gebruikt de microfoon, op de computer of op de telefoon.</span></p>
+      <p><span class="tr">Het stemapparaat toont elke noot met haar echte naam: cis is geen des. Het gebruikt de microfoon, op de computer of op de telefoon. Gratis, en het installeert zich op je telefoon als een app.</span></p>
       <div class="launch"><a class="btn-launch" href="https://tuner.mariomaurano.com/" target="_blank" rel="noopener"><span class="tr">▶ Het stemapparaat openen</span></a></div>
     </div>
     <!-- 2026-11-20 (Mario): Pulse, el metrónomo gratis, junto al afinador -->
     <div class="app prod" style="--c:var(--rose)">
+      <img class="puerta-img" src="../media/ini-pulse.webp" alt="" loading="lazy">
       <div class="tag"><span class="tr">De maat houden</span></div>
       <h3><span class="tr">Pulse, de metronoom</span></h3>
       <p><span class="tr">Tik op de cirkel in het tempo dat je in je hoofd hebt: Pulse vindt het tempo en loopt vanzelf verder, met licht en klik. Gratis, en hij installeert zich op je telefoon als een app.</span></p>
       <div class="launch"><a class="btn-launch" href="../pulse/" data-local="../website/pulse.html"><span class="tr">▶ Pulse openen</span></a></div>
     </div>
     <div class="app prod" style="--c:var(--gold)">
+      <img class="puerta-img" src="../media/ini-tocar.webp" alt="" loading="lazy">
       <div class="tag"><span class="tr">Spelen</span></div>
       <h3><span class="tr">Spelen en luisteren</span></h3>
       <p><span class="tr">Je toetsenbord wordt een instrument dat op het gehoor gestemd is, met meer dan zestig klanken: van piano tot viool, van orgel tot stem.</span></p>
       <div class="launch"><a class="btn-launch" href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="tr">▶ Nu spelen</span></a></div>
     </div>
     <div class="app prod" style="--c:var(--violet)">
+      <img class="puerta-img" src="../media/ini-practicar.webp" alt="" loading="lazy">
       <div class="tag"><span class="tr">Oefenen</span></div>
       <h3><span class="tr">Oefenen met begeleiding</span></h3>
       <p><span class="tr">Zing of speel je partij terwijl de piano meespeelt. Verander de toonsoort of het instrument en neem jezelf op om terug te luisteren. Voor zangers en instrumentalisten.</span></p>
@@ -159,10 +204,13 @@
     </div>
     <!-- 2026-11-20 (Mario): con Pulse son cinco puertas; Enseñar va a lo ancho, abajo, para no dejar un hueco -->
     <div class="app prod ancho" style="--c:var(--blue)">
+      <img class="puerta-img" src="../media/ini-ensenar.webp" alt="" loading="lazy">
+      <div class="puerta-txt">
       <div class="tag"><span class="tr">Lesgeven</span></div>
       <h3><span class="tr">Lesgeven</span></h3>
       <p><span class="tr">Schrijf je oefeningen in een partituur die klinkt en deel ze met je leerlingen. Voor academies en scholen: één licentie per jaar voor de hele school, vanaf € 99.</span></p>
       <div class="launch"><a class="btn-launch" href="#aprender"><span class="tr">▶ Lesgeven met Music Motion ↓</span></a></div>
+      </div>
     </div>
   </div>
 </section>
@@ -234,83 +282,19 @@
 
 <!-- ───────────── PRODUCTOS ───────────── -->
 <section id="productos">
-  <div class="eyebrow"><span class="tr">De apps</span></div>
-  <h2><span class="tr">Twee tools, één stemming — en een metronoom</span></h2>
-  <p><span class="tr">Wat je in het ene stemt, klinkt in het andere precies hetzelfde: onder allebei ligt dezelfde tabel van toonhoogtes, geschreven in exacte verhoudingen.</span></p>
-
-  <div class="apps">
-
-    <div class="app prod" style="--c:var(--teal)">
-      <div class="tag">⊞ Pythagorean Tuner</div>
-      <h3><span class="tr">Het stemapparaat</span></h3>
-      <div class="status"><b>●</b> <span class="tr">online · gratis</span></div>
-      <a href="https://tuner.mariomaurano.com/" target="_blank" rel="noopener"><img src="../media/tuner.webp" alt="Pythagorean Tuner" loading="lazy" style="display:block;width:100%;max-width:520px;height:auto;border:1px solid var(--border);border-radius:var(--rad);margin:12px 0"></a>
-      <p class="note" style="border-left-color:var(--teal)"><span class="tr"><b>Het eerste niet-getempereerde stemapparaat</b>, op je computer of je telefoon — je kunt het downloaden als gratis geschenk van Music Motion.</span></p>
-      <p><span class="tr">Het enige stemapparaat dat de echte muzikale spelling toont: cis ≠ des. Zuivere pythagorese intonatie, met kruisen, mollen, dubbele voortekens en tonale positie. Voor gitaar, viool, altviool, cello en contrabas, plus een vrije modus voor elk instrument.</span></p>
-      <ul>
-        <li><span class="tr">Meter ♭♭ ♭ ● ♯ ♯♯: de noot met haar exacte naam, niet de dichtstbijzijnde</span></li>
-        <li><span class="tr">A4 = 440 Hz, instelbaar (415 · 430 · 432 · 440 · 442 · 466)</span></li>
-        <li><span class="tr">Via de microfoon, verwerkt op je eigen toestel: er wordt niets opgenomen of verstuurd. Niets te installeren.</span></li>
-      </ul>
-      <div class="launch">
-        <a class="btn-launch" href="https://tuner.mariomaurano.com/" target="_blank" rel="noopener"><span class="tr">▶ Open de Tuner</span></a>
-      </div>
-    </div>
-
-    <!-- 2026-11-21 (Mario): «en Products se puede poner ONLINE Pulse, que es gratis y lo puedes bajar al teléfono y usar también como metrónomo» -->
-    <div class="app prod" style="--c:var(--rose)">
-      <div class="tag">⊞ Pulse</div>
-      <h3><span class="tr">De metronoom</span></h3>
-      <div class="status"><b>●</b> <span class="tr">online · gratis</span></div>
-      <p class="note" style="border-left-color:var(--rose)"><span class="tr"><b>Een metronoom die je tempo vindt</b>, op de computer of op de telefoon — gratis, een geschenk van Music Motion.</span></p>
-      <p><span class="tr">Tik op de cirkel in het tempo dat je in je hoofd hebt: Pulse vindt het tempo en gaat vanzelf door, met licht en klik. En als je het getal al kent, stel je het in met − en +, zoals op elke metronoom.</span></p>
-      <ul>
-        <li><span class="tr">Je installeert hem op je telefoon als een app, en hij blijft bij de hand om te oefenen</span></li>
-        <li><span class="tr">Licht en klik: je volgt hem met het oog of met het oor</span></li>
-        <li><span class="tr">Geen account, en niets te installeren op de computer</span></li>
-      </ul>
-      <div class="launch">
-        <a class="btn-launch" href="../pulse/" data-local="../website/pulse.html"><span class="tr">▶ Pulse openen</span></a>
-      </div>
-    </div>
-
-    <div class="app prod" style="--c:var(--gold)">
-      <div class="tag">⊞ ScoreSuite</div>
-      <h3><span class="tr">De suite</span></h3>
-      <div class="status"><b>●</b> <span class="tr">v.2 · online · groeit met nieuwe lessen</span></div>
-      <p><span class="tr">Zes browserapps die in realtime met elkaar praten: een pythagorese klankmotor, een partituureditor die per trap speelt, een mengpaneel, een klankbank, een <a href="https://musicmotionsuite.com/faq.html?lang=nl#midi" title="Veelgestelde vragen">MIDI</a>-kopiist en een coach die compositie leert zonder voorkennis van theorie.</span></p>
-      <div class="apps-list">
-        <a href="suite/keyboard.html" data-local="../website/keyboard.html">Cosmic Keyboard</a><a href="suite/score.html" data-local="../website/score.html">Score Editor</a><a href="suite/console.html" data-local="../website/console.html">Console</a><a href="suite/register.html" data-local="../website/register.html">Register Response</a><a href="suite/player.html" data-local="../website/player.html">Player</a><a href="suite/coach.html" data-local="../website/coach.html">Coach</a>
-      </div>
-
-      <div class="mmc" data-mmc>
-        <div class="mmc-stage">
-          <img class="mmc-img on" src="../media/keyboard.webp" data-name="Cosmic Keyboard" alt="Cosmic Keyboard" loading="lazy">
-          <img class="mmc-img" src="../media/score.webp" data-name="Score Editor" alt="Score Editor" loading="lazy">
-          <img class="mmc-img" src="../media/console.webp" data-name="Console" alt="Console" loading="lazy">
-          <img class="mmc-img" src="../media/register.webp" data-name="Register Response" alt="Register Response" loading="lazy">
-          <img class="mmc-img" src="../media/player.webp" data-name="Player" alt="Player" loading="lazy">
-          <img class="mmc-img" src="../media/coach.webp" data-name="Coach" alt="Coach" loading="lazy">
-          <button class="mmc-nav mmc-prev" type="button" aria-label="Anterior">‹</button>
-          <button class="mmc-nav mmc-next" type="button" aria-label="Siguiente">›</button>
-          <div class="mmc-cap" aria-live="polite">Cosmic Keyboard</div>
-        </div>
-        <div class="mmc-dots" role="tablist"></div>
-      </div>
-      <ul>
-        <li><span class="tr">Meer dan zestig instrumenten, allemaal pythagorees — de piano inbegrepen</span></li>
-        <li><span class="tr">Gebruikshandleiding, sneltoetsen en instrumentenbibliotheek, in het Spaans, Engels, Frans, Nederlands en Duits</span></li>
-        <li><span class="tr">Een eigen formaat, <a href="suite/mmf.html" data-local="../website/mmf.html">MMF</a> — het werk met zijn exacte stemming en zijn uitvoering erin —, met drie werken om te downloaden en te openen</span></li>
-      </ul>
-      <div class="launch">
-        <a class="btn-launch" href="suite/index.html" data-local="../website/index.html"><span class="tr">▶ Naar de suite</span></a>
-        <a class="btn-launch" href="../apps/mmk-scorekeyboard.html" data-local="../_BASE/mmk-scorekeyboard.html" style="--c:var(--blue)"><img src="../icons/mm-suite-192.png" alt="" aria-hidden="true" style="height:1.6em;width:auto;vertical-align:-.45em;margin-right:7px;border-radius:5px"><span class="tr">Je klavier waar dis ≠ es →</span></a>
-      </div>
-      <p class="tocalo" style="margin:14px 0 0;font-size:.95rem;color:var(--textm)"><span class="tr">Speel meteen: het toetsenbord van je computer is het instrument. <a href="suite/keyboard-shortcuts.html" data-local="../website/keyboard-shortcuts.html" style="color:var(--gold)">Bekijk de sneltoetsen →</a></span></p>
-    </div>
-
+  <!-- 2026-12-01 (Mario: «se me hace que Las apps y La Suite dicen lo mismo» → maqueta → «procede»): el afinador y Pulse
+       ya estan en las puertas de #empezar; aqui queda una sola seccion «La suite» (resumen + enlace a la pagina La Suite y
+       a los instrumentos), luego que haces con ella y cuanto cuesta. Antes: _HISTORY/sitio — antes de las ilustraciones
+       del inicio 2026-12-01/index-antes-la-suite.html (tarjetas del afinador, de Pulse y la de la suite con el carrusel). -->
+  <div class="eyebrow"><span class="tr">De suite</span></div>
+  <h2><span class="tr">Zes apps die met elkaar praten</span></h2>
+  <p><span class="tr">In de browser en in realtime: een pythagorese klankmotor, een partituureditor die per trap speelt, een mengpaneel, een klankbank, een <a href="https://musicmotionsuite.com/faq.html?lang=nl#midi" title="Veelgestelde vragen">MIDI</a>-kopiist en de Coach-app, die compositie leert zonder voorkennis van theorie.</span></p>
+  <p><span class="tr"><a href="suite/instruments.html" data-local="../website/instruments.html"><b>Meer dan zestig instrumenten</b></a>, allemaal pythagorees — de piano inbegrepen.</span></p>
+  <div class="launch" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:18px">
+    <a class="btn-launch" href="suite/index.html" data-local="../website/index.html"><span class="tr">Bekijk de zes apps een voor een →</span></a>
+    <a class="btn-launch" href="../apps/mmk-scorekeyboard.html" data-local="../_BASE/mmk-scorekeyboard.html" style="--c:var(--blue)"><img src="../icons/mm-suite-192.png" alt="" aria-hidden="true" style="height:1.6em;width:auto;vertical-align:-.45em;margin-right:7px;border-radius:5px"><span class="tr">Je klavier waar dis ≠ es →</span></a>
   </div>
-
+  <p class="tocalo" style="margin:14px 0 0;font-size:.95rem;color:var(--textm)"><span class="tr">Speel meteen: het toetsenbord van je computer is het instrument. <a href="suite/keyboard-shortcuts.html" data-local="../website/keyboard-shortcuts.html" style="color:var(--gold)">Bekijk de sneltoetsen →</a></span></p>
   <!-- 2026-11-29 (Mario: «para las licencias personales deberíamos hacerlo en productos? con la misma filosofía de Duarte»):
        primero lo que la persona hace con la suite, después cuánto cuesta; precios los publicados (FAQ · Qué es Music Motion · Salieri). -->
   <style>
@@ -324,6 +308,7 @@
     #productos .precio .cifra{font-family:var(--ff-display);font-size:1.6rem;line-height:1.15;color:var(--c)}
     #productos h3.sec{font-family:var(--ff-display);font-size:1.35rem;margin:46px 0 4px}
     #productos p{max-width:none}
+    #productos .hist-go{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;color:var(--gold);margin-top:4px}
   </style>
   <h3 class="sec" id="que-haces"><span class="tr">Wat je met de suite doet</span></h3>
   <div class="historia">
@@ -332,7 +317,7 @@
     <figure class="hist"><img src="../media/score.webp" alt="" loading="lazy">
       <figcaption><b><span class="tr">Je schrijft je muziek</span></b><span class="tr">In de Score, noot per noot, of door ze op het klavier te spelen.</span></figcaption></figure>
     <figure class="hist"><img src="../media/console.webp" alt="" loading="lazy">
-      <figcaption><b><span class="tr">Je hoort ze zuiver</span></b><span class="tr">Meer dan zestig pythagorische instrumenten, met hun mengtafel.</span></figcaption></figure>
+      <figcaption><b><span class="tr">Je hoort ze zuiver</span></b><span class="tr">Meer dan zestig pythagorische instrumenten, met hun mengtafel.</span><a class="hist-go" href="suite/instruments.html" data-local="../website/instruments.html"><span class="tr">Bekijk de instrumenten →</span></a></figcaption></figure>
     <figure class="hist"><img src="../media/score-hoja.webp" alt="" loading="lazy">
       <figcaption><b><span class="tr">Je drukt ze af of deelt ze</span></b><span class="tr">Op papier, als pdf of als .mmf-bestand.</span></figcaption></figure>
   </div>

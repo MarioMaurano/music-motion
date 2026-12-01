@@ -9874,7 +9874,7 @@
           "beatPos": 0,
           "channel": 4,
           "accidental": null,
-          "dotted": false,
+          "dotted": true,
           "velocity": 20,
           "isRest": false,
           "pitch": "GN",
@@ -9892,7 +9892,7 @@
             "noteIdx": 6,
             "at": {
               "m": 3,
-              "bp": 1,
+              "bp": 1.5,
               "p": "GN",
               "o": 2
             }
@@ -9913,7 +9913,7 @@
           "beatPos": 0,
           "channel": 4,
           "accidental": null,
-          "dotted": false,
+          "dotted": true,
           "velocity": 20,
           "isRest": false,
           "pitch": "DN",
@@ -9934,11 +9934,11 @@
         },
         {
           "measure": 3,
-          "beat": 3,
-          "beatPos": 1,
+          "beat": 4,
+          "beatPos": 1.5,
           "channel": 4,
           "accidental": null,
-          "dotted": false,
+          "dotted": true,
           "velocity": 20,
           "isRest": false,
           "pitch": "GN",
@@ -9949,7 +9949,7 @@
           "freq": 97.77777777777779,
           "slurTo": {
             "chId": 4,
-            "noteIdx": 10,
+            "noteIdx": 8,
             "at": {
               "m": 4,
               "bp": 0,
@@ -9968,11 +9968,11 @@
         },
         {
           "measure": 3,
-          "beat": 3,
-          "beatPos": 1,
+          "beat": 4,
+          "beatPos": 1.5,
           "channel": 4,
           "accidental": null,
-          "dotted": false,
+          "dotted": true,
           "velocity": 20,
           "isRest": false,
           "pitch": "DS",
@@ -9990,32 +9990,6 @@
           "_stemX": 920.0632806391803,
           "_stemTipY": 600,
           "_playActive": false
-        },
-        {
-          "measure": 3,
-          "beat": 5,
-          "beatPos": 2,
-          "channel": 4,
-          "accidental": null,
-          "dotted": false,
-          "velocity": 80,
-          "isRest": true,
-          "pitch": "DN",
-          "octave": 3,
-          "duration": "eighth"
-        },
-        {
-          "measure": 3,
-          "beat": 6,
-          "beatPos": 2.5,
-          "channel": 4,
-          "accidental": null,
-          "dotted": false,
-          "velocity": 80,
-          "isRest": true,
-          "pitch": "DN",
-          "octave": 3,
-          "duration": "eighth"
         },
         {
           "measure": 4,
@@ -10084,11 +10058,11 @@
           "freq": 97.77777777777779,
           "tieTo": {
             "chId": 4,
-            "noteIdx": 14
+            "noteIdx": 12
           },
           "slurTo": {
             "chId": 4,
-            "noteIdx": 14,
+            "noteIdx": 12,
             "at": {
               "m": 5,
               "bp": 1.5,
@@ -10148,11 +10122,11 @@
           "freq": 97.77777777777779,
           "tieTo": {
             "chId": 4,
-            "noteIdx": 16
+            "noteIdx": 14
           },
           "slurTo": {
             "chId": 4,
-            "noteIdx": 16,
+            "noteIdx": 14,
             "at": {
               "m": 6,
               "bp": 0,
@@ -10260,11 +10234,11 @@
           "freq": 97.77777777777779,
           "tieTo": {
             "chId": 4,
-            "noteIdx": 20
+            "noteIdx": 18
           },
           "slurTo": {
             "chId": 4,
-            "noteIdx": 20,
+            "noteIdx": 18,
             "at": {
               "m": 7,
               "bp": 1.5,
@@ -10373,7 +10347,7 @@
           "freq": 97.77777777777779,
           "tieTo": {
             "chId": 4,
-            "noteIdx": 24
+            "noteIdx": 22
           },
           "_stemUp": false,
           "_xDisplace": 0,
@@ -10402,7 +10376,7 @@
           "freq": 146.66666666666669,
           "tieTo": {
             "chId": 4,
-            "noteIdx": 25
+            "noteIdx": 23
           },
           "_stemUp": false,
           "_xDisplace": 0,
@@ -10505,7 +10479,7 @@
           "freq": 130.37037037037038,
           "tieTo": {
             "chId": 4,
-            "noteIdx": 29
+            "noteIdx": 27
           },
           "_stemUp": false,
           "_xDisplace": 0,
@@ -10557,7 +10531,7 @@
           "freq": 130.37037037037038,
           "tieTo": {
             "chId": 4,
-            "noteIdx": 31
+            "noteIdx": 29
           },
           "_stemUp": false,
           "_xDisplace": 0,
@@ -10609,7 +10583,7 @@
           "freq": 123.75000000000001,
           "slurTo": {
             "chId": 4,
-            "noteIdx": 33,
+            "noteIdx": 31,
             "at": {
               "m": 13,
               "bp": 1.5,
@@ -10667,7 +10641,7 @@
           "freq": 97.77777777777779,
           "slurTo": {
             "chId": 4,
-            "noteIdx": 35,
+            "noteIdx": 33,
             "at": {
               "m": 14,
               "bp": 1.5,
@@ -10725,7 +10699,7 @@
           "freq": 86.91358024691358,
           "slurTo": {
             "chId": 4,
-            "noteIdx": 37,
+            "noteIdx": 35,
             "at": {
               "m": 15,
               "bp": 1.5,
@@ -10809,7 +10783,7 @@
           "freq": 77.2565157750343,
           "slurTo": {
             "chId": 4,
-            "noteIdx": 41,
+            "noteIdx": 39,
             "at": {
               "m": 16,
               "bp": 1.5,
@@ -10941,7 +10915,7 @@
           "freq": 146.66666666666669,
           "slurTo": {
             "chId": 4,
-            "noteIdx": 47,
+            "noteIdx": 45,
             "at": {
               "m": 19,
               "bp": 0,
@@ -11036,7 +11010,7 @@
           "freq": 123.75000000000001,
           "slurTo": {
             "chId": 4,
-            "noteIdx": 51,
+            "noteIdx": 49,
             "at": {
               "m": 20,
               "bp": 1.5,
