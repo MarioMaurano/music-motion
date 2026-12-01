@@ -62,6 +62,7 @@
 .hoy-con .fila{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;padding:14px 0;font-size:var(--fs-sm);color:var(--text)}
 .hoy-con .fila+.fila{border-top:1px solid var(--border)}
 .hoy-con .flecha{color:var(--gold);font-size:1.3rem}
+.hoy-con .preg{color:var(--gold);font-weight:600;font-size:1.02rem}  /* 2026-12-01, Mario: sin «Hoy:», como pregunta y en marron */
 @media(max-width:640px){.hoy-con .fila{grid-template-columns:1fr;gap:4px}.hoy-con .flecha{transform:rotate(90deg);justify-self:start}}
 .puertas .app{overflow:hidden}
 .puertas .puerta-img{display:block;width:calc(100% + 40px);max-width:none;margin:-18px -20px 14px;aspect-ratio:16/9;object-fit:cover;border-radius:0;border-bottom:1px solid var(--border)}
@@ -144,14 +145,14 @@
   </div>
   <div class="hoy-con">
     <div class="fila">
-      <div><b><span class="tr">Vandaag:</span></b> <span class="tr">je denkt dat dit iets is voor computerexperts.</span></div>
+      <div class="preg"><span class="tr">Denk je dat dit iets is voor computerexperts?</span></div>
       <div class="flecha" aria-hidden="true">→</div>
-      <div><b><span class="tr">Met Music Motion:</span></b> <span class="tr">begeleide oefeningen, de ene na de andere, in je eigen tempo; de Coach-app staat je bij.</span></div>
+      <div><b><span class="tr">Met Music Motion:</span></b> <span class="tr">je krijgt begeleide oefeningen, de ene na de andere, in je eigen tempo, en de Coach-app staat je bij.</span></div>
     </div>
     <div class="fila">
-      <div><b><span class="tr">Vandaag:</span></b> <span class="tr">het stemapparaat zegt es terwijl je dis speelde.</span></div>
+      <div class="preg"><span class="tr">Zegt je stemapparaat es terwijl je dis speelde?</span></div>
       <div class="flecha" aria-hidden="true">→</div>
-      <div><b><span class="tr">Met Music Motion:</span></b> <span class="tr">elke noot met haar echte naam, in het stemapparaat, op het toetsenbord en in de partituur.</span></div>
+      <div><b><span class="tr">Met Music Motion:</span></b> <span class="tr">je krijgt elke noot met haar echte naam, in het stemapparaat, op het toetsenbord en in de partituur.</span></div>
     </div>
   </div>
 </section>

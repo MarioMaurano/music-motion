@@ -62,6 +62,7 @@
 .hoy-con .fila{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;padding:14px 0;font-size:var(--fs-sm);color:var(--text)}
 .hoy-con .fila+.fila{border-top:1px solid var(--border)}
 .hoy-con .flecha{color:var(--gold);font-size:1.3rem}
+.hoy-con .preg{color:var(--gold);font-weight:600;font-size:1.02rem}  /* 2026-12-01, Mario: sin «Hoy:», como pregunta y en marron */
 @media(max-width:640px){.hoy-con .fila{grid-template-columns:1fr;gap:4px}.hoy-con .flecha{transform:rotate(90deg);justify-self:start}}
 .puertas .app{overflow:hidden}
 .puertas .puerta-img{display:block;width:calc(100% + 40px);max-width:none;margin:-18px -20px 14px;aspect-ratio:16/9;object-fit:cover;border-radius:0;border-bottom:1px solid var(--border)}
@@ -144,14 +145,14 @@
   </div>
   <div class="hoy-con">
     <div class="fila">
-      <div><b><span class="tr">Aujourd’hui :</span></b> <span class="tr">vous pensez que c’est réservé aux experts en informatique.</span></div>
+      <div class="preg"><span class="tr">Vous pensez que c’est réservé aux experts en informatique ?</span></div>
       <div class="flecha" aria-hidden="true">→</div>
-      <div><b><span class="tr">Avec Music Motion :</span></b> <span class="tr">des exercices guidés, l’un après l’autre, à votre rythme ; l’application Coach vous accompagne.</span></div>
+      <div><b><span class="tr">Avec Music Motion :</span></b> <span class="tr">vous avez des exercices guidés, l’un après l’autre, à votre rythme, et l’application Coach vous accompagne.</span></div>
     </div>
     <div class="fila">
-      <div><b><span class="tr">Aujourd’hui :</span></b> <span class="tr">l’accordeur vous indique Mi♭ alors que vous avez joué Ré♯.</span></div>
+      <div class="preg"><span class="tr">Votre accordeur vous indique Mi♭ alors que vous avez joué Ré♯ ?</span></div>
       <div class="flecha" aria-hidden="true">→</div>
-      <div><b><span class="tr">Avec Music Motion :</span></b> <span class="tr">chaque note avec son vrai nom, dans l’accordeur, sur le clavier et dans la partition.</span></div>
+      <div><b><span class="tr">Avec Music Motion :</span></b> <span class="tr">vous avez chaque note avec son vrai nom, dans l’accordeur, sur le clavier et dans la partition.</span></div>
     </div>
   </div>
 </section>
