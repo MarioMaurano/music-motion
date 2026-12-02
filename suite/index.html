@@ -324,24 +324,66 @@
 
 <!-- ───────────── CÓMO EMPEZAR ───────────── -->
 <section id="howto">
+  <!-- 2026-12-02 (Mario: «salto muy brusco… el protagonista que apenas empieza llega a un párrafo para quien ya sabe música» → procede):
+       cuatro pasos sin tecnicismos (fuera el paso de localhost y el de HiFi), la escalera de las máquinas (#componer) como puente,
+       y el Aula del Coach de lo simple a lo complejo. Antes: _HISTORY/sitio — antes de Como empezar con la escalera 2026-12-02/ -->
   <div class="eyebrow"><span class="es">Cómo empezar</span><span class="en">How to start</span></div>
   <h2><span class="es">De cero al primer sonido</span><span class="en">From zero to first sound</span></h2>
   <div class="steps">
     <div class="step"><div class="n"></div><div>
-      <h3><span class="es">Sirve la suite desde un mismo localhost</span><span class="en">Serve the suite from one localhost</span></h3>
-      <p><span class="es">Las aplicaciones se comunican por <span class="mono">mm-sync</span>, que necesita un mismo origen. Abrir los archivos con doble clic (<span class="mono">file://</span>) aísla las ventanas y rompe la conexión.</span><span class="en">The apps talk over <span class="mono">mm-sync</span>, which needs a shared origin. Opening files by double-click (<span class="mono">file://</span>) isolates the windows and breaks the link.</span></p>
+      <h3><span class="es">Abre el Keyboard</span><span class="en">Open the Keyboard</span></h3>
+      <p><span class="es">Un clic en <a href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html">▶ Escúchalo ahora</a>. Se abre en el navegador, sin instalar nada.</span><span class="en">One click on <a href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html">▶ Hear it now</a>. It opens in the browser, with nothing to install.</span></p>
     </div></div>
     <div class="step"><div class="n"></div><div>
-      <h3><span class="es">Abre el trío de trabajo</span><span class="en">Open the working trio</span></h3>
-      <p><span class="es">Cosmic Keyboard®, Score y Console. Los botones de navegación de cada aplicación abren las otras y quedan encendidos mientras están abiertas.</span><span class="en">Cosmic Keyboard®, Score and Console. Each app's nav buttons open the others and stay lit while they're open.</span></p>
+      <h3><span class="es">Toca con las letras</span><span class="en">Play with the letters</span></h3>
+      <p><span class="es">La fila <b>Z X C V B N M</b> de tu computadora es la escala. La fila <b>A S D F…</b> suena una octava más arriba. También puedes tocar con el ratón sobre las teclas de la pantalla.</span><span class="en">The <b>Z X C V B N M</b> row of your computer is the scale. The <b>A S D F…</b> row sounds an octave higher. You can also play with the mouse on the on-screen keys.</span></p>
     </div></div>
     <div class="step"><div class="n"></div><div>
-      <h3><span class="es">Encuentra tu «casa»</span><span class="en">Find your "home"</span></h3>
-      <p><span class="es">Toca el Keyboard hasta que una nota se sienta como el centro. Elige esa tónica: el Score escribe la armadura solo y queda listo para componer por grados.</span><span class="en">Play the Keyboard until one note feels like the center. Pick that tonic: the Score writes the key signature by itself and is ready to compose by degree.</span></p>
+      <h3><span class="es">Encuentra tu «casa»</span><span class="en">Find your “home”</span></h3>
+      <p><span class="es">Toca hasta que una nota se sienta como el centro, el lugar al que la melodía quiere volver. Elígela como tónica: toda la suite se afina alrededor de ella.</span><span class="en">Play until one note feels like the centre, the place the melody wants to come back to. Choose it as the tonic: the whole suite tunes itself around it.</span></p>
     </div></div>
     <div class="step"><div class="n"></div><div>
-      <h3><span class="es">Añade espacio y color</span><span class="en">Add space and color</span></h3>
-      <p><span class="es">En el Keyboard, la fila HiFi (reverb, tono, calidez) da aire y cuerpo a todo. Es solo salida: no toca la afinación.</span><span class="en">On the Keyboard, the HiFi row (reverb, tone, warmth) gives air and body to everything. It's output only — it never touches the tuning.</span></p>
+      <h3><span class="es">Escribe lo que tocas</span><span class="en">Write what you play</span></h3>
+      <p><span class="es">El botón del Score, en el Keyboard, abre la partitura: lo que tocas aparece escrito, nota por nota. El <a href="ejercicios/index.html#suite">Tutorial Nº 1</a> te lleva de la mano.</span><span class="en">The Score button, on the Keyboard, opens the score: what you play appears written, note by note. <a href="ejercicios/index.html#suite">Tutorial Nº 1</a> takes you by the hand.</span></p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ───────────── LA ESCALERA DE LAS MÁQUINAS ───────────── -->
+<style>
+.esc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+@media(max-width:900px){.esc{grid-template-columns:1fr}}
+.esc-paso{background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column;border-top:4px solid var(--c)}
+.esc-paso img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--border)}
+.esc-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex-grow:1}
+.esc-cuando{font-family:var(--ff-mono);font-size:.8rem;letter-spacing:1.2px;text-transform:uppercase;color:var(--c)}
+.esc-paso h3{margin:0;font-size:1.15rem}
+.esc-paso p{margin:0;font-size:var(--fs-sm);max-width:none}
+.esc-paso p.esc-desc{flex-grow:1}
+.esc-go{font-family:var(--ff-mono);font-size:.85rem;color:var(--c);text-decoration:none;margin-top:4px}
+</style>
+<section id="componer">
+  <div class="eyebrow"><span class="es">Componer</span><span class="en">Composing</span></div>
+  <h2><span class="es">Ya suena. ¿Y si compones?</span><span class="en">It already sounds. What if you compose?</span></h2>
+  <p><span class="es">Componer no es solo para genios. Tres máquinas te llevan de la primera melodía, jugando en la escuela, hasta la fuga, como en el conservatorio. Empieza en el escalón que te corresponde.</span><span class="en">Composing is not only for geniuses. Three machines take you from your first melody, playing at school, all the way to the fugue, as at the conservatory. Start on the step that fits you.</span></p>
+  <div class="esc">
+    <div class="esc-paso" style="--c:var(--gold)"><img src="media/suite-maquina-melodias.webp" alt="" loading="lazy" width="1000" height="558"><div class="esc-b">
+      <div class="esc-cuando"><span class="es">1 · Desde los 8 años · la primaria</span><span class="en">1 · From age 8 · primary school</span></div>
+      <h3><span class="es">La máquina de melodías</span><span class="en">The melody machine</span></h3>
+      <p class="esc-desc"><span class="es"><b>Descubres que componer es jugar.</b> Giras la máquina, eliges tus compases y suena tu propia melodía, sin necesidad de saber leer música.</span><span class="en"><b>You discover that composing is playing.</b> You spin the machine, choose your bars and your own melody sounds, without needing to read music.</span></p>
+      <a class="esc-go" href="tragamonedas.html"><span class="es">▶ Abrir la máquina de melodías →</span><span class="en">▶ Open the melody machine →</span></a>
+    </div></div>
+    <div class="esc-paso" style="--c:var(--teal)"><img src="media/suite-mozart-dados.webp" alt="" loading="lazy" width="1000" height="558"><div class="esc-b">
+      <div class="esc-cuando"><span class="es">2 · De 9 a 14 años · Nivel 2 de la escuela</span><span class="en">2 · Ages 9 to 14 · school Level 2</span></div>
+      <h3><span class="es">La máquina de armonía</span><span class="en">The harmony machine</span></h3>
+      <p class="esc-desc"><span class="es"><b>Descubres los acordes que acompañan una melodía.</b> Y con el juego de dados de Mozart compones un vals, un pasillo o un bambuco: dos dados eligen cada compás.</span><span class="en"><b>You discover the chords that accompany a melody.</b> And with Mozart’s dice game you compose a waltz, a pasillo or a bambuco: two dice choose each bar.</span></p>
+      <a class="esc-go" href="armonia-maquina.html"><span class="es">▶ Abrir la máquina de armonía →</span><span class="en">▶ Open the harmony machine →</span></a>
+    </div></div>
+    <div class="esc-paso" style="--c:var(--rose)"><img src="media/suite-salieri-fuga.webp" alt="" loading="lazy" width="1000" height="558"><div class="esc-b">
+      <div class="esc-cuando"><span class="es">3 · El músico formado · el conservatorio</span><span class="en">3 · The trained musician · the conservatory</span></div>
+      <h3><span class="es">Salieri y la máquina de fugas</span><span class="en">Salieri and the fugue machine</span></h3>
+      <p class="esc-desc"><span class="es"><b>Descubres el contrapunto y la fuga.</b> En el Salieri Atelier, un maestro exigente corrige tu trabajo con paciencia, sin dejar pasar una quinta paralela.</span><span class="en"><b>You discover counterpoint and the fugue.</b> In the Salieri Atelier, a demanding master corrects your work patiently, without letting a parallel fifth slip by.</span></p>
+      <a class="esc-go" href="coach.html#salieri"><span class="es">▶ Conocer el Salieri Atelier →</span><span class="en">▶ Meet the Salieri Atelier →</span></a>
     </div></div>
   </div>
 </section>
@@ -349,22 +391,8 @@
 <!-- ───────────── AULA DEL COACH ───────────── -->
 <section id="aula">
   <div class="eyebrow"><span class="es">Aula del Coach</span><span class="en">Coach Classroom</span></div>
-  <h2><span class="es">Cada tema, a tu nivel</span><span class="en">Each subject, at your level</span></h2>
-  <p><span class="es">Elige <b>Para empezar</b> (sin teoría) o <b>Para músicos</b> (con el detalle técnico). El contenido crece con la suite.</span><span class="en">Pick <b>Getting started</b> (no theory) or <b>For musicians</b> (with the technical detail). This grows with the suite.</span></p>
-
-  <div class="lesson" data-lvl="new">
-    <h3><span class="es">El juego de composición — Nivel 1</span><span class="en">The composition game — Level 1</span></h3>
-    <div class="levels">
-      <button class="on" onclick="setLvl(this,'new')"><span class="es">Para empezar</span><span class="en">Getting started</span></button>
-      <button onclick="setLvl(this,'pro')"><span class="es">Para músicos</span><span class="en">For musicians</span></button>
-    </div>
-    <div class="lvl-new">
-      <p><span class="es">Un solo archivo que crece. Arriba queda una melodía modelo, con candado, y tú escribes las tuyas debajo. Cuando completas una etapa la obra crece sola con la parte siguiente: primero melodías, después la sección B, la parte C, el bajo, la voz interior y el tenor. Al final tienes una obra a cuatro voces que escribiste tú, y el Coach te firma con una ★. Se juega desde su ventana; el progreso viaja dentro del archivo, así que guardas y vuelves cuando quieras. <a href="coach.html">Ver el detalle →</a></span><span class="en">One file that grows. A model melody stays at the top, locked, and you write your own underneath. When you complete a stage the work grows into the next part by itself: melodies first, then section B, part C, the bass, the inner voice and the tenor. In the end you have a four-voice piece you wrote yourself, and the Coach signs you with a ★. It is played from its window; progress travels inside the file, so you save and come back whenever you like. <a href="coach.html">See the detail →</a></span></p>
-    </div>
-    <div class="lvl-pro">
-      <p><span class="es"><span class="lvl-tag">forma A·B·C · contrapunto · SATB</span><br>Sobre <i>Ah! vous dirai-je, maman</i> — el tema que Mozart varió en la K.265. La partitura son 32 canales en 8 bloques de 4: melodía, 2ª, 3ª y bajo. Las etapas 1 a 3 construyen la forma A·B·C con reglas melódicas en aviso (tritono, séptima, recuperación de salto, tónica de inicio y final); la B queda sin cadencia a propósito. De la etapa 4 en adelante entra el motor vertical: paralelas, movimiento directo y cruce, primero contra el bajo en clave de Fa —al que no se le aplican las reglas de salto—, después con la 2ª voz y el tenor hasta cerrar SATB por bloque. Un nivel es un paquete de datos, no código: los Niveles 2 a 7 se fabrican con la misma receta.</span><span class="en"><span class="lvl-tag">A·B·C form · counterpoint · SATB</span><br>Built on <i>Ah! vous dirai-je, maman</i> — the theme Mozart varied in K.265. The score is 32 channels in 8 blocks of 4: melody, 2nd, 3rd and bass. Stages 1 to 3 build the A·B·C form with melodic rules as warnings (tritone, seventh, leap recovery, tonic start and end); B is deliberately left without a cadence. From stage 4 the vertical engine comes in: parallels, direct motion and crossing, first against the bass in F clef — which the leap rules do not apply to — then with the 2nd voice and the tenor until each block closes as SATB. A level is a data package, not code: Levels 2 to 7 are built with the same recipe.</span></p>
-    </div>
-  </div>
+  <h2><span class="es">Entiende lo que oyes</span><span class="en">Understand what you hear</span></h2>
+  <p><span class="es">Cada tema se explica primero sin teoría, con <b>Para empezar</b>. Si ya sabes música, <b>Para músicos</b> te da el detalle técnico. Van de lo más simple a lo más completo.</span><span class="en">Each subject is explained first without theory, under <b>Getting started</b>. If you already know music, <b>For musicians</b> gives you the technical detail. They go from the simplest to the fullest.</span></p>
 
   <div class="lesson" data-lvl="new">
     <h3><span class="es">Las dos casas: la tónica y el pulso</span><span class="en">The two homes: tonic and pulse</span></h3>
@@ -395,6 +423,20 @@
   </div>
 
   <div class="lesson" data-lvl="new">
+    <h3><span class="es">Subir y bajar una nota, y su límite</span><span class="en">Raising and lowering a note — and its limit</span></h3>
+    <div class="levels">
+      <button class="on" onclick="setLvl(this,'new')"><span class="es">Para empezar</span><span class="en">Getting started</span></button>
+      <button onclick="setLvl(this,'pro')"><span class="es">Para músicos</span><span class="en">For musicians</span></button>
+    </div>
+    <div class="lvl-new">
+      <p><span class="es">Mientras sostienes una nota, las flechas ↑/↓ la suben o la bajan un escalón (un «sostenido» o un «bemol»). Puedes hacerlo hasta dos veces; si insistes, el Coach te avisa de que has llegado al límite. La tecla iluminada se mueve para mostrarte en qué nota estás.</span><span class="en">While you hold a note, the ↑/↓ arrows raise or lower it one step (a "sharp" or a "flat"). You can do it up to twice; if you push further, the Coach tells you you've hit the limit. The lit key moves to show which note you're on.</span></p>
+    </div>
+    <div class="lvl-pro">
+      <p><span class="es"><span class="lvl-tag">apotome · ♯♯/♭♭</span><br>↑/↓ aplican un apotome (2187/2048 = 3⁷/2¹¹) sobre la nota sostenida, en vivo, sin reataque. El tope es absoluto en ♯♯ y ♭♭ (índices −2..+2): por ejemplo, desde Fa♯, un ↑ da Fa𝄪; el siguiente lo bloquea y el Coach muestra «2 alteraciones — límite». La iluminación sigue la inflexión (♮→♯→𝄪 / ♮→♭→𝄫). Todo en factores de 2 y 3, sin cents.</span><span class="en"><span class="lvl-tag">apotome · ♯♯/♭♭</span><br>↑/↓ apply an apotome (2187/2048 = 3⁷/2¹¹) to the held note, live, without retrigger. The cap is absolute at ♯♯ and ♭♭ (indices −2..+2): e.g. from F♯, one ↑ gives F𝄪; the next is blocked and the Coach shows "2 alterations — limit". Illumination follows the inflection (♮→♯→𝄪 / ♮→♭→𝄫). All in factors of 2 and 3 — no cents.</span></p>
+    </div>
+  </div>
+
+    <div class="lesson" data-lvl="new">
     <h3><span class="es">Pitagórico frente a temperado</span><span class="en">Pythagorean vs tempered</span></h3>
     <div class="levels">
       <button class="on" onclick="setLvl(this,'new')"><span class="es">Para empezar</span><span class="en">Getting started</span></button>
@@ -409,22 +451,21 @@
   </div>
 
   <div class="lesson" data-lvl="new">
-    <h3><span class="es">Subir y bajar una nota, y su límite</span><span class="en">Raising and lowering a note — and its limit</span></h3>
+    <h3><span class="es">El juego de composición — Nivel 1</span><span class="en">The composition game — Level 1</span></h3>
     <div class="levels">
       <button class="on" onclick="setLvl(this,'new')"><span class="es">Para empezar</span><span class="en">Getting started</span></button>
       <button onclick="setLvl(this,'pro')"><span class="es">Para músicos</span><span class="en">For musicians</span></button>
     </div>
     <div class="lvl-new">
-      <p><span class="es">Mientras sostienes una nota, las flechas ↑/↓ la suben o la bajan un escalón (un «sostenido» o un «bemol»). Puedes hacerlo hasta dos veces; si insistes, el Coach te avisa de que has llegado al límite. La tecla iluminada se mueve para mostrarte en qué nota estás.</span><span class="en">While you hold a note, the ↑/↓ arrows raise or lower it one step (a "sharp" or a "flat"). You can do it up to twice; if you push further, the Coach tells you you've hit the limit. The lit key moves to show which note you're on.</span></p>
+      <p><span class="es">Un solo archivo que crece. Arriba queda una melodía modelo, con candado, y tú escribes las tuyas debajo. Cuando completas una etapa la obra crece sola con la parte siguiente: primero melodías, después la sección B, la parte C, el bajo, la voz interior y el tenor. Al final tienes una obra a cuatro voces que escribiste tú, y el Coach te firma con una ★. Se juega desde su ventana; el progreso viaja dentro del archivo, así que guardas y vuelves cuando quieras. <a href="coach.html">Ver el detalle →</a></span><span class="en">One file that grows. A model melody stays at the top, locked, and you write your own underneath. When you complete a stage the work grows into the next part by itself: melodies first, then section B, part C, the bass, the inner voice and the tenor. In the end you have a four-voice piece you wrote yourself, and the Coach signs you with a ★. It is played from its window; progress travels inside the file, so you save and come back whenever you like. <a href="coach.html">See the detail →</a></span></p>
     </div>
     <div class="lvl-pro">
-      <p><span class="es"><span class="lvl-tag">apotome · ♯♯/♭♭</span><br>↑/↓ aplican un apotome (2187/2048 = 3⁷/2¹¹) sobre la nota sostenida, en vivo, sin reataque. El tope es absoluto en ♯♯ y ♭♭ (índices −2..+2): por ejemplo, desde Fa♯, un ↑ da Fa𝄪; el siguiente lo bloquea y el Coach muestra «2 alteraciones — límite». La iluminación sigue la inflexión (♮→♯→𝄪 / ♮→♭→𝄫). Todo en factores de 2 y 3, sin cents.</span><span class="en"><span class="lvl-tag">apotome · ♯♯/♭♭</span><br>↑/↓ apply an apotome (2187/2048 = 3⁷/2¹¹) to the held note, live, without retrigger. The cap is absolute at ♯♯ and ♭♭ (indices −2..+2): e.g. from F♯, one ↑ gives F𝄪; the next is blocked and the Coach shows "2 alterations — limit". Illumination follows the inflection (♮→♯→𝄪 / ♮→♭→𝄫). All in factors of 2 and 3 — no cents.</span></p>
+      <p><span class="es"><span class="lvl-tag">forma A·B·C · contrapunto · SATB</span><br>Sobre <i>Ah! vous dirai-je, maman</i> — el tema que Mozart varió en la K.265. La partitura son 32 canales en 8 bloques de 4: melodía, 2ª, 3ª y bajo. Las etapas 1 a 3 construyen la forma A·B·C con reglas melódicas en aviso (tritono, séptima, recuperación de salto, tónica de inicio y final); la B queda sin cadencia a propósito. De la etapa 4 en adelante entra el motor vertical: paralelas, movimiento directo y cruce, primero contra el bajo en clave de Fa —al que no se le aplican las reglas de salto—, después con la 2ª voz y el tenor hasta cerrar SATB por bloque. Un nivel es un paquete de datos, no código: los Niveles 2 a 7 se fabrican con la misma receta.</span><span class="en"><span class="lvl-tag">A·B·C form · counterpoint · SATB</span><br>Built on <i>Ah! vous dirai-je, maman</i> — the theme Mozart varied in K.265. The score is 32 channels in 8 blocks of 4: melody, 2nd, 3rd and bass. Stages 1 to 3 build the A·B·C form with melodic rules as warnings (tritone, seventh, leap recovery, tonic start and end); B is deliberately left without a cadence. From stage 4 the vertical engine comes in: parallels, direct motion and crossing, first against the bass in F clef — which the leap rules do not apply to — then with the 2nd voice and the tenor until each block closes as SATB. A level is a data package, not code: Levels 2 to 7 are built with the same recipe.</span></p>
     </div>
   </div>
 
-  <div class="note">
-    <span class="es"><b>¿Listo para practicar?</b> Los <a href="ejercicios/index.html">Ejercicios</a> te llevan paso a paso: tocas la obra desde el teclado y después la escribes en el Score.</span>
-    <span class="en"><b>Ready to practise?</b> The <a href="ejercicios/index.html">Exercises</a> take you step by step: you play the piece from the keyboard and then write it in the Score.</span>
+<div class="note">
+    <span class="es"><b>¿Listo para practicar?</b> Los <a href="ejercicios/index.html#suite">tutoriales</a> te llevan paso a paso: tocas la obra desde el teclado y después la escribes en el Score.</span><span class="en"><b>Ready to practise?</b> The <a href="ejercicios/index.html#suite">tutorials</a> take you step by step: you play the piece from the keyboard and then write it in the Score.</span>
   </div>
 
 </section>

@@ -324,24 +324,66 @@
 
 <!-- ───────────── CÓMO EMPEZAR ───────────── -->
 <section id="howto">
+  <!-- 2026-12-02 (Mario: «salto muy brusco… el protagonista que apenas empieza llega a un párrafo para quien ya sabe música» → procede):
+       cuatro pasos sin tecnicismos (fuera el paso de localhost y el de HiFi), la escalera de las máquinas (#componer) como puente,
+       y el Aula del Coach de lo simple a lo complejo. Antes: _HISTORY/sitio — antes de Como empezar con la escalera 2026-12-02/ -->
   <div class="eyebrow"><span class="tr">Comment commencer</span></div>
   <h2><span class="tr">De zéro au premier son</span></h2>
   <div class="steps">
     <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Servez la suite depuis un seul localhost</span></h3>
-      <p><span class="tr">Les applications communiquent par <span class="mono">mm-sync</span>, qui exige une origine commune. Ouvrir les fichiers par double-clic (<span class="mono">file://</span>) isole les fenêtres et rompt le lien.</span></p>
+      <h3><span class="tr">Ouvrez le Keyboard</span></h3>
+      <p><span class="tr">Un clic sur <a href="../../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html">▶ Écoutez-le maintenant</a>. Il s’ouvre dans le navigateur, sans rien installer.</span></p>
     </div></div>
     <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Ouvrez le trio de travail</span></h3>
-      <p><span class="tr">Cosmic Keyboard®, Score et Console. Les boutons de navigation de chaque application ouvrent les autres et restent allumés tant qu’elles sont ouvertes.</span></p>
+      <h3><span class="tr">Jouez avec les lettres</span></h3>
+      <p><span class="tr">La rangée <b>Z X C V B N M</b> de votre ordinateur est la gamme. La rangée <b>A S D F…</b> sonne une octave plus haut. Vous pouvez aussi jouer avec la souris sur les touches à l’écran.</span></p>
     </div></div>
     <div class="step"><div class="n"></div><div>
       <h3><span class="tr">Trouvez votre « maison »</span></h3>
-      <p><span class="tr">Jouez sur le Keyboard jusqu’à ce qu’une note vous semble être le centre. Choisissez cette tonique : le Score écrit l’armure de lui-même et il est prêt pour composer par degrés.</span></p>
+      <p><span class="tr">Jouez jusqu’à ce qu’une note vous semble être le centre, l’endroit où la mélodie veut revenir. Choisissez-la comme tonique : toute la suite s’accorde autour d’elle.</span></p>
     </div></div>
     <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Ajoutez de l’espace et de la couleur</span></h3>
-      <p><span class="tr">Sur le Keyboard, la rangée HiFi (réverbération, timbre, chaleur) donne de l’air et du corps à l’ensemble. Elle n’agit que sur la sortie — elle ne touche jamais à l’accord.</span></p>
+      <h3><span class="tr">Écrivez ce que vous jouez</span></h3>
+      <p><span class="tr">Le bouton du Score, dans le Keyboard, ouvre la partition : ce que vous jouez apparaît écrit, note par note. Le <a href="ejercicios/index.html#suite">tutoriel nº 1</a> vous guide pas à pas.</span></p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ───────────── LA ESCALERA DE LAS MÁQUINAS ───────────── -->
+<style>
+.esc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+@media(max-width:900px){.esc{grid-template-columns:1fr}}
+.esc-paso{background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column;border-top:4px solid var(--c)}
+.esc-paso img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--border)}
+.esc-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex-grow:1}
+.esc-cuando{font-family:var(--ff-mono);font-size:.8rem;letter-spacing:1.2px;text-transform:uppercase;color:var(--c)}
+.esc-paso h3{margin:0;font-size:1.15rem}
+.esc-paso p{margin:0;font-size:var(--fs-sm);max-width:none}
+.esc-paso p.esc-desc{flex-grow:1}
+.esc-go{font-family:var(--ff-mono);font-size:.85rem;color:var(--c);text-decoration:none;margin-top:4px}
+</style>
+<section id="componer">
+  <div class="eyebrow"><span class="tr">Composer</span></div>
+  <h2><span class="tr">Ça sonne déjà. Et si vous composiez ?</span></h2>
+  <p><span class="tr">Composer n’est pas réservé aux génies. Trois machines vous mènent de votre première mélodie, en jouant à l’école, jusqu’à la fugue, comme au conservatoire. Commencez à la marche qui vous correspond.</span></p>
+  <div class="esc">
+    <div class="esc-paso" style="--c:var(--gold)"><img src="../../suite/media/suite-maquina-melodias.webp" alt="" loading="lazy" width="1000" height="558"><div class="esc-b">
+      <div class="esc-cuando"><span class="tr">1 · Dès 8 ans · l’école primaire</span></div>
+      <h3><span class="tr">La machine à mélodies</span></h3>
+      <p class="esc-desc"><span class="tr"><b>Vous découvrez que composer, c’est jouer.</b> Vous faites tourner la machine, choisissez vos mesures et votre propre mélodie sonne, sans avoir besoin de lire la musique.</span></p>
+      <a class="esc-go" href="../../suite/tragamonedas.html"><span class="tr">▶ Ouvrir la machine à mélodies →</span></a>
+    </div></div>
+    <div class="esc-paso" style="--c:var(--teal)"><img src="../../suite/media/suite-mozart-dados.webp" alt="" loading="lazy" width="1000" height="558"><div class="esc-b">
+      <div class="esc-cuando"><span class="tr">2 · De 9 à 14 ans · niveau 2 de l’école</span></div>
+      <h3><span class="tr">La machine à harmonie</span></h3>
+      <p class="esc-desc"><span class="tr"><b>Vous découvrez les accords qui accompagnent une mélodie.</b> Et avec le jeu de dés de Mozart, vous composez une valse, un pasillo ou un bambuco : deux dés choisissent chaque mesure.</span></p>
+      <a class="esc-go" href="../../suite/armonia-maquina.html"><span class="tr">▶ Ouvrir la machine à harmonie →</span></a>
+    </div></div>
+    <div class="esc-paso" style="--c:var(--rose)"><img src="../../suite/media/suite-salieri-fuga.webp" alt="" loading="lazy" width="1000" height="558"><div class="esc-b">
+      <div class="esc-cuando"><span class="tr">3 · Le musicien formé · le conservatoire</span></div>
+      <h3><span class="tr">Salieri et la machine à fugues</span></h3>
+      <p class="esc-desc"><span class="tr"><b>Vous découvrez le contrepoint et la fugue.</b> Dans le Salieri Atelier, un maître exigeant corrige votre travail avec patience, sans laisser passer une quinte parallèle.</span></p>
+      <a class="esc-go" href="coach.html#salieri"><span class="tr">▶ Découvrir le Salieri Atelier →</span></a>
     </div></div>
   </div>
 </section>
@@ -349,22 +391,8 @@
 <!-- ───────────── AULA DEL COACH ───────────── -->
 <section id="aula">
   <div class="eyebrow"><span class="tr">Classe du Coach</span></div>
-  <h2><span class="tr">Chaque sujet, à votre niveau</span></h2>
-  <p><span class="tr">Choisissez <b>Pour commencer</b> (sans théorie) ou <b>Pour les musiciens</b> (avec le détail technique). Cela grandit avec la suite.</span></p>
-
-  <div class="lesson" data-lvl="new">
-    <h3><span class="tr">Le jeu de composition — Niveau 1</span></h3>
-    <div class="levels">
-      <button class="on" onclick="setLvl(this,'new')"><span class="tr">Pour commencer</span></button>
-      <button onclick="setLvl(this,'pro')"><span class="tr">Pour les musiciens</span></button>
-    </div>
-    <div class="lvl-new">
-      <p><span class="tr">Un seul fichier qui grandit. Une mélodie modèle reste en haut, verrouillée, et vous écrivez la vôtre en dessous. Quand vous terminez une étape, l’œuvre s’agrandit d’elle-même vers la partie suivante : d’abord les mélodies, puis la section B, la partie C, la basse, la voix intérieure et le ténor. À la fin, vous avez une pièce à quatre voix que vous avez écrite vous-même, et le Coach vous signe d’une ★. Elle se joue depuis sa fenêtre ; la progression voyage à l’intérieur du fichier, vous enregistrez donc et revenez quand vous voulez. <a href="coach.html">Voir le détail →</a></span></p>
-    </div>
-    <div class="lvl-pro">
-      <p><span class="tr"><span class="lvl-tag">forme A·B·C · contrepoint · SATB</span><br>Construit sur <i>Ah! vous dirai-je, maman</i> — le thème que Mozart a varié dans le K.265. La partition compte 32 canaux en 8 blocs de 4 : mélodie, 2e, 3e et basse. Les étapes 1 à 3 construisent la forme A·B·C avec des règles mélodiques sous forme d’avertissements (triton, septième, rattrapage du saut, début et fin sur la tonique) ; B est volontairement laissé sans cadence. À partir de l’étape 4 entre le moteur vertical : parallèles, mouvement direct et croisement, d’abord contre la basse en clé de fa — à laquelle les règles de saut ne s’appliquent pas —, puis avec la 2e voix et le ténor, jusqu’à ce que chaque bloc se referme en SATB. Un niveau est un paquet de données, pas du code : les niveaux 2 à 7 se construisent avec la même recette.</span></p>
-    </div>
-  </div>
+  <h2><span class="tr">Comprenez ce que vous entendez</span></h2>
+  <p><span class="tr">Chaque sujet est d’abord expliqué sans théorie, dans <b>Pour commencer</b>. Si vous connaissez déjà la musique, <b>Pour les musiciens</b> vous donne le détail technique. Ils vont du plus simple au plus complet.</span></p>
 
   <div class="lesson" data-lvl="new">
     <h3><span class="tr">Les deux maisons : la tonique et la pulsation</span></h3>
@@ -395,6 +423,20 @@
   </div>
 
   <div class="lesson" data-lvl="new">
+    <h3><span class="tr">Hausser et baisser une note — et sa limite</span></h3>
+    <div class="levels">
+      <button class="on" onclick="setLvl(this,'new')"><span class="tr">Pour commencer</span></button>
+      <button onclick="setLvl(this,'pro')"><span class="tr">Pour les musiciens</span></button>
+    </div>
+    <div class="lvl-new">
+      <p><span class="tr">Pendant que vous tenez une note, les flèches ↑/↓ la haussent ou la baissent d’un cran (un « dièse » ou un « bémol »). Vous pouvez le faire jusqu’à deux fois ; si vous allez plus loin, le Coach vous dit que vous avez atteint la limite. La touche allumée se déplace pour montrer sur quelle note vous êtes.</span></p>
+    </div>
+    <div class="lvl-pro">
+      <p><span class="tr"><span class="lvl-tag">apotome · ♯♯/♭♭</span><br>↑/↓ appliquent un apotome (2187/2048 = 3⁷/2¹¹) à la note tenue, en direct, sans réattaque. La limite est absolue à ♯♯ et ♭♭ (indices −2..+2) : par exemple, depuis Fa♯, un ↑ donne Fa𝄪 ; le suivant est bloqué et le Coach affiche « 2 altérations — limite ». L’éclairage suit l’inflexion (♮→♯→𝄪 / ♮→♭→𝄫). Tout en facteurs de 2 et de 3 — sans cents.</span></p>
+    </div>
+  </div>
+
+    <div class="lesson" data-lvl="new">
     <h3><span class="tr">Pythagoricien ou tempéré</span></h3>
     <div class="levels">
       <button class="on" onclick="setLvl(this,'new')"><span class="tr">Pour commencer</span></button>
@@ -409,22 +451,21 @@
   </div>
 
   <div class="lesson" data-lvl="new">
-    <h3><span class="tr">Hausser et baisser une note — et sa limite</span></h3>
+    <h3><span class="tr">Le jeu de composition — Niveau 1</span></h3>
     <div class="levels">
       <button class="on" onclick="setLvl(this,'new')"><span class="tr">Pour commencer</span></button>
       <button onclick="setLvl(this,'pro')"><span class="tr">Pour les musiciens</span></button>
     </div>
     <div class="lvl-new">
-      <p><span class="tr">Pendant que vous tenez une note, les flèches ↑/↓ la haussent ou la baissent d’un cran (un « dièse » ou un « bémol »). Vous pouvez le faire jusqu’à deux fois ; si vous allez plus loin, le Coach vous dit que vous avez atteint la limite. La touche allumée se déplace pour montrer sur quelle note vous êtes.</span></p>
+      <p><span class="tr">Un seul fichier qui grandit. Une mélodie modèle reste en haut, verrouillée, et vous écrivez la vôtre en dessous. Quand vous terminez une étape, l’œuvre s’agrandit d’elle-même vers la partie suivante : d’abord les mélodies, puis la section B, la partie C, la basse, la voix intérieure et le ténor. À la fin, vous avez une pièce à quatre voix que vous avez écrite vous-même, et le Coach vous signe d’une ★. Elle se joue depuis sa fenêtre ; la progression voyage à l’intérieur du fichier, vous enregistrez donc et revenez quand vous voulez. <a href="coach.html">Voir le détail →</a></span></p>
     </div>
     <div class="lvl-pro">
-      <p><span class="tr"><span class="lvl-tag">apotome · ♯♯/♭♭</span><br>↑/↓ appliquent un apotome (2187/2048 = 3⁷/2¹¹) à la note tenue, en direct, sans réattaque. La limite est absolue à ♯♯ et ♭♭ (indices −2..+2) : par exemple, depuis Fa♯, un ↑ donne Fa𝄪 ; le suivant est bloqué et le Coach affiche « 2 altérations — limite ». L’éclairage suit l’inflexion (♮→♯→𝄪 / ♮→♭→𝄫). Tout en facteurs de 2 et de 3 — sans cents.</span></p>
+      <p><span class="tr"><span class="lvl-tag">forme A·B·C · contrepoint · SATB</span><br>Construit sur <i>Ah! vous dirai-je, maman</i> — le thème que Mozart a varié dans le K.265. La partition compte 32 canaux en 8 blocs de 4 : mélodie, 2e, 3e et basse. Les étapes 1 à 3 construisent la forme A·B·C avec des règles mélodiques sous forme d’avertissements (triton, septième, rattrapage du saut, début et fin sur la tonique) ; B est volontairement laissé sans cadence. À partir de l’étape 4 entre le moteur vertical : parallèles, mouvement direct et croisement, d’abord contre la basse en clé de fa — à laquelle les règles de saut ne s’appliquent pas —, puis avec la 2e voix et le ténor, jusqu’à ce que chaque bloc se referme en SATB. Un niveau est un paquet de données, pas du code : les niveaux 2 à 7 se construisent avec la même recette.</span></p>
     </div>
   </div>
 
-  <div class="note">
-    
-    <span class="tr"><b>Prêt à travailler ?</b> Les <a href="ejercicios/index.html">Exercices</a> vous guident pas à pas : vous jouez la pièce au clavier, puis vous l’écrivez dans le Score.</span>
+<div class="note">
+    <span class="tr"><b>Prêt à pratiquer ?</b> Les <a href="ejercicios/index.html#suite">tutoriels</a> vous guident pas à pas : vous jouez l’œuvre au clavier, puis vous l’écrivez dans le Score.</span>
   </div>
 
 </section>

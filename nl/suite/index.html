@@ -324,24 +324,66 @@
 
 <!-- ───────────── CÓMO EMPEZAR ───────────── -->
 <section id="howto">
+  <!-- 2026-12-02 (Mario: «salto muy brusco… el protagonista que apenas empieza llega a un párrafo para quien ya sabe música» → procede):
+       cuatro pasos sin tecnicismos (fuera el paso de localhost y el de HiFi), la escalera de las máquinas (#componer) como puente,
+       y el Aula del Coach de lo simple a lo complejo. Antes: _HISTORY/sitio — antes de Como empezar con la escalera 2026-12-02/ -->
   <div class="eyebrow"><span class="tr">Hoe je begint</span></div>
   <h2><span class="tr">Van nul tot de eerste klank</span></h2>
   <div class="steps">
     <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Serveer de suite vanaf één localhost</span></h3>
-      <p><span class="tr">De apps praten met elkaar via <span class="mono">mm-sync</span>, dat een gemeenschappelijke oorsprong nodig heeft. Bestanden openen met een dubbelklik (<span class="mono">file://</span>) isoleert de vensters en verbreekt de verbinding.</span></p>
+      <h3><span class="tr">Open het Keyboard</span></h3>
+      <p><span class="tr">Eén klik op <a href="../../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html">▶ Beluister het nu</a>. Het opent in de browser, zonder iets te installeren.</span></p>
     </div></div>
     <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Open het werktrio</span></h3>
-      <p><span class="tr">Cosmic Keyboard®, Score en Console. De navigatieknoppen van elke app openen de andere en blijven verlicht zolang die open zijn.</span></p>
+      <h3><span class="tr">Speel met de letters</span></h3>
+      <p><span class="tr">De rij <b>Z X C V B N M</b> van je computer is de toonladder. De rij <b>A S D F…</b> klinkt een octaaf hoger. Je kunt ook met de muis op de toetsen op het scherm spelen.</span></p>
     </div></div>
     <div class="step"><div class="n"></div><div>
       <h3><span class="tr">Vind je „thuis”</span></h3>
-      <p><span class="tr">Speel op het Keyboard tot één noot aanvoelt als het centrum. Kies die tonica: de Score schrijft vanzelf de voortekening en is klaar om per trap te componeren.</span></p>
+      <p><span class="tr">Speel tot een noot aanvoelt als het centrum, de plek waar de melodie naar terug wil. Kies ze als grondtoon: de hele suite stemt zich rond haar.</span></p>
     </div></div>
     <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Voeg ruimte en kleur toe</span></h3>
-      <p><span class="tr">Op het Keyboard geeft de HiFi-rij (galm, klank, warmte) lucht en body aan alles. Ze werkt alleen op de uitvoer — de stemming raakt ze nooit aan.</span></p>
+      <h3><span class="tr">Schrijf wat je speelt</span></h3>
+      <p><span class="tr">De Score-knop in het Keyboard opent de partituur: wat je speelt, verschijnt noot voor noot op papier. <a href="ejercicios/index.html#suite">Tutorial nr. 1</a> neemt je bij de hand.</span></p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ───────────── LA ESCALERA DE LAS MÁQUINAS ───────────── -->
+<style>
+.esc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+@media(max-width:900px){.esc{grid-template-columns:1fr}}
+.esc-paso{background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column;border-top:4px solid var(--c)}
+.esc-paso img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--border)}
+.esc-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex-grow:1}
+.esc-cuando{font-family:var(--ff-mono);font-size:.8rem;letter-spacing:1.2px;text-transform:uppercase;color:var(--c)}
+.esc-paso h3{margin:0;font-size:1.15rem}
+.esc-paso p{margin:0;font-size:var(--fs-sm);max-width:none}
+.esc-paso p.esc-desc{flex-grow:1}
+.esc-go{font-family:var(--ff-mono);font-size:.85rem;color:var(--c);text-decoration:none;margin-top:4px}
+</style>
+<section id="componer">
+  <div class="eyebrow"><span class="tr">Componeren</span></div>
+  <h2><span class="tr">Het klinkt al. En als je nu componeert?</span></h2>
+  <p><span class="tr">Componeren is niet alleen voor genieën. Drie machines brengen je van je eerste melodie, spelend op school, tot de fuga, zoals op het conservatorium. Begin op de trede die bij je past.</span></p>
+  <div class="esc">
+    <div class="esc-paso" style="--c:var(--gold)"><img src="../../suite/media/suite-maquina-melodias.webp" alt="" loading="lazy" width="1000" height="558"><div class="esc-b">
+      <div class="esc-cuando"><span class="tr">1 · Vanaf 8 jaar · de lagere school</span></div>
+      <h3><span class="tr">De melodiemachine</span></h3>
+      <p class="esc-desc"><span class="tr"><b>Je ontdekt dat componeren spelen is.</b> Je laat de machine draaien, kiest je maten en je eigen melodie klinkt, zonder dat je noten hoeft te kunnen lezen.</span></p>
+      <a class="esc-go" href="../../suite/tragamonedas.html"><span class="tr">▶ De melodiemachine openen →</span></a>
+    </div></div>
+    <div class="esc-paso" style="--c:var(--teal)"><img src="../../suite/media/suite-mozart-dados.webp" alt="" loading="lazy" width="1000" height="558"><div class="esc-b">
+      <div class="esc-cuando"><span class="tr">2 · Van 9 tot 14 jaar · niveau 2 op school</span></div>
+      <h3><span class="tr">De harmoniemachine</span></h3>
+      <p class="esc-desc"><span class="tr"><b>Je ontdekt de akkoorden die een melodie begeleiden.</b> En met het dobbelspel van Mozart componeer je een wals, een pasillo of een bambuco: twee dobbelstenen kiezen elke maat.</span></p>
+      <a class="esc-go" href="../../suite/armonia-maquina.html"><span class="tr">▶ De harmoniemachine openen →</span></a>
+    </div></div>
+    <div class="esc-paso" style="--c:var(--rose)"><img src="../../suite/media/suite-salieri-fuga.webp" alt="" loading="lazy" width="1000" height="558"><div class="esc-b">
+      <div class="esc-cuando"><span class="tr">3 · De gevormde muzikant · het conservatorium</span></div>
+      <h3><span class="tr">Salieri en de fugamachine</span></h3>
+      <p class="esc-desc"><span class="tr"><b>Je ontdekt het contrapunt en de fuga.</b> In het Salieri Atelier verbetert een veeleisende meester je werk met geduld, zonder een parallelle kwint door te laten.</span></p>
+      <a class="esc-go" href="coach.html#salieri"><span class="tr">▶ Maak kennis met het Salieri Atelier →</span></a>
     </div></div>
   </div>
 </section>
@@ -349,22 +391,8 @@
 <!-- ───────────── AULA DEL COACH ───────────── -->
 <section id="aula">
   <div class="eyebrow"><span class="tr">Klas van de Coach</span></div>
-  <h2><span class="tr">Elk onderwerp, op jouw niveau</span></h2>
-  <p><span class="tr">Kies <b>Om te beginnen</b> (zonder theorie) of <b>Voor muzikanten</b> (met de technische details). Dit groeit mee met de suite.</span></p>
-
-  <div class="lesson" data-lvl="new">
-    <h3><span class="tr">Het compositiespel — Niveau 1</span></h3>
-    <div class="levels">
-      <button class="on" onclick="setLvl(this,'new')"><span class="tr">Om te beginnen</span></button>
-      <button onclick="setLvl(this,'pro')"><span class="tr">Voor muzikanten</span></button>
-    </div>
-    <div class="lvl-new">
-      <p><span class="tr">Eén bestand dat groeit. Bovenaan staat een modelmelodie, vergrendeld, en daaronder schrijf je je eigen melodie. Wanneer je een etappe voltooit, groeit het werk vanzelf door naar het volgende deel: eerst de melodieën, dan sectie B, deel C, de bas, de middenstem en de tenor. Aan het einde heb je een vierstemmig stuk dat je zelf hebt geschreven, en de Coach tekent je af met een ★. Je speelt het vanuit zijn venster; de voortgang reist mee in het bestand, dus je bewaart en komt terug wanneer je wilt. <a href="coach.html">Bekijk de details →</a></span></p>
-    </div>
-    <div class="lvl-pro">
-      <p><span class="tr"><span class="lvl-tag">A·B·C-vorm · contrapunt · SATB</span><br>Gebouwd op <i>Ah! vous dirai-je, maman</i> — het thema dat Mozart varieerde in KV 265. De partituur telt 32 kanalen in 8 blokken van 4: melodie, 2de, 3de en bas. Etappes 1 tot 3 bouwen de A·B·C-vorm op, met melodische regels als waarschuwingen (tritonus, septiem, herstel na een sprong, beginnen en eindigen op de tonica); B blijft bewust zonder cadens. Vanaf etappe 4 komt de verticale motor erbij: parallellen, verdekte beweging en stemkruising, eerst tegen de bas in F-sleutel — waarop de sprongregels niet van toepassing zijn — daarna met de 2de stem en de tenor, tot elk blok sluit als SATB. Een niveau is een datapakket, geen code: niveaus 2 tot 7 worden met hetzelfde recept gebouwd.</span></p>
-    </div>
-  </div>
+  <h2><span class="tr">Begrijp wat je hoort</span></h2>
+  <p><span class="tr">Elk onderwerp wordt eerst zonder theorie uitgelegd, bij <b>Om te beginnen</b>. Ken je al muziek, dan geeft <b>Voor muzikanten</b> je het technische detail. Ze gaan van het eenvoudigste naar het volledigste.</span></p>
 
   <div class="lesson" data-lvl="new">
     <h3><span class="tr">De twee thuizen: tonica en puls</span></h3>
@@ -395,6 +423,20 @@
   </div>
 
   <div class="lesson" data-lvl="new">
+    <h3><span class="tr">Een noot verhogen en verlagen — en de grens</span></h3>
+    <div class="levels">
+      <button class="on" onclick="setLvl(this,'new')"><span class="tr">Om te beginnen</span></button>
+      <button onclick="setLvl(this,'pro')"><span class="tr">Voor muzikanten</span></button>
+    </div>
+    <div class="lvl-new">
+      <p><span class="tr">Terwijl je een noot aanhoudt, verhogen of verlagen de pijltjes ↑/↓ haar met één stap (een „kruis” of een „mol”). Dat kan tot twee keer; ga je verder, dan zegt de Coach dat je de grens hebt bereikt. De verlichte toets verschuift om te tonen op welke noot je zit.</span></p>
+    </div>
+    <div class="lvl-pro">
+      <p><span class="tr"><span class="lvl-tag">apotome · ♯♯/♭♭</span><br>↑/↓ passen live een apotome (2187/2048 = 3⁷/2¹¹) toe op de aangehouden noot, zonder opnieuw aan te slaan. De grens ligt absoluut op ♯♯ en ♭♭ (indices −2..+2): bv. vanaf F♯ geeft één ↑ F𝄪; de volgende wordt geblokkeerd en de Coach toont „2 alteraties — grens”. De verlichting volgt de alteratie (♮→♯→𝄪 / ♮→♭→𝄫). Alles in factoren 2 en 3 — geen cents.</span></p>
+    </div>
+  </div>
+
+    <div class="lesson" data-lvl="new">
     <h3><span class="tr">Pythagorees tegenover getempereerd</span></h3>
     <div class="levels">
       <button class="on" onclick="setLvl(this,'new')"><span class="tr">Om te beginnen</span></button>
@@ -409,22 +451,21 @@
   </div>
 
   <div class="lesson" data-lvl="new">
-    <h3><span class="tr">Een noot verhogen en verlagen — en de grens</span></h3>
+    <h3><span class="tr">Het compositiespel — Niveau 1</span></h3>
     <div class="levels">
       <button class="on" onclick="setLvl(this,'new')"><span class="tr">Om te beginnen</span></button>
       <button onclick="setLvl(this,'pro')"><span class="tr">Voor muzikanten</span></button>
     </div>
     <div class="lvl-new">
-      <p><span class="tr">Terwijl je een noot aanhoudt, verhogen of verlagen de pijltjes ↑/↓ haar met één stap (een „kruis” of een „mol”). Dat kan tot twee keer; ga je verder, dan zegt de Coach dat je de grens hebt bereikt. De verlichte toets verschuift om te tonen op welke noot je zit.</span></p>
+      <p><span class="tr">Eén bestand dat groeit. Bovenaan staat een modelmelodie, vergrendeld, en daaronder schrijf je je eigen melodie. Wanneer je een etappe voltooit, groeit het werk vanzelf door naar het volgende deel: eerst de melodieën, dan sectie B, deel C, de bas, de middenstem en de tenor. Aan het einde heb je een vierstemmig stuk dat je zelf hebt geschreven, en de Coach tekent je af met een ★. Je speelt het vanuit zijn venster; de voortgang reist mee in het bestand, dus je bewaart en komt terug wanneer je wilt. <a href="coach.html">Bekijk de details →</a></span></p>
     </div>
     <div class="lvl-pro">
-      <p><span class="tr"><span class="lvl-tag">apotome · ♯♯/♭♭</span><br>↑/↓ passen live een apotome (2187/2048 = 3⁷/2¹¹) toe op de aangehouden noot, zonder opnieuw aan te slaan. De grens ligt absoluut op ♯♯ en ♭♭ (indices −2..+2): bv. vanaf F♯ geeft één ↑ F𝄪; de volgende wordt geblokkeerd en de Coach toont „2 alteraties — grens”. De verlichting volgt de alteratie (♮→♯→𝄪 / ♮→♭→𝄫). Alles in factoren 2 en 3 — geen cents.</span></p>
+      <p><span class="tr"><span class="lvl-tag">A·B·C-vorm · contrapunt · SATB</span><br>Gebouwd op <i>Ah! vous dirai-je, maman</i> — het thema dat Mozart varieerde in KV 265. De partituur telt 32 kanalen in 8 blokken van 4: melodie, 2de, 3de en bas. Etappes 1 tot 3 bouwen de A·B·C-vorm op, met melodische regels als waarschuwingen (tritonus, septiem, herstel na een sprong, beginnen en eindigen op de tonica); B blijft bewust zonder cadens. Vanaf etappe 4 komt de verticale motor erbij: parallellen, verdekte beweging en stemkruising, eerst tegen de bas in F-sleutel — waarop de sprongregels niet van toepassing zijn — daarna met de 2de stem en de tenor, tot elk blok sluit als SATB. Een niveau is een datapakket, geen code: niveaus 2 tot 7 worden met hetzelfde recept gebouwd.</span></p>
     </div>
   </div>
 
-  <div class="note">
-    
-    <span class="tr"><b>Klaar om te oefenen?</b> De <a href="ejercicios/index.html">oefeningen</a> nemen je stap voor stap mee: je speelt het stuk op het klavier en schrijft het daarna in de Score.</span>
+<div class="note">
+    <span class="tr"><b>Klaar om te oefenen?</b> De <a href="ejercicios/index.html#suite">tutorials</a> leiden je stap voor stap: je speelt het stuk op het toetsenbord en schrijft het daarna in de Score.</span>
   </div>
 
 </section>
