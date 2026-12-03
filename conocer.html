@@ -80,6 +80,38 @@ a.btn:focus-visible{box-shadow:0 0 0 2px var(--gold)}
 .mail code{font:600 16px var(--body);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:8px 12px;user-select:all}
 .mail button{font:700 13px var(--body);background:var(--navy);color:var(--goldlite);border:0;border-radius:8px;padding:9px 12px;cursor:pointer}
 footer .wrap{padding-block:0 28px;color:var(--muted);font-size:13px}
+.eyebrow{font:700 12.5px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--goldlite)}
+img.hero{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #3b5866}
+.lead b{color:#fff}
+.herobtns{display:flex;gap:10px;flex-wrap:wrap}
+.herobtns a{font:700 15px var(--body);text-decoration:none;border-radius:8px;padding:11px 16px}
+.herobtns .hb1{background:var(--goldlite);color:#14262f}
+.herobtns .hb2{color:#fff;border:2px solid var(--goldlite)}
+.gains{display:flex;flex-direction:column;gap:12px}
+.gain{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;padding-right:14px}
+.gain img{display:block;width:150px;height:100%;min-height:100px;object-fit:cover}
+.gain b{display:block;font-size:17px;line-height:1.25;margin:10px 0 4px}
+.gain p{font-size:15px;color:var(--muted);margin-bottom:10px}
+@media(max-width:480px){.gain{grid-template-columns:1fr;padding:0}.gain img{width:100%;height:auto;aspect-ratio:16/9}.gain div{padding:0 14px}}
+details.more{display:flex;flex-direction:column;gap:10px}
+details.more>summary{cursor:pointer;font:700 14px var(--body);color:var(--gold);padding:6px 2px;list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:" ▸"}details.more[open]>summary::after{content:" ▾"}
+details.more[open]{display:flex}details.more>a.btn{margin-top:10px}
+form.pf{display:flex;flex-direction:column;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:6px}
+.pfh{font:600 18px var(--display);letter-spacing:0;text-transform:none;color:var(--ink);margin:0}
+.fl{display:flex;flex-direction:column;gap:3px;font-size:14px;color:var(--muted)}
+.fl input,.fl textarea,.fl select{font:16px var(--body);color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:7px;padding:8px 10px}
+.fl .falta,.falta{border-color:var(--wine)!important;box-shadow:0 0 0 1px var(--wine)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form.pf button{align-self:flex-start;font:700 15px var(--body);background:var(--navy);color:var(--goldlite);border:0;border-radius:8px;padding:11px 16px;cursor:pointer}
+form.pf button:disabled{opacity:.6;cursor:default}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.aviso{font-size:14px;margin:0}.aviso.ok{color:#1d6b3a}.aviso.mal{color:var(--wine)}
+.access .min{color:var(--muted);font-size:14px}
+.access a{color:var(--gold);font-weight:700}
+details.con>summary{font:600 18px var(--display);color:var(--ink)}
+#go-con{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 16px}#go-con form.pf{border:0;padding:0;background:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -97,8 +129,11 @@ footer .wrap{padding-block:0 28px;color:var(--muted);font-size:13px}
       <button type="button" id="l-de" data-l="de">DE</button>
     </div>
   </div>
+  <div class="eyebrow" id="eyebrow"></div>
   <h1 id="h1"></h1>
+  <img class="hero" id="heroimg" alt="" width="1400" height="781">
   <p class="lead" id="lead"></p>
+  <div class="herobtns" id="herobtns"></div>
 </div></header>
 <main><div class="wrap" id="main"></div></main>
 <footer><div class="wrap" id="foot"></div></footer>
@@ -266,7 +301,7 @@ var ROUTE_LINKS={fr:[SITE+"/apps/mmk-demo.html",SITE+"/fr/suite/ejercicios/en-cl
  de:[SITE+"/apps/mmk-demo.html",SITE+"/de/suite/ejercicios/im-unterricht-stunde-1-de.html",SITE+"/apps/mm-score-page.html?demo&file=../suite/demos/seikilos.mmf&page",SITE+"/suite/tragamonedas.html",SITE+"/de/colegios.html"],
 es:[SITE+"/apps/mmk-demo.html",AULA+"aula-clase-1-es.html",SITE+"/apps/mm-score-page.html?demo&file=../suite/demos/seikilos.mmf&page",SITE+"/suite/tragamonedas.html",SITE+"/colegios.html"],
  nl:[SITE+"/apps/mmk-demo.html",SITE+"/nl/suite/ejercicios/in-de-klas-les-1-nl.html",SITE+"/apps/mm-score-page.html?demo&file=../suite/demos/seikilos.mmf&page",SITE+"/suite/tragamonedas.html",SITE+"/nl/colegios.html"],
- en:[SITE+"/apps/mmk-demo.html",SITE+"/suite/ejercicios/",SITE+"/apps/mm-score-page.html?demo&file=../suite/demos/seikilos.mmf&page",SITE+"/suite/tragamonedas.html",SITE+"/colegios.html"]};
+ en:[SITE+"/apps/mmk-demo.html",SITE+"/suite/ejercicios/classroom-lesson-1-en.html",SITE+"/apps/mm-score-page.html?demo&file=../suite/demos/seikilos.mmf&page",SITE+"/suite/tragamonedas.html",SITE+"/colegios.html"]};
 var P={tuner:'<path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/>',book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M8 7h7"/>',note:'<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',dice:'<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r=".8"/><circle cx="16" cy="16" r=".8"/><circle cx="12" cy="12" r=".8"/>',keys:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M7 5v9M12 5v9M17 5v9"/>',play:'<circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/>',score:'<path d="M3 6h18M3 10h18M3 14h18M3 18h18"/><circle cx="9" cy="14" r="1.6"/>',coach:'<path d="M4 4h16v11H9l-5 4z"/><path d="M8 9h8"/>',sliders:'<path d="M6 3v18M12 3v18M18 3v18"/><rect x="4" y="13" width="4" height="3"/><rect x="10" y="6" width="4" height="3"/><rect x="16" y="15" width="4" height="3"/>',home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/>',grid:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>',school:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',down:'<path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/>'};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 // 2026-10-30 (Mario): las clases del aula se abren desde aquí sin la puerta: llevan ?invitado= (mm-puerta.js lo reconoce 60 días)
@@ -318,28 +353,189 @@ de:{t:"Warum eine ganze Suite, wenn im Unterricht nur ein Teil genutzt wird?",p:
  "Music Motion ist kein professionelles Notensatzprogramm wie Dorico oder Sibelius, druckt aber sauber, was der Unterricht braucht: Noten, Arbeitsblätter und die Melodien, die die Kinder komponieren.",
  "Die Suite wird Schritt für Schritt entdeckt, im Tempo der Stufen. Was heute nicht genutzt wird, steht im nächsten Jahr bereit, ohne etwas Neues zu kaufen: Lesen, Komponieren, Harmonie und später Orchestrierung. Sie ist wie ein Schweizer Taschenmesser für die musikalische Entwicklung: Das Kind beginnt mit einem Werkzeug und findet die anderen, wenn es sie braucht.",
  "Deshalb ist der Preis volkstümlich: Unser Ziel ist es, Musik mit allen zu teilen. Die Schullizenz umfasst die ganze Suite für alle Schülerinnen, Schüler und Lehrkräfte, im Unterricht und zu Hause."]}};
+// 2026-12-03 (Mario: «ajustar a la filosofía Duarte»; «con el piloto, ¿lo pueden hacer ellos sin mi apoyo?… esto me libera mi tiempo» → procede):
+// primera pantalla con la idea grande y la imagen del aula; «Qué gana tu escuela» en tres tarjetas; el orden mirar → probar → material → quiénes somos;
+// las clases plegadas; el piloto por su cuenta con dos formularios (pedir el código · conclusiones) que van al Worker mm-pagos /contacto,
+// como la forma de Contacto. Mario crea el código y contesta con la plantilla de Music-Motion-Business/_Escuelas-Programa-Aula/piloto-por-su-cuenta/.
+var Y={
+es:{eyebrow:"Conocer Music Motion",big:"Tu escuela puede enseñar música, aunque el maestro no sea músico.",
+ b1:"▶ Ver una clase · 5 min",b2:"Probar 60 días gratis →",
+ navT:"Cómo recorrer esta página",
+ nav:[["Qué gana tu escuela","en un minuto","gain"],["Un recorrido de 20 minutos","para ver cómo es, sin compromiso","route"],["El piloto, por tu cuenta","60 días gratis, sin reunión","acc"],["Las clases","Nivel 1 (8 a 12 años) y Nivel 2 (9 a 14 años); la primera clase de cada nivel se abre sin registro","sec0"],["Las aplicaciones","el teclado, que se toca con el teclado del computador, y la máquina de melodías","sec1"],["Quiénes somos","y qué ofrecemos","who"]],
+ gainT:"Qué gana tu escuela",
+ gain:[["Los niños componen desde el primer día","Con la máquina de melodías descubren que componer es elegir y combinar. Después crean sus propias melodías de 4 y de 8 compases."],
+  ["La música se encuentra con las otras materias","Las matemáticas, la historia, la poesía y el teatro entran en la clase de música: Mozart compone con dados, y los niños calculan sus combinaciones."],
+  ["Las familias se suman","Cada niño tiene su cuaderno, la Gramatiquilla Musical, y cada clase trae una hoja para jugar en casa con sus padres."]],
+ pilT:"El piloto, por tu cuenta: 60 días gratis",
+ pilIntro:"Tu equipo usa la suite completa durante 60 días, en clases reales y a su ritmo. No hace falta una reunión: las guías del maestro explican cada paso. Si en algún momento necesitan ayuda, escríbannos.",
+ pil:["<b>Pide el código</b> con el formulario de abajo. Te lo enviamos por correo, normalmente en un día hábil.","<b>Abre cualquiera de las aplicaciones</b> y escribe el código en la ventana de entrada. Sirve en este computador y en uno o dos más.","<b>Sigue el recorrido de 20 minutos</b> y da la Clase 1 de cada nivel: la guía del maestro te lleva paso a paso.","<b>Al terminar, cuéntanos cómo les fue</b> con el formulario de conclusiones. Así mejoramos el programa."],
+ pilNote:"Mientras llega el código, el Keyboard demo, las clases, la guía y las páginas del sitio se abren sin código.",
+ fReqT:"Pedir el código del piloto",
+ fConT:"Conclusiones del piloto",fConIntro:"Al final de los 60 días, o cuando quieras. Unas líneas bastan.",
+ fName:"Nombre",fSchool:"Colegio o institución",fPlace:"Ciudad y país",fMail:"Correo",fPhone:"Teléfono (opcional)",fTeach:"Maestros que participan",fKids:"Alumnos (aproximado)",fMsg:"Algo que quieras contarnos (opcional)",
+ q:["¿Qué usaron? (clases, aplicaciones, la Gramatiquilla…)","¿Qué funcionó mejor?","¿Qué les faltó o les costó?","¿Compusieron los niños? ¿Cómo lo vivieron?","¿Seguirían con el programa el próximo año?"],
+ yes:["Sí","Tal vez","No"],
+ sendReq:"Pedir el código",sendCon:"Enviar las conclusiones",sending:"Enviando…",
+ okReq:"<b>Gracias.</b> Recibimos tu pedido: te enviamos el código por correo, normalmente en un día hábil.",okCon:"<b>Gracias.</b> Recibimos sus conclusiones: nos ayudan a mejorar el programa.",
+ miss:"Faltan el nombre, el colegio o el correo.",badMail:"Ese correo no parece completo; revísalo, porque ahí te enviamos el código.",
+ fail:"No se pudo enviar. Nada se perdió: ",gmail:"ábrelo en Gmail con todo escrito →",
+ accomp:"¿Eres una Secretaría de Educación o una red de colegios? Ofrecemos también un <b>piloto acompañado</b>, en siete pasos y con reuniones: ",accompLink:"ver el piloto paso a paso (PDF)",accompPdf:"piloto-paso-a-paso.pdf",
+ more:"Ver las {n} clases",whoT:"Quiénes somos y qué ofrecemos"},
+nl:{eyebrow:"Kennismaken met Music Motion",big:"Je school kan muziek geven, ook als de leraar geen muzikant is.",
+ b1:"▶ Bekijk een les · 5 min",b2:"60 dagen gratis uitproberen →",
+ navT:"Zo loop je door deze pagina",
+ nav:[["Wat je school eraan heeft","in één minuut","gain"],["Een rondleiding van 20 minuten","om te zien hoe het is, vrijblijvend","route"],["Het proefproject, op eigen houtje","60 dagen gratis, zonder gesprek","acc"],["De lessen","Niveau 1 (8 tot 12 jaar) en Niveau 2 (9 tot 14 jaar); de eerste les van elk niveau opent zonder registratie","sec0"],["De apps","het keyboard, dat je met het toetsenbord van de computer bespeelt, en de melodiemachine","sec1"],["Wie we zijn","en wat we aanbieden","who"]],
+ gainT:"Wat je school eraan heeft",
+ gain:[["De kinderen componeren vanaf de eerste dag","Met de melodiemachine ontdekken ze dat componeren kiezen en combineren is. Daarna maken ze hun eigen melodieën van 4 en van 8 maten."],
+  ["Muziek ontmoet de andere vakken","Wiskunde, geschiedenis, poëzie en theater komen de muziekles binnen: Mozart componeert met dobbelstenen, en de kinderen berekenen de combinaties."],
+  ["De gezinnen doen mee","Elk kind heeft zijn werkboek, Mijn kleine muziekgrammatica, en elke les heeft een blad om thuis met de ouders te spelen."]],
+ pilT:"Het proefproject, op eigen houtje: 60 dagen gratis",
+ pilIntro:"Je team gebruikt 60 dagen lang de volledige suite, in echte lessen en op eigen tempo. Een gesprek is niet nodig: de gidsen voor de leraar leggen elke stap uit. Hebben jullie ooit hulp nodig, schrijf ons dan.",
+ pil:["<b>Vraag de code aan</b> met het formulier hieronder. We sturen ze per e-mail, meestal binnen één werkdag.","<b>Open een van de apps</b> en typ de code in het toegangsvenster. Ze werkt op deze computer en op nog één of twee andere.","<b>Volg de rondleiding van 20 minuten</b> en geef Les 1 van elk niveau: de gids voor de leraar leidt je stap voor stap.","<b>Laat ons op het einde weten hoe het ging</b> met het formulier voor de conclusies. Zo verbeteren we het programma."],
+ pilNote:"Tot de code er is, openen de Keyboard-demo, de lessen, de gids en de pagina’s van de site zonder code.",
+ fReqT:"De code voor het proefproject aanvragen",
+ fConT:"Conclusies van het proefproject",fConIntro:"Op het einde van de 60 dagen, of wanneer je wilt. Een paar regels volstaan.",
+ fName:"Naam",fSchool:"School of instelling",fPlace:"Stad en land",fMail:"E-mail",fPhone:"Telefoon (optioneel)",fTeach:"Deelnemende leraren",fKids:"Leerlingen (ongeveer)",fMsg:"Iets wat je ons wilt vertellen (optioneel)",
+ q:["Wat hebben jullie gebruikt? (lessen, apps, het werkboek…)","Wat werkte het best?","Wat ontbrak er of wat was moeilijk?","Hebben de kinderen gecomponeerd? Hoe beleefden ze het?","Zouden jullie volgend jaar met het programma verdergaan?"],
+ yes:["Ja","Misschien","Nee"],
+ sendReq:"De code aanvragen",sendCon:"De conclusies versturen",sending:"Bezig met versturen…",
+ okReq:"<b>Dank je.</b> We hebben je aanvraag ontvangen: we sturen je de code per e-mail, meestal binnen één werkdag.",okCon:"<b>Dank je.</b> We hebben jullie conclusies ontvangen: ze helpen ons het programma te verbeteren.",
+ miss:"De naam, de school of het e-mailadres ontbreekt.",badMail:"Dat e-mailadres lijkt onvolledig; controleer het, want daar sturen we de code naartoe.",
+ fail:"Versturen lukte niet. Er is niets verloren: ",gmail:"open het in Gmail, alles staat er al →",
+ accomp:"Ben je een onderwijsoverheid of een scholengroep? We bieden ook een <b>begeleid proefproject</b> aan, in zeven stappen en met gesprekken: ",accompLink:"bekijk het proefproject stap voor stap (pdf)",accompPdf:"proefproject-stap-voor-stap.pdf",
+ more:"Bekijk de {n} lessen",whoT:"Wie we zijn en wat we aanbieden"},
+en:{eyebrow:"Getting to know Music Motion",big:"Your school can teach music, even if the teacher is not a musician.",
+ b1:"▶ Watch a lesson · 5 min",b2:"Try it free for 60 days →",
+ navT:"How to find your way around this page",
+ nav:[["What your school gains","in one minute","gain"],["A 20-minute tour","to see what it is like, with no commitment","route"],["The pilot, on your own","60 days free, no meeting needed","acc"],["The lessons","Level 1 (ages 8 to 12) and Level 2 (ages 9 to 14); the first lesson of each level opens without registration","sec0"],["The apps","the keyboard, played with the computer keyboard, and the melody machine","sec1"],["Who we are","and what we offer","who"]],
+ gainT:"What your school gains",
+ gain:[["Children compose from the very first day","With the melody machine they discover that composing means choosing and combining. Then they create their own melodies of 4 and 8 bars."],
+  ["Music meets the other subjects","Mathematics, history, poetry and theatre come into the music lesson: Mozart composes with dice, and the children work out the combinations."],
+  ["Families join in","Each child has a workbook, My Little Music Grammar, and every lesson comes with a sheet to play at home with their parents."]],
+ pilT:"The pilot, on your own: 60 days free",
+ pilIntro:"For 60 days your team uses the full suite, in real lessons and at its own pace. No meeting is needed: the teacher’s guides explain every step. If you ever need help, write to us.",
+ pil:["<b>Ask for the code</b> with the form below. We send it by email, usually within one working day.","<b>Open any of the apps</b> and type the code in the entry window. It works on this computer and on one or two more.","<b>Follow the 20-minute tour</b> and teach Lesson 1 of each level: the teacher’s guide takes you step by step.","<b>At the end, tell us how it went</b> with the conclusions form. That is how we improve the programme."],
+ pilNote:"Until the code arrives, the Keyboard demo, the lessons, the guide and the site pages open without a code.",
+ fReqT:"Ask for the pilot code",
+ fConT:"Pilot conclusions",fConIntro:"At the end of the 60 days, or whenever you like. A few lines are enough.",
+ fName:"Name",fSchool:"School or institution",fPlace:"City and country",fMail:"Email",fPhone:"Phone (optional)",fTeach:"Teachers taking part",fKids:"Pupils (approximate)",fMsg:"Anything you would like to tell us (optional)",
+ q:["What did you use? (lessons, apps, the workbook…)","What worked best?","What was missing or difficult?","Did the children compose? How did they experience it?","Would you continue with the programme next year?"],
+ yes:["Yes","Maybe","No"],
+ sendReq:"Ask for the code",sendCon:"Send the conclusions",sending:"Sending…",
+ okReq:"<b>Thank you.</b> We received your request: we will send you the code by email, usually within one working day.",okCon:"<b>Thank you.</b> We received your conclusions: they help us improve the programme.",
+ miss:"The name, the school or the email is missing.",badMail:"That email looks incomplete; please check it, because that is where we send the code.",
+ fail:"It could not be sent. Nothing is lost: ",gmail:"open it in Gmail, already written →",
+ accomp:"Are you an education authority or a network of schools? We also offer an <b>accompanied pilot</b>, in seven steps and with meetings: ",accompLink:"see the pilot step by step (PDF)",accompPdf:"pilot-step-by-step.pdf",
+ more:"See the {n} lessons",whoT:"Who we are and what we offer"},
+fr:{eyebrow:"Découvrir Music Motion",big:"Votre école peut enseigner la musique, même si l’enseignant n’est pas musicien.",
+ b1:"▶ Voir une leçon · 5 min",b2:"Essayer 60 jours gratuitement →",
+ navT:"Comment parcourir cette page",
+ nav:[["Ce que votre école y gagne","en une minute","gain"],["Un parcours de 20 minutes","pour voir comment c’est, sans engagement","route"],["Le projet pilote, en autonomie","60 jours gratuits, sans réunion","acc"],["Les leçons","Niveau 1 (8 à 12 ans) et Niveau 2 (9 à 14 ans) ; la première leçon de chaque niveau s’ouvre sans inscription","sec0"],["Les applications","le clavier, qui se joue avec le clavier de l’ordinateur, et la machine à mélodies","sec1"],["Qui nous sommes","et ce que nous proposons","who"]],
+ gainT:"Ce que votre école y gagne",
+ gain:[["Les enfants composent dès le premier jour","Avec la machine à mélodies, ils découvrent que composer, c’est choisir et combiner. Ensuite, ils créent leurs propres mélodies de 4 et de 8 mesures."],
+  ["La musique rencontre les autres matières","Les mathématiques, l’histoire, la poésie et le théâtre entrent dans la leçon de musique : Mozart compose avec des dés, et les enfants calculent les combinaisons."],
+  ["Les familles s’y joignent","Chaque enfant a son cahier, Ma petite grammaire musicale, et chaque leçon apporte une feuille pour jouer à la maison avec ses parents."]],
+ pilT:"Le projet pilote, en autonomie : 60 jours gratuits",
+ pilIntro:"Pendant 60 jours, votre équipe utilise la suite complète, en vraies leçons et à son rythme. Aucune réunion n’est nécessaire : les guides de l’enseignant expliquent chaque étape. Si vous avez besoin d’aide à un moment, écrivez-nous.",
+ pil:["<b>Demandez le code</b> avec le formulaire ci-dessous. Nous vous l’envoyons par e-mail, en général en un jour ouvrable.","<b>Ouvrez l’une des applications</b> et tapez le code dans la fenêtre d’accès. Il fonctionne sur cet ordinateur et sur un ou deux autres.","<b>Suivez le parcours de 20 minutes</b> et donnez la Leçon 1 de chaque niveau : le guide de l’enseignant vous accompagne pas à pas.","<b>À la fin, dites-nous comment cela s’est passé</b> avec le formulaire de conclusions. C’est ainsi que nous améliorons le programme."],
+ pilNote:"En attendant le code, la démo du Keyboard, les leçons, le guide et les pages du site s’ouvrent sans code.",
+ fReqT:"Demander le code du projet pilote",
+ fConT:"Conclusions du projet pilote",fConIntro:"À la fin des 60 jours, ou quand vous le souhaitez. Quelques lignes suffisent.",
+ fName:"Nom",fSchool:"École ou établissement",fPlace:"Ville et pays",fMail:"E-mail",fPhone:"Téléphone (facultatif)",fTeach:"Enseignants participants",fKids:"Élèves (environ)",fMsg:"Quelque chose à nous dire (facultatif)",
+ q:["Qu’avez-vous utilisé ? (leçons, applications, le cahier…)","Qu’est-ce qui a le mieux fonctionné ?","Qu’est-ce qui a manqué ou a été difficile ?","Les enfants ont-ils composé ? Comment l’ont-ils vécu ?","Continueriez-vous le programme l’année prochaine ?"],
+ yes:["Oui","Peut-être","Non"],
+ sendReq:"Demander le code",sendCon:"Envoyer les conclusions",sending:"Envoi…",
+ okReq:"<b>Merci.</b> Nous avons reçu votre demande : nous vous envoyons le code par e-mail, en général en un jour ouvrable.",okCon:"<b>Merci.</b> Nous avons reçu vos conclusions : elles nous aident à améliorer le programme.",
+ miss:"Il manque le nom, l’école ou l’e-mail.",badMail:"Cet e-mail semble incomplet ; vérifiez-le, car c’est là que nous envoyons le code.",
+ fail:"L’envoi n’a pas abouti. Rien n’est perdu : ",gmail:"ouvrez-le dans Gmail, déjà rédigé →",
+ accomp:"Vous êtes une autorité éducative ou un réseau d’écoles ? Nous proposons aussi un <b>projet pilote accompagné</b>, en sept étapes et avec des réunions : ",accompLink:"voir le projet pilote pas à pas (PDF, en anglais)",accompPdf:"pilot-step-by-step.pdf",
+ more:"Voir les {n} leçons",whoT:"Qui nous sommes et ce que nous proposons"},
+de:{eyebrow:"Music Motion kennenlernen",big:"Deine Schule kann Musik unterrichten, auch wenn die Lehrkraft nicht vom Fach ist.",
+ b1:"▶ Eine Stunde ansehen · 5 Min.",b2:"60 Tage kostenlos ausprobieren →",
+ navT:"So findest du dich auf dieser Seite zurecht",
+ nav:[["Was deine Schule davon hat","in einer Minute","gain"],["Ein Rundgang in 20 Minuten","um zu sehen, wie es ist, unverbindlich","route"],["Das Pilotprojekt, auf eigene Faust","60 Tage kostenlos, ohne Termin","acc"],["Die Stunden","Stufe 1 (8 bis 12 Jahre) und Stufe 2 (9 bis 14 Jahre); die erste Stunde jeder Stufe öffnet sich ohne Anmeldung","sec0"],["Die Apps","das Keyboard, das man mit der Computertastatur spielt, und die Melodiemaschine","sec1"],["Wer wir sind","und was wir anbieten","who"]],
+ gainT:"Was deine Schule davon hat",
+ gain:[["Die Kinder komponieren vom ersten Tag an","Mit der Melodiemaschine entdecken sie, dass Komponieren Auswählen und Kombinieren heißt. Danach erfinden sie ihre eigenen Melodien mit 4 und 8 Takten."],
+  ["Musik trifft die anderen Fächer","Mathematik, Geschichte, Dichtung und Theater kommen in die Musikstunde: Mozart komponiert mit Würfeln, und die Kinder berechnen die Kombinationen."],
+  ["Die Familien machen mit","Jedes Kind hat sein Heft, Meine kleine Musikgrammatik, und zu jeder Stunde gibt es ein Blatt, um zu Hause mit den Eltern zu spielen."]],
+ pilT:"Das Pilotprojekt, auf eigene Faust: 60 Tage kostenlos",
+ pilIntro:"60 Tage lang nutzt dein Team die ganze Suite, in echten Stunden und im eigenen Tempo. Ein Termin ist nicht nötig: Die Anleitungen für die Lehrkraft erklären jeden Schritt. Wenn ihr einmal Hilfe braucht, schreibt uns.",
+ pil:["<b>Fordere den Code an</b> mit dem Formular unten. Wir schicken ihn per E-Mail, meist innerhalb eines Werktags.","<b>Öffne eine der Apps</b> und gib den Code im Zugangsfenster ein. Er funktioniert auf diesem Computer und auf ein oder zwei weiteren.","<b>Mach den Rundgang in 20 Minuten</b> und gib die Stunde 1 jeder Stufe: Die Anleitung für die Lehrkraft führt dich Schritt für Schritt.","<b>Erzähl uns am Ende, wie es lief</b>, mit dem Formular für die Schlussfolgerungen. So verbessern wir das Programm."],
+ pilNote:"Bis der Code da ist, öffnen sich die Keyboard-Demo, die Stunden, die Anleitung und die Seiten der Website ohne Code.",
+ fReqT:"Den Code für das Pilotprojekt anfordern",
+ fConT:"Schlussfolgerungen aus dem Pilotprojekt",fConIntro:"Am Ende der 60 Tage oder wann du willst. Ein paar Zeilen genügen.",
+ fName:"Name",fSchool:"Schule oder Einrichtung",fPlace:"Stadt und Land",fMail:"E-Mail",fPhone:"Telefon (optional)",fTeach:"Beteiligte Lehrkräfte",fKids:"Schülerinnen und Schüler (ungefähr)",fMsg:"Etwas, das du uns sagen möchtest (optional)",
+ q:["Was habt ihr benutzt? (Stunden, Apps, das Heft…)","Was hat am besten funktioniert?","Was hat gefehlt oder war schwierig?","Haben die Kinder komponiert? Wie haben sie es erlebt?","Würdet ihr nächstes Jahr mit dem Programm weitermachen?"],
+ yes:["Ja","Vielleicht","Nein"],
+ sendReq:"Den Code anfordern",sendCon:"Die Schlussfolgerungen senden",sending:"Wird gesendet…",
+ okReq:"<b>Danke.</b> Wir haben deine Anfrage erhalten: Wir schicken dir den Code per E-Mail, meist innerhalb eines Werktags.",okCon:"<b>Danke.</b> Wir haben eure Schlussfolgerungen erhalten: Sie helfen uns, das Programm zu verbessern.",
+ miss:"Es fehlen der Name, die Schule oder die E-Mail.",badMail:"Diese E-Mail scheint unvollständig; prüf sie bitte, denn dorthin schicken wir den Code.",
+ fail:"Das Senden hat nicht geklappt. Nichts ist verloren: ",gmail:"in Gmail öffnen, schon ausgefüllt →",
+ accomp:"Bist du eine Bildungsbehörde oder ein Schulverbund? Wir bieten auch ein <b>begleitetes Pilotprojekt</b> an, in sieben Schritten und mit Gesprächen: ",accompLink:"das Pilotprojekt Schritt für Schritt ansehen (PDF, auf Englisch)",accompPdf:"pilot-step-by-step.pdf",
+ more:"Die {n} Stunden ansehen",whoT:"Wer wir sind und was wir anbieten"}
+};
+var IMG={hero:"media/conocer-aula.webp",gain:["media/conocer-melodias.webp","media/conocer-mozart.webp","media/col-casa.webp"]};
+var ENDPOINT="https://mm-pagos.mmk-keyboard.workers.dev/contacto", ABIERTA=Date.now();
+function fld(n,lab,type,req){return '<label class="fl"><span>'+esc(lab)+'</span>'+(type==='area'?'<textarea name="'+n+'" rows="3"></textarea>':'<input name="'+n+'" type="'+(type||'text')+'"'+(req?' required':'')+'>')+'</label>';}
+function forms(l){var y=Y[l];
+  var req='<form class="pf" data-kind="req"><h3 class="pfh">'+esc(y.fReqT)+'</h3>'+fld('nombre',y.fName,'text',1)+fld('centro',y.fSchool,'text',1)+fld('ciudad',y.fPlace)+fld('correo',y.fMail,'email',1)+fld('telefono',y.fPhone,'tel')+'<div class="two">'+fld('maestros',y.fTeach,'number')+fld('alumnos',y.fKids,'number')+'</div>'+fld('mensaje',y.fMsg,'area')+
+   '<input name="empresa" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">'+esc(y.sendReq)+'</button><p class="aviso" role="status"></p></form>';
+  var con='<details class="more con" id="go-con"><summary>'+esc(y.fConT)+'</summary><form class="pf" data-kind="con"><p class="min">'+esc(y.fConIntro)+'</p>'+fld('nombre',y.fName,'text',1)+fld('centro',y.fSchool,'text',1)+fld('correo',y.fMail,'email',1)+
+   y.q.slice(0,4).map(function(q,i){return fld('q'+i,q,'area');}).join('')+
+   '<label class="fl"><span>'+esc(y.q[4])+'</span><select name="q4"><option value=""></option>'+y.yes.map(function(o){return '<option>'+esc(o)+'</option>';}).join('')+'</select></label>'+fld('mensaje',y.fMsg,'area')+
+   '<input name="empresa" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">'+esc(y.sendCon)+'</button><p class="aviso" role="status"></p></form></details>';
+  return req+'<p class="min">'+y.accomp+'<a href="'+esc(SITE+'/'+y.accompPdf)+'" target="_blank" rel="noopener">'+esc(y.accompLink)+'</a></p>'+con;}
+function wireForms(l){var y=Y[l];
+  document.querySelectorAll('form.pf').forEach(function(f){
+    var b=f.querySelector('button[type=submit]'),av=f.querySelector('.aviso'),kind=f.getAttribute('data-kind');
+    function v(n){var c=f.elements[n];return c?String(c.value||'').trim():'';}
+    f.addEventListener('submit',function(ev){ev.preventDefault(); if(b.disabled)return;
+      f.querySelectorAll('.falta').forEach(function(c){c.classList.remove('falta');});
+      var falta=['nombre','centro','correo'].filter(function(n){return !v(n);});
+      if(falta.length){falta.forEach(function(n){f.elements[n].classList.add('falta');});f.elements[falta[0]].focus();av.className='aviso mal';av.innerHTML=y.miss;return;}
+      if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(v('correo'))){f.elements.correo.classList.add('falta');av.className='aviso mal';av.innerHTML=y.badMail;return;}
+      var msg;
+      if(kind==='req') msg='[PILOTO · PIDE EL CÓDIGO]\nMaestros: '+(v('maestros')||'—')+'\nAlumnos: '+(v('alumnos')||'—')+'\nIdioma de la página: '+l+(v('mensaje')?'\n\n'+v('mensaje'):'');
+      else msg='[PILOTO · CONCLUSIONES]\n'+Y.es.q.map(function(q,i){return '\n'+q+'\n'+(v('q'+i)||'—');}).join('\n')+(v('mensaje')?'\n\n'+v('mensaje'):'');
+      var d={pais:kind==='req'?'Piloto':'Piloto · conclusiones',ref:'',destino:MAIL,nombre:v('nombre'),centro:v('centro'),ciudad:v('ciudad'),correo:v('correo'),telefono:v('telefono'),mensaje:msg,trampa:v('empresa'),t:Math.round((Date.now()-ABIERTA)/1000),idioma:l,pagina:'conocer.html#'+(kind==='req'?'piloto':'conclusiones')};
+      b.disabled=true;var txt=b.textContent;b.textContent=y.sending;av.className='aviso';
+      fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(d)})
+      .then(function(r){return r.json().catch(function(){return {ok:false};});})
+      .then(function(j){if(!j||!j.ok)throw new Error('x');av.className='aviso ok';av.innerHTML=kind==='req'?y.okReq:y.okCon;f.querySelectorAll('input,textarea,select').forEach(function(c){c.value='';});b.textContent=txt;})
+      .catch(function(){var asunto='Music Motion — '+d.pais+' — '+d.centro;var cuerpo=d.nombre+'\n'+d.centro+'\n'+(d.ciudad?d.ciudad+'\n':'')+(d.telefono?d.telefono+'\n':'')+d.correo+'\n\n'+msg+'\n';
+        av.className='aviso mal';av.innerHTML=y.fail+'<a href="https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(MAIL)+'&su='+encodeURIComponent(asunto)+'&body='+encodeURIComponent(cuerpo)+'" target="_blank" rel="noopener">'+y.gmail+'</a>';b.disabled=false;b.textContent=txt;});
+    });
+  });}
 function render(l){
-  var t=T[l]; document.documentElement.lang=l;
-  document.getElementById('h1').textContent=t.h1; document.getElementById('lead').textContent=t.lead;
+  var t=T[l], y=Y[l]; document.documentElement.lang=l;
+  document.getElementById('h1').textContent=y.big;
+  document.getElementById('eyebrow').textContent=y.eyebrow;
+  document.getElementById('lead').innerHTML=X[l].intro;
+  document.getElementById('heroimg').src=IMG.hero;
+  var hb=document.getElementById('herobtns');
+  hb.innerHTML='<a class="hb1" href="'+esc(clr(ROUTE_LINKS[l][1]))+'" target="_blank" rel="noopener">'+esc(y.b1)+'</a><a class="hb2" href="#" data-go="acc">'+esc(y.b2)+'</a>';
   document.getElementById('foot').textContent=t.foot;
   var h='', x=X[l];
-  h+='<section class="access"><p>'+x.intro+'</p></section>';
-  h+='<section><h2>'+x.navT+'</h2><ol class="route">'+x.nav.map(function(n){return '<li><div><a href="#" data-go="'+n[2]+'" style="color:inherit;font-weight:700">'+esc(n[0])+'</a><br><span class="min">'+esc(n[1])+'</span></div></li>';}).join('')+'</ol></section>';
-  h+='<section id="go-who"><h2>'+t.whoT+'</h2><p>'+t.who+'</p></section>';
-  h+='<section><h2>'+t.offerT+'</h2><p>'+t.offer+'</p></section>';
+  h+='<section><h2>'+y.navT+'</h2><ol class="route">'+y.nav.map(function(n){return '<li><div><a href="#" data-go="'+n[2]+'" style="color:inherit;font-weight:700">'+esc(n[0])+'</a><br><span class="min">'+esc(n[1])+'</span></div></li>';}).join('')+'</ol></section>';
+  h+='<section id="go-gain"><h2>'+y.gainT+'</h2><div class="gains">'+y.gain.map(function(g,i){return '<div class="gain"><img src="'+IMG.gain[i]+'" alt="" loading="lazy"><div><b>'+esc(g[0])+'</b><p>'+esc(g[1])+'</p></div></div>';}).join('')+'</div></section>';
   h+='<section><h2>'+x.openT+'</h2><p>'+x.open+'</p></section>';
-  h+='<div class="access" id="go-acc"><h2>'+t.accT+'</h2><p>'+t.accIntro+'</p><ol>'+t.acc.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ol><p>'+t.accNote+'</p></div>';
   h+='<section id="go-route"><h2>'+t.routeT+'</h2><ol class="route">'+t.route.map(function(r,i){return '<li><div><a href="'+esc(clr(ROUTE_LINKS[l][i]))+'" target="_blank" rel="noopener" style="color:inherit;font-weight:700">'+esc(r[0])+'</a> <span class="min">· '+r[2]+' '+t.min+'</span><br><span class="min">'+esc(r[1])+'</span></div></li>';}).join('')+'</ol></section>';
+  h+='<div class="access" id="go-acc"><h2>'+y.pilT+'</h2><p>'+y.pilIntro+'</p><ol>'+y.pil.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p class="min">'+y.pilNote+'</p>'+forms(l)+'</div>';
   var LS=lessons(LV[l].note,l);
-  t.sec.forEach(function(s,k){h+='<section id="go-sec'+k+'"><h2>'+esc(s.t)+'</h2>'+s.items.map(btn).join('')+(k===0?'<h3>'+LV[l].h1+'</h3>'+gmCard(l,1)+LS.n1.map(btn).join('')+'<h3>'+LV[l].h2+'</h3>'+gmCard(l,2)+LS.n2.map(btn).join(''):'')+'</section>'; if(k===1&&WHY[l]) h+='<section id="go-why"><h2>'+WHY[l].t+'</h2>'+WHY[l].p.map(function(q){return '<p>'+q+'</p>';}).join('')+'</section>';});
+  function fold(list){return list.length?btn(list[0])+(list.length>1?'<details class="more"><summary>'+esc(y.more.replace('{n}',list.length))+'</summary>'+list.slice(1).map(btn).join('')+'</details>':''):'';}
+  t.sec.forEach(function(s,k){h+='<section id="go-sec'+k+'"><h2>'+esc(s.t)+'</h2>'+s.items.map(btn).join('')+(k===0?'<h3>'+LV[l].h1+'</h3>'+gmCard(l,1)+fold(LS.n1)+'<h3>'+LV[l].h2+'</h3>'+gmCard(l,2)+fold(LS.n2):'')+'</section>'; if(k===1&&WHY[l]) h+='<section id="go-why"><h2>'+WHY[l].t+'</h2>'+WHY[l].p.map(function(q){return '<p>'+q+'</p>';}).join('')+'</section>';});
+  h+='<section id="go-who"><h2>'+y.whoT+'</h2><p>'+t.who+'</p><p>'+t.offer+'</p></section>';
   h+='<section><h2>'+t.contactT+'</h2><p>'+t.contact+'</p><div class="mail"><code id="mail">'+MAIL+'</code><button type="button" id="cp">'+t.copy+'</button></div></section>';
   document.getElementById('main').innerHTML=h;
+  wireForms(l);
   document.querySelectorAll('[data-amz]').forEach(function(a){function go(e){e.preventDefault();e.stopPropagation();window.open(a.getAttribute('data-amz').length>2?a.getAttribute('data-amz'):GM1_AMZ,'_blank','noopener');} a.onclick=go; a.onkeydown=function(e){if(e.key==='Enter')go(e);};});
   document.querySelectorAll('[data-go]').forEach(function(a){a.onclick=function(e){e.preventDefault();var el=document.getElementById('go-'+a.getAttribute('data-go'));if(el)el.scrollIntoView({behavior:'smooth',block:'start'});};});
   document.getElementById('cp').onclick=function(){var b=this;function ok(){b.textContent=t.copied;setTimeout(function(){b.textContent=t.copy;},1600);}
     try{navigator.clipboard.writeText(MAIL).then(ok,function(){sel();});}catch(e){sel();}
     function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('mail'));var s=getSelection();s.removeAllRanges();s.addRange(r);}};
   ['es','nl','en','fr','de'].forEach(function(k){document.getElementById('l-'+k).setAttribute('aria-pressed',k===l?'true':'false');});
+  // ?conclusiones (el enlace del correo de bienvenida) abre el formulario de conclusiones; ?piloto lleva al piloto
+  var q=location.search; if(/conclusiones/.test(q)){var c=document.getElementById('go-con');if(c){c.open=true;setTimeout(function(){c.scrollIntoView({block:'start'});},50);}} else if(/piloto/.test(q)){var a=document.getElementById('go-acc');if(a)setTimeout(function(){a.scrollIntoView({block:'start'});},50);}
 }
 function pick(){var h=(location.hash||'').slice(1).toLowerCase(); if(T[h]) return h;
   var n=(navigator.language||'es').slice(0,2).toLowerCase(); return T[n]?n:'en';}

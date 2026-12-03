@@ -105,7 +105,9 @@
 .st-elenco{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:20px}
 .st-app{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--c);border-radius:var(--rad);padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
 .st-ini{flex:0 0 50px;height:50px;border-radius:14px;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-weight:800;font-size:1.15rem}
-.st-app .st-nom{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1.5px;color:var(--c);text-transform:uppercase}
+.st-app .st-nom{display:inline-block;font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1.5px;color:var(--c);text-transform:uppercase;text-decoration:none;border-bottom:1px dotted var(--c)}
+.st-app .st-nom:hover{border-bottom-style:solid}
+.st-app .st-ls:empty{display:none}a.st-ini{text-decoration:none}a.st-ini:hover{filter:brightness(1.1);box-shadow:0 0 0 2px var(--c)}
 .st-app p{margin:3px 0 6px;font-size:var(--fs-sm);max-width:none}
 .st-app .st-ls{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--ff-mono);font-size:.8rem;letter-spacing:.5px}
 .st-app .st-ls a{color:var(--c);text-decoration:none}
@@ -214,24 +216,24 @@
   <h2><span class="es">Seis aplicaciones, un solo instrumento</span><span class="en">Six apps, one instrument</span></h2>
   <p><span class="es">Cada aplicación hace una cosa y la hace bien; juntas forman el instrumento.</span><span class="en">Each app does one thing and does it well; together they form the instrument.</span></p>
   <div class="st-elenco">
-    <div class="st-app" style="--c:var(--blue)"><div class="st-ini">K</div><div><div class="st-nom">Cosmic Keyboard</div>
+    <div class="st-app" style="--c:var(--blue)"><a class="st-ini" href="keyboard.html" title="Ver detalle · See details">K</a><div><a class="st-nom" href="keyboard.html">Cosmic Keyboard</a>
       <p><span class="es">El instrumento: suena todo lo que tocas, afinado de oído.</span><span class="en">The instrument: everything you play sounds, tuned by ear.</span></p>
-      <div class="st-ls"><a href="../apps/mmk-scorekeyboard.html"><span class="es">▶ Abrir</span><span class="en">▶ Open</span></a><a href="keyboard.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a><a href="keyboard-shortcuts.html"><span class="es">⌨ Atajos</span><span class="en">⌨ Shortcuts</span></a></div></div></div>
-    <div class="st-app" style="--c:var(--gold)"><div class="st-ini">S</div><div><div class="st-nom">Score Editor</div>
+      <div class="st-ls"><a href="../apps/mmk-scorekeyboard.html"><span class="es">▶ Abrir</span><span class="en">▶ Open</span></a><a href="keyboard-shortcuts.html"><span class="es">⌨ Atajos</span><span class="en">⌨ Shortcuts</span></a></div></div></div>
+    <div class="st-app" style="--c:var(--gold)"><a class="st-ini" href="score.html" title="Ver detalle · See details">S</a><div><a class="st-nom" href="score.html">Score Editor</a>
       <p><span class="es">La partitura: escribe y toca por grados de la tonalidad.</span><span class="en">The score: write and play by degrees of the key.</span></p>
-      <div class="st-ls"><a href="../apps/mm-score-page.html?demo&amp;file=../suite/demos/seikilos.mmf&amp;page"><span class="es">▶ Demo: Seikilos</span><span class="en">▶ Demo: Seikilos</span></a><a href="score.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a><a href="score-shortcuts.html"><span class="es">⌨ Atajos</span><span class="en">⌨ Shortcuts</span></a></div></div></div>
-    <div class="st-app" style="--c:var(--teal)"><div class="st-ini">C</div><div><div class="st-nom">Console</div>
+      <div class="st-ls"><a href="../apps/mm-score-page.html?demo&amp;file=../suite/demos/seikilos.mmf&amp;page"><span class="es">▶ Demo: Seikilos</span><span class="en">▶ Demo: Seikilos</span></a><a href="score-shortcuts.html"><span class="es">⌨ Atajos</span><span class="en">⌨ Shortcuts</span></a></div></div></div>
+    <div class="st-app" style="--c:var(--teal)"><a class="st-ini" href="console.html" title="Ver detalle · See details">C</a><div><a class="st-nom" href="console.html">Console</a>
       <p><span class="es">La mezcla: cada instrumento en su lugar y a su volumen.</span><span class="en">The mix: each instrument in its place and at its volume.</span></p>
-      <div class="st-ls"><a href="console.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a></div></div></div>
-    <div class="st-app" style="--c:var(--rose)"><div class="st-ini">R</div><div><div class="st-nom">Register Response</div>
+      <div class="st-ls"></div></div></div>
+    <div class="st-app" style="--c:var(--rose)"><a class="st-ini" href="register.html" title="Ver detalle · See details">R</a><div><a class="st-nom" href="register.html">Register Response</a>
       <p><span class="es">El timbre: cómo responde cada registro del instrumento.</span><span class="en">The timbre: how each register of the instrument responds.</span></p>
-      <div class="st-ls"><a href="register.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a></div></div></div>
-    <div class="st-app" style="--c:#6aa832"><div class="st-ini">P</div><div><div class="st-nom">Player</div>
+      <div class="st-ls"></div></div></div>
+    <div class="st-app" style="--c:#6aa832"><a class="st-ini" href="player.html" title="Ver detalle · See details">P</a><div><a class="st-nom" href="player.html">Player</a>
       <p><span class="es">El copista: abre un archivo MIDI y lo vuelve partitura.</span><span class="en">The copyist: opens a MIDI file and turns it into a score.</span></p>
-      <div class="st-ls"><a href="player.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a></div></div></div>
-    <div class="st-app" style="--c:var(--violet)"><div class="st-ini">Co</div><div><div class="st-nom">Coach</div>
+      <div class="st-ls"></div></div></div>
+    <div class="st-app" style="--c:var(--violet)"><a class="st-ini" href="coach.html" title="Ver detalle · See details">Co</a><div><a class="st-nom" href="coach.html">Coach</a>
       <p><span class="es">El guía: ejercicios y consejos, a tu ritmo.</span><span class="en">The guide: exercises and advice, at your own pace.</span></p>
-      <div class="st-ls"><a href="coach.html"><span class="es">Ver detalle →</span><span class="en">See details →</span></a><a href="ejercicios/index.html"><span class="es">Ejercicios →</span><span class="en">Exercises →</span></a></div></div></div>
+      <div class="st-ls"><a href="ejercicios/index.html"><span class="es">Ejercicios →</span><span class="en">Exercises →</span></a></div></div></div>
   </div>
 </section>
 

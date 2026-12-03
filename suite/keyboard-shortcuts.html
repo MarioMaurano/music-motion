@@ -216,8 +216,8 @@
   }
 
   const LEG = {
-    ax:  {es:'<b>Axiomatic</b> — filas de letras = Do Re Mi Fa Sol La Si (naturales) en 3 octavas ({z} grave → {q} aguda). <b>Shift</b> + letra = bemol. <b>Fila de números</b> = sostenidos. Afinación pitagórica, entonación perfecta.',
-          en:'<b>Axiomatic</b> — letter rows = C D E F G A B (naturals) across 3 octaves ({z} low → {q} high). <b>Shift</b> + letter = flat. <b>Number row</b> = sharps. Pythagorean tuning, perfect intonation.'},
+    ax:  {es:'<b>Axiomatic</b> — filas de letras = Do Re Mi Fa Sol La Si (naturales) en 3 octavas ({z} grave → {q} aguda). <b>Shift</b> + letra = bemol. <b>↑ / ↓</b> = sostenido / bemol de la nota que suena (hasta dos). Afinación pitagórica, entonación perfecta.',
+          en:'<b>Axiomatic</b> — letter rows = C D E F G A B (naturals) across 3 octaves ({z} low → {q} high). <b>Shift</b> + letter = flat. <b>↑ / ↓</b> = sharp / flat of the sounding note (up to two). Pythagorean tuning, perfect intonation.'},
     tet: {es:'<b>Tempered (12 TET)</b> — layout de piano de una octava: fila de casa <b>{ASDFGHJ}</b> = blancas Do…Si; fila de arriba <b>{WE·TYU}</b> = negras (Do♯ Re♯ · Fa♯ Sol♯ La♯). El resto, solo con el mouse. A4 = 440.',
           en:'<b>Tempered (12 TET)</b> — one-octave piano layout: home row <b>{ASDFGHJ}</b> = white keys C…B; top row <b>{WE·TYU}</b> = black keys (C♯ D♯ · F♯ G♯ A♯). The rest, mouse only. A4 = 440.'},
     ton: {es:'<b>Tonal</b> — filas de letras = <b>grados I–VII</b> de la tonalidad en 3 octavas ({KLÑ} y {IOP} = I II III de la octava siguiente). La tónica + modo definen las notas. <b>↑ / ↓</b> = APO (♯ / ♭) sobre la nota activa.',
@@ -269,9 +269,8 @@
   // tables
   const GLOBAL = [
     ['← / →','← / →','Octava abajo / arriba — mueve la ventana (todos los sistemas; = botones ◀ ▶)','Octave down / up — shift the window (all systems; = ◀ ▶ buttons)'],
-    ['↑ / ↓','↑ / ↓','APO ♯ / ♭ sobre la nota activa — solo en Tonal','APO ♯ / ♭ on the active note — Tonal only'],
+    ['↑ / ↓','↑ / ↓','APO ♯ / ♭ sobre la nota activa, hasta ♯♯ / ♭♭ — en Axiomatic y Tonal','APO ♯ / ♭ on the active note, up to ♯♯ / ♭♭ — Axiomatic and Tonal'],
     ['Shift + letra','Shift + letter','Bemol de esa nota — solo en Axiomatic','Flat of that note — Axiomatic only'],
-    ['Fila de números','Number row','Sostenidos — solo en Axiomatic','Sharps — Axiomatic only'],
     ['Esc','Esc','Panic: corta todo el sonido','Panic: stop all sound'],
   ];
   const TONAL = [
