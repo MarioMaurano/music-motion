@@ -16,6 +16,32 @@
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte · Console (mismo modelo que keyboard.html) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.kb-h2{margin:44px 0 0}
+.kb-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+@media(max-width:1000px){.kb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kb-cards{grid-template-columns:1fr}}
+.kb-card{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:9px}
+.kb-card b{font-size:1.08rem;color:var(--text)}.kb-card p{margin:0;font-size:var(--fs-sm);max-width:none;flex-grow:1}
+.kb-card a{font-family:var(--ff-mono);font-size:.82rem;color:var(--blue);text-decoration:none}
+.kb-card-img{display:block;height:78px;width:auto;max-width:100%;object-fit:contain;object-position:left;border-radius:6px;border:1px solid var(--border);background:#e9dcb9}
+details.kb-fold{margin-top:34px}
+details.kb-fold>summary{cursor:pointer;font-family:var(--ff-display);font-weight:700;font-size:1.35rem;color:var(--text);list-style:none}
+details.kb-fold>summary::-webkit-details-marker{display:none}
+details.kb-fold>summary::after{content:" ▸";color:var(--blue)}details.kb-fold[open]>summary::after{content:" ▾"}
+.kb-card-img.big{height:150px;background:none;border:0}
+.kb-card-img.wide{height:auto;width:100%;background:none}
+.kb-cards{grid-template-columns:1fr!important;gap:14px}
+.kb-card{display:grid!important;grid-template-columns:340px 1fr;gap:22px!important;align-items:center}
+.kb-med{display:flex;justify-content:center;align-items:center}.kb-txt{display:flex;flex-direction:column;gap:8px}
+.kb-med .kb-card-img{height:auto;width:100%}
+@media(max-width:700px){.kb-card{grid-template-columns:1fr}}
+.kb-med img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--border)}
+.kb-bridge{margin:30px 0 0;max-width:none}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/suite/console.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/suite/console.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/suite/console.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/suite/console.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/suite/console.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/suite/console.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -51,26 +77,71 @@
 
 <section style="border-bottom:none">
   <a class="backlink" href="index.html#apps">← <span class="tr">Zurück zur Suite</span></a>
+  <!-- 2026-12-03 Duarte: primero el que toca con la suite (tocar encima, grabarse, estudiar un pasaje); el instrumento propio, después. Antes: _HISTORY/sitio — antes de Console Duarte 2026-12-03/ -->
+  <div class="kb-hero">
+  <div>
   <div class="app-eyebrow">⊞ Console</div>
   <h1>
     
-    <span class="tr">Das Mischpult.</span>
+    <span class="tr">Spielen Sie mit Ihrem Werk, und hören Sie sich darin.</span>
   </h1>
   <p class="lead">
     
-    <span class="tr">Die Balance zwischen den Instrumenten der Partitur: Lautstärke und Mute pro Kanal, dazu die Master-Lautstärke, die die ganze Suite gemeinsam nutzt. Jeder Kanal klingt in <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener" title="Das Buch — zum Vertiefen">pythagoreischer Stimmung</a>: Der Mix ändert, wie laut jedes Instrument ist, niemals seine Tonhöhe.</span>
+    <span class="tr">Die Console ist das Mischpult der Suite: Sie entscheiden, wie laut jedes Instrument zu hören ist, schalten Ihre Stimme ab, um sie selbst zu spielen, und nehmen sich über der Begleitung auf. Jeder Kanal klingt weiter in pythagoreischer Stimmung: Die Mischung ändert, wie viel man hört, nie die Tonhöhe.</span>
   </p>
-
   <div class="launch">
-    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">▶ <span class="tr">Cosmic Keyboard® öffnen</span></a>
+    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">⊞ <span class="tr">Die ganze Suite öffnen</span></a>
   </div>
-  <div class="note">
-    
-    <span class="tr">Die Console wirkt über <b>mm-sync</b> auf das Audio des Keyboard: Lade sie zusammen mit den übrigen Apps von einem einzigen <span class="mono">localhost</span>.</span>
+  </div>
+  <figure class="kb-hero-img"><img src="../../suite/media/suite-orquesta.webp" alt="" width="1000" height="747"></figure>
   </div>
 
+  <h2 class="kb-h2"><span class="tr">Was Sie tun können</span></h2>
+  <div class="kb-cards">
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/cs/cs-grabar.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Mit Ihrem Werk spielen und sich aufnehmen</span></b>
+      <p><span class="tr">Sie schalten das Mikrofon ein, das Werk beginnt nach einem Einzähler 3 · 2 · 1, und Sie spielen oder singen über der Begleitung. Am Ende haben Sie eine einzige WAV-Datei, mit Ihrer Stimme und dem Werk bereits synchron.</span></p>
+      <a href="UserGuide.html#sc-console-mic"><span class="tr">So nehmen Sie auf →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/cs/cs-mute.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Ihre Stimme abschalten und selbst spielen</span></b>
+      <p><span class="tr">Mit M schalten Sie den Kanal Ihres Instruments stumm, und das Werk läuft ohne ihn weiter: Diese Stimme spielen Sie. Mit S hören Sie eine einzige Stimme, um sie im Ensemble zu studieren.</span></p>
+      <a href="#silencio-y-solo" data-open><span class="tr">So geht es →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/cs/cs-loop.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Die schwierige Stelle wiederholen</span></b>
+      <p><span class="tr">Sie geben in GO einen Takt ein, und das Werk springt dorthin. Mit A und B markieren Sie die Stelle, und die Schleife wiederholt sie so oft wie nötig, bis sie gelingt.</span></p>
+      <a href="#el-navegador-go-loop" data-open><span class="tr">So geht es →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/cs/cs-register.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Ihr eigenes Instrument</span></b>
+      <p><span class="tr">Wenn Sie einen anderen Klang möchten, gehen Sie in Register Response von einem der 45 Instrumente der Bank aus, formen ihn, bis er Ihrer ist, und speichern ihn in Ihrer Liste. Hier erscheint er in der Palette, bereit zum Mischen mit den anderen.</span></p>
+      <a href="register.html"><span class="tr">Gestalten Sie Ihren Klang →</span></a></div></div>
+  </div>
+
+  <p class="kb-bridge"><span class="tr">Für alle, die dirigieren oder unterrichten, hat das Pult außerdem die Regler für die Geste und den vollständigen Master; und weiter unten jede Funktion einzeln.</span></p>
+
+  <details class="kb-fold" open>
+  <summary><span class="tr">Für alle, die dirigieren oder unterrichten: die Geste und der Master</span></summary>
   <div class="specs">
+    <div class="spec">
+      <h3 id="cuatro-perillas-por-canal-oir-para-decidir"><span class="tr">Vier Regler pro Kanal: hören, dann entscheiden</span></h3>
+      <p>
+      <span class="tr">Jede Leiste hat ihr Effektraster: <b>AGOG</b> (Agogik pro Note), <b>ASYM</b> (Agogik der Phrase), <b>PRES</b> (Präsenz des Anschlags — Aufstrich oder Abstrich, gehaucht oder mit der Zunge angestoßen) und <b>ART</b> (geschriebene Artikulation). Der Regler ersetzt nicht, was die Partitur sagt: Er <i>skaliert ihre Abweichung vom Neutralen</i>. Ein Kanal mit Staccato auf 50 % des Notenwerts klingt bei halb aufgedrehtem Regler auf 75 %; ganz aufgedreht schließt sie sich noch weiter; bei null dauert die Note wieder ihren vollen Wert. Er dient dem, was ein Dirigent mit der Hand tut: hören, wie sich eine Geste im Ensemble ausbalanciert, und sie dann auf dem Notenblatt korrigieren. <b>ART ist bereits angeschlossen</b> und ist live zu hören, ohne die Wiedergabe anzuhalten; die anderen drei drehen sich und warten, bis sie an der Reihe sind.<br><br>Und sie sind <b>Zuhören, nicht Dokument</b>: Sie reisen nie in die <code>.mmf</code>, sie kommen nie als Bearbeitung zurück, und sie <b>beginnen bei jeder Datei auf neutral</b> — was du beim Anhören eines Stücks einstellst, bleibt nicht über dem nächsten liegen.</span></p>
+    </div>
 
+    <div class="spec">
+      <h3 id="el-master-completo"><span class="tr">Der Master, vollständig</span></h3>
+      <p><span class="tr">Die <b>MASTER</b>-Leiste ist nicht mehr geteilt. Über Pegel und Balance hinaus trägt sie jetzt <b>REV</b>, <b>ECHO</b>, <b>TONE</b> und <b>WARM</b>: genau dieselben Regler wie am Keyboard, wo die Audio-Engine wohnt. Drehst du hier einen, bewegt er sich dort; drehst du ihn dort, bewegt er sich hier. Es sind nicht zwei ähnliche Einstellungen: Es ist eine einzige, aus zwei Fenstern gesehen. Und es lohnt sich, es deutlich zu sagen: Das sind Einstellungen der <b>Sitzung</b>, keine Einstellungen des Werks. <b>Sie reisen nicht in der <code>.mmf</code>-Datei mit</b> — speichere, öffne sie morgen, und das Werk kommt so zurück, wie es geschrieben ist, während diese drei dorthin zurückkehren, wo sie gerade standen. Ist das Keyboard nicht offen, wird der Block dunkel: Es sind Fernbedienungen, und ohne Engine gibt es nichts zu steuern.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-coach-en-la-mesa"><span class="tr">Der Coach am Pult</span></h3>
+      <p><span class="tr">Das Ohr <b>🎓</b> oben ist in diesem Fenster nicht mehr stumm. Hier sagt der Coach die drei Dinge, die nur das Pult weiß, und jedes davon einmal. Dass ein <b>Mute</b> oder ein <b>Solo</b> zum Pult gehört und nicht zur Partitur: Was du hörst, ist nicht das Werk, bis du sie wieder ausschaltest. Dass <b>REV · ECHO · TONE · WARM</b> zur Sitzung gehören und nie in der Datei mitreisen. Und dass ein Instrument, das weit unter den übrigen liegt, nicht leise ist: Es steht <i>außerhalb</i> des Klanggewebes, was nicht dasselbe ist und sich nicht durch Anheben der Gesamtlautstärke beheben lässt. Wenn du lieber in Ruhe arbeitest, schickt ein Klick auf das Ohr <b>🎓</b> ihn schlafen.</span></p>
+    </div>
+  </div>
+  </details>
+
+  <details class="kb-fold">
+  <summary><span class="tr">Alle Funktionen, einzeln</span></summary>
+  <div class="specs">
     <div class="spec">
       <h3 id="faders-por-canal-y-master"><span class="tr">Kanal- &amp; Master-Fader</span></h3>
       <p><span class="tr">Ein Fader pro Kanal der Partitur, dazu der Master-Fader. Der Master bewegt die Gesamtlautstärke der ganzen Suite — denselben Pegel wie der VOL-Regler des Keyboard.</span></p>
@@ -97,22 +168,6 @@
     </div>
 
     <div class="spec">
-      <h3 id="el-master-completo"><span class="tr">Der Master, vollständig</span></h3>
-      <p><span class="tr">Die <b>MASTER</b>-Leiste ist nicht mehr geteilt. Über Pegel und Balance hinaus trägt sie jetzt <b>REV</b>, <b>ECHO</b>, <b>TONE</b> und <b>WARM</b>: genau dieselben Regler wie am Keyboard, wo die Audio-Engine wohnt. Drehst du hier einen, bewegt er sich dort; drehst du ihn dort, bewegt er sich hier. Es sind nicht zwei ähnliche Einstellungen: Es ist eine einzige, aus zwei Fenstern gesehen. Und es lohnt sich, es deutlich zu sagen: Das sind Einstellungen der <b>Sitzung</b>, keine Einstellungen des Werks. <b>Sie reisen nicht in der <code>.mmf</code>-Datei mit</b> — speichere, öffne sie morgen, und das Werk kommt so zurück, wie es geschrieben ist, während diese drei dorthin zurückkehren, wo sie gerade standen. Ist das Keyboard nicht offen, wird der Block dunkel: Es sind Fernbedienungen, und ohne Engine gibt es nichts zu steuern.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="el-coach-en-la-mesa"><span class="tr">Der Coach am Pult</span></h3>
-      <p><span class="tr">Das Ohr <b>🎓</b> oben ist in diesem Fenster nicht mehr stumm. Hier sagt der Coach die drei Dinge, die nur das Pult weiß, und jedes davon einmal. Dass ein <b>Mute</b> oder ein <b>Solo</b> zum Pult gehört und nicht zur Partitur: Was du hörst, ist nicht das Werk, bis du sie wieder ausschaltest. Dass <b>REV · ECHO · TONE · WARM</b> zur Sitzung gehören und nie in der Datei mitreisen. Und dass ein Instrument, das weit unter den übrigen liegt, nicht leise ist: Es steht <i>außerhalb</i> des Klanggewebes, was nicht dasselbe ist und sich nicht durch Anheben der Gesamtlautstärke beheben lässt. Wenn du lieber in Ruhe arbeitest, schickt ein Klick auf das Ohr <b>🎓</b> ihn schlafen.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="cuatro-perillas-por-canal-oir-para-decidir"><span class="tr">Vier Regler pro Kanal: hören, dann entscheiden</span></h3>
-      <p>
-      <span class="tr">Jede Leiste hat ihr Effektraster: <b>AGOG</b> (Agogik pro Note), <b>ASYM</b> (Agogik der Phrase), <b>PRES</b> (Präsenz des Anschlags — Aufstrich oder Abstrich, gehaucht oder mit der Zunge angestoßen) und <b>ART</b> (geschriebene Artikulation). Der Regler ersetzt nicht, was die Partitur sagt: Er <i>skaliert ihre Abweichung vom Neutralen</i>. Ein Kanal mit Staccato auf 50 % des Notenwerts klingt bei halb aufgedrehtem Regler auf 75 %; ganz aufgedreht schließt sie sich noch weiter; bei null dauert die Note wieder ihren vollen Wert. Er dient dem, was ein Dirigent mit der Hand tut: hören, wie sich eine Geste im Ensemble ausbalanciert, und sie dann auf dem Notenblatt korrigieren. <b>ART ist bereits angeschlossen</b> und ist live zu hören, ohne die Wiedergabe anzuhalten; die anderen drei drehen sich und warten, bis sie an der Reihe sind.<br><br>Und sie sind <b>Zuhören, nicht Dokument</b>: Sie reisen nie in die <code>.mmf</code>, sie kommen nie als Bearbeitung zurück, und sie <b>beginnen bei jeder Datei auf neutral</b> — was du beim Anhören eines Stücks einstellst, bleibt nicht über dem nächsten liegen.</span></p>
-    </div>
-
-    <div class="spec">
       <h3 id="sincronia-con-la-suite"><span class="tr">Synchron mit der Suite</span></h3>
       <p><span class="tr">Sie übernimmt die Kanäle des Score und das Audio des Keyboard und gibt der ganzen Suite die Balance live zurück. Die Pegelanzeigen werden vorerst im Demo-Modus angezeigt.</span></p>
     </div>
@@ -126,8 +181,8 @@
       <h3 id="treinta-y-dos-canales"><span class="tr">Zweiunddreißig Kanäle</span></h3>
       <p><span class="tr">Das Pult ist mit der Suite gewachsen: zweiunddreißig Leisten, eine pro Kanal der Partitur, mit derselben Farbpalette, die Score und Console teilen. Ein Orchesterwerk passt vollständig hinein, ohne dass du es auf zwei Fenster aufteilen musst.</span></p>
     </div>
-
   </div>
+  </details>
 </section>
 
 </main>
@@ -139,6 +194,10 @@
   <span class="foot-rights">© 2001–2026 Music Motion · <a href="../contacto.html#marcas"><span class="tr">Eingetragene Marken</span></a> · <a href="../contacto.html#aviso-legal"><span class="tr">Impressum</span></a></span>
 </footer>
 
+<script>/* 2026-12-03: un enlace a una función plegada abre su bloque */
+(function(){function go(h){var t=h&&document.getElementById(h.slice(1));if(!t)return;var d=t.closest('details');if(d)d.open=true;setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});},30);}
+document.querySelectorAll('a[data-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));go(a.getAttribute('href'));});});
+if(location.hash)go(location.hash);})();</script>
 <script src="../../suite/mm-theme.js"></script>
 <script src="../../suite/site.js"></script>
 

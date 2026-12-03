@@ -16,6 +16,32 @@
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte · Console (mismo modelo que keyboard.html) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.kb-h2{margin:44px 0 0}
+.kb-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+@media(max-width:1000px){.kb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kb-cards{grid-template-columns:1fr}}
+.kb-card{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:9px}
+.kb-card b{font-size:1.08rem;color:var(--text)}.kb-card p{margin:0;font-size:var(--fs-sm);max-width:none;flex-grow:1}
+.kb-card a{font-family:var(--ff-mono);font-size:.82rem;color:var(--blue);text-decoration:none}
+.kb-card-img{display:block;height:78px;width:auto;max-width:100%;object-fit:contain;object-position:left;border-radius:6px;border:1px solid var(--border);background:#e9dcb9}
+details.kb-fold{margin-top:34px}
+details.kb-fold>summary{cursor:pointer;font-family:var(--ff-display);font-weight:700;font-size:1.35rem;color:var(--text);list-style:none}
+details.kb-fold>summary::-webkit-details-marker{display:none}
+details.kb-fold>summary::after{content:" ▸";color:var(--blue)}details.kb-fold[open]>summary::after{content:" ▾"}
+.kb-card-img.big{height:150px;background:none;border:0}
+.kb-card-img.wide{height:auto;width:100%;background:none}
+.kb-cards{grid-template-columns:1fr!important;gap:14px}
+.kb-card{display:grid!important;grid-template-columns:340px 1fr;gap:22px!important;align-items:center}
+.kb-med{display:flex;justify-content:center;align-items:center}.kb-txt{display:flex;flex-direction:column;gap:8px}
+.kb-med .kb-card-img{height:auto;width:100%}
+@media(max-width:700px){.kb-card{grid-template-columns:1fr}}
+.kb-med img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--border)}
+.kb-bridge{margin:30px 0 0;max-width:none}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/suite/console.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/suite/console.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/suite/console.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/suite/console.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/suite/console.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/suite/console.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -51,26 +77,77 @@
 
 <section style="border-bottom:none">
   <a class="backlink" href="index.html#apps">← <span class="es">Volver a la suite</span><span class="en">Back to the suite</span></a>
+  <!-- 2026-12-03 Duarte: primero el que toca con la suite (tocar encima, grabarse, estudiar un pasaje); el instrumento propio, después. Antes: _HISTORY/sitio — antes de Console Duarte 2026-12-03/ -->
+  <div class="kb-hero">
+  <div>
   <div class="app-eyebrow">⊞ Console</div>
   <h1>
-    <span class="es">La mezcla.</span>
-    <span class="en">The mixer.</span>
+    <span class="es">Toca con tu obra, y escúchate dentro de ella.</span>
+    <span class="en">Play with your piece, and hear yourself inside it.</span>
   </h1>
   <p class="lead">
-    <span class="es">El equilibrio entre los instrumentos de la partitura: volumen y silencio por canal, y el volumen maestro común a toda la suite. Cada canal suena en <a href="https://sites.google.com/view/when-sound-becomes-music/espa%C3%B1ol/sonido-natural/geometr%C3%ADa-del-sonido/intervalos-pitag%C3%B3ricos" target="_blank" rel="noopener" title="El libro — para profundizar">afinación pitagórica</a>: la mezcla cambia cuánto se oye cada instrumento, nunca su altura.</span>
-    <span class="en">The balance between the score's instruments: per-channel volume and mute, plus the master volume shared across the whole suite. Every channel sounds in <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener" title="The book — to go deeper">Pythagorean tuning</a>: the mix changes how loud each instrument is, never its pitch.</span>
+    <span class="es">La Console es la mesa de mezcla de la suite: decides cuánto se oye cada instrumento, apagas tu parte para tocarla tú y te grabas encima del acompañamiento. Cada canal sigue sonando en afinación pitagórica: la mezcla cambia cuánto se oye, nunca la altura.</span>
+    <span class="en">The Console is the suite’s mixing desk: you decide how much each instrument is heard, you turn off your part to play it yourself and you record yourself over the accompaniment. Every channel keeps sounding in Pythagorean tuning: the mix changes how much is heard, never the pitch.</span>
   </p>
-
   <div class="launch">
-    <a class="btn-launch" href="../apps/mmk-scorekeyboard.html">▶ <span class="es">Abrir Cosmic Keyboard</span><span class="en">Open Cosmic Keyboard</span></a>
+    <a class="btn-launch" href="../apps/mmk-scorekeyboard.html">⊞ <span class="es">Abrir la suite completa</span><span class="en">Open the full suite</span></a>
   </div>
-  <div class="note">
-    <span class="es">La Console actúa sobre el audio del Keyboard por <b>mm-sync</b>: sírvela junto al resto desde un mismo <span class="mono">localhost</span>.</span>
-    <span class="en">The Console acts on the Keyboard's audio over <b>mm-sync</b>: serve it alongside the rest from a single <span class="mono">localhost</span>.</span>
+  </div>
+  <figure class="kb-hero-img"><img src="media/suite-orquesta.webp" alt="" width="1000" height="747"></figure>
   </div>
 
+  <h2 class="kb-h2"><span class="es">Qué puedes hacer</span><span class="en">What you can do</span></h2>
+  <div class="kb-cards">
+    <div class="kb-card"><div class="kb-med"><img src="media/cs/cs-grabar.webp" alt=""></div><div class="kb-txt">
+      <b><span class="es">Tocar con tu obra y grabarte</span><span class="en">Play with your piece and record yourself</span></b>
+      <p><span class="es">Enciendes el micrófono, la obra arranca con una cuenta 3 · 2 · 1 y tocas o cantas encima del acompañamiento. Al terminar tienes un solo archivo WAV, con tu voz y la obra ya alineadas.</span><span class="en">You switch on the microphone, the piece starts after a 3 · 2 · 1 count-in and you play or sing over the accompaniment. When you finish you have a single WAV file, with your voice and the piece already aligned.</span></p>
+      <a href="UserGuide.html#sc-console-mic"><span class="es">Cómo se graba →</span><span class="en">How to record →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="media/cs/cs-mute.webp" alt=""></div><div class="kb-txt">
+      <b><span class="es">Apagar tu parte y tocarla tú</span><span class="en">Turn off your part and play it yourself</span></b>
+      <p><span class="es">Con M silencias el canal de tu instrumento y la obra sigue sin él: esa voz la pones tú. Con S escuchas una sola voz, para estudiarla dentro del conjunto.</span><span class="en">With M you mute your instrument’s channel and the piece goes on without it: you supply that voice. With S you hear a single voice, to study it within the ensemble.</span></p>
+      <a href="#silencio-y-solo" data-open><span class="es">Cómo se usa →</span><span class="en">How to use it →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="media/cs/cs-loop.webp" alt=""></div><div class="kb-txt">
+      <b><span class="es">Repetir el pasaje difícil</span><span class="en">Repeat the difficult passage</span></b>
+      <p><span class="es">Escribes un compás en GO y la obra va ahí. Con A y B marcas el tramo, y el loop lo repite las veces que necesites, hasta que salga.</span><span class="en">You type a bar in GO and the piece goes there. With A and B you mark the passage, and the loop repeats it as many times as you need, until you get it.</span></p>
+      <a href="#el-navegador-go-loop" data-open><span class="es">Cómo se usa →</span><span class="en">How to use it →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="media/cs/cs-register.webp" alt=""></div><div class="kb-txt">
+      <b><span class="es">Tu propio instrumento</span><span class="en">Your own instrument</span></b>
+      <p><span class="es">Si quieres otro sonido, en Register Response partes de uno de los 45 instrumentos del banco, lo esculpes hasta que sea tuyo y lo guardas en tu lista. Aquí aparece en la paleta, listo para mezclarlo con los demás.</span><span class="en">If you want another sound, in Register Response you start from one of the bank’s 45 instruments, sculpt it until it is yours and save it in your list. Here it appears in the palette, ready to be mixed with the others.</span></p>
+      <a href="register.html"><span class="es">Diseña tu sonido →</span><span class="en">Design your sound →</span></a></div></div>
+  </div>
+
+  <p class="kb-bridge"><span class="es">Para quien dirige o enseña, la mesa tiene además las perillas del gesto y el master completo; y más abajo, cada función una por una.</span><span class="en">For those who conduct or teach, the desk also has the gesture knobs and the full master; and further down, every function one by one.</span></p>
+
+  <details class="kb-fold" open>
+  <summary><span class="es">Para quien dirige o enseña: el gesto y el master</span><span class="en">For those who conduct or teach: the gesture and the master</span></summary>
   <div class="specs">
+    <div class="spec">
+      <h3 id="cuatro-perillas-por-canal-oir-para-decidir"><span class="es">Cuatro perillas por canal: oír para decidir</span><span class="en">Four knobs per channel: listen, then decide</span></h3>
+      <p><span class="es">Cada tira tiene su grilla de efectos: <b>AGOG</b> (la agógica por nota), <b>ASYM</b> (la agógica de frase), <b>PRES</b> (la presencia del ataque — arco arriba o abajo, soplado o articulado) y <b>ART</b> (la articulación escrita). 
+      La perilla no reemplaza lo que dice la partitura: <i>escala su desviación respecto de lo neutro</i>. Un canal con staccato al 50% de la figura, con la perilla a la mitad suena al 75%; al máximo se cierra más; en cero vuelve a durar entero. 
+      Sirve para lo que un director hace con la mano: oír el balance de un gesto en el conjunto y después corregirlo en la hoja. <b>ART ya está cableada</b> y se oye en vivo, sin parar la reproducción; las otras tres giran y esperan su turno.<br><br>
+      Y son <b>escucha, no documento</b>: no viajan al <code>.mmf</code>, no vuelven como edición, y <b>arrancan en neutro con cada archivo</b> — lo que ajustaste oyendo una obra no se queda puesto sobre la siguiente.</span>
+      <span class="en">Every strip has its effects grid: <b>AGOG</b> (per-note agogics), <b>ASYM</b> (phrase agogics), <b>PRES</b> (attack presence — up-bow or down-bow, breathed or tongued) and <b>ART</b> (written articulation). 
+      The knob does not replace what the score says: it <i>scales its deviation from neutral</i>. A channel with staccato at 50% of the figure sounds at 75% with the knob halfway; at maximum it closes further; at zero the note lasts its full value again. 
+      It is for what a conductor does with the hand: hear how a gesture balances in the ensemble, then correct it on the page. <b>ART is already wired</b> and is heard live, without stopping playback; the other three turn and wait their turn.<br><br>
+      And they are <b>listening, not document</b>: they never travel into the <code>.mmf</code>, they never come back as an edit, and they <b>start at neutral with every file</b> — what you set while listening to one piece is not left on top of the next.</span></p>
+    </div>
 
+    <div class="spec">
+      <h3 id="el-master-completo"><span class="es">El master, completo</span><span class="en">The master, complete</span></h3>
+      <p><span class="es">La tira <b>MASTER</b> ya no está partida. Además de nivel y balance, ahora tiene <b>REV</b>, <b>ECHO</b>, <b>TONE</b> y <b>WARM</b>: son las mismas perillas del Keyboard, donde vive el motor de audio. Giras una acá y se mueve allá; la giras allá y se mueve acá. No son dos ajustes parecidos: es uno solo, visto desde dos ventanas. Y conviene decirlo con todas las letras: son ajustes de la <b>sesión</b>, no de la obra. <b>No viajan en el archivo <code>.mmf</code></b> — guardas, abres mañana, y la obra vuelve como está escrita mientras estas tres vuelven a donde estaban. Si el Keyboard no está abierto, el bloque se apaga: son mandos a distancia, y sin motor no mandan nada.</span><span class="en">The <b>MASTER</b> strip is no longer split. Beyond level and balance it now carries <b>REV</b>, <b>ECHO</b>, <b>TONE</b> and <b>WARM</b>: the very same knobs as the Keyboard, where the audio engine lives. Turn one here and it moves there; turn it there and it moves here. They are not two similar settings: they are one, seen from two windows. And it is worth spelling out: these are <b>session</b> settings, not settings of the work. <b>They do not travel inside the <code>.mmf</code> file</b> — save, open it tomorrow, and the work comes back as written while these three return to wherever they were. If the Keyboard is not open the block goes dark: they are remote controls, and with no engine there is nothing to command.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-coach-en-la-mesa"><span class="es">El Coach en la mesa</span><span class="en">The Coach at the desk</span></h3>
+      <p><span class="es">La oreja <b>🎓</b> de arriba ya no está muda en esta ventana. El Coach dice acá las tres cosas que sólo se saben en la mesa, y cada una una sola vez. Que un <b>mute</b> o un <b>solo</b> son de la mesa y no de la partitura: lo que oyes no es la obra hasta que los saques. Que <b>REV · ECHO · TONE · WARM</b> son de la sesión y no viajan en el archivo. Y que un instrumento que queda muy por debajo del resto no está bajo: está <i>afuera</i> de la textura, que no es lo mismo y no se arregla subiendo el volumen general. Si prefieres trabajar en silencio, un clic en la oreja <b>🎓</b> la duerme.</span><span class="en">The <b>🎓</b> ear at the top is no longer mute in this window. Here the Coach says the three things only the desk knows, and each of them once. That a <b>mute</b> or a <b>solo</b> belongs to the desk and not to the score: what you hear is not the work until you take them off. That <b>REV · ECHO · TONE · WARM</b> belong to the session and never travel inside the file. And that an instrument sitting far below the rest is not quiet: it is <i>outside</i> the texture, which is not the same thing and is not fixed by raising the overall volume. If you would rather work in silence, one click on the <b>🎓</b> ear puts it to sleep.</span></p>
+    </div>
+  </div>
+  </details>
+
+  <details class="kb-fold">
+  <summary><span class="es">Todas las funciones, una por una</span><span class="en">Every function, one by one</span></summary>
+  <div class="specs">
     <div class="spec">
       <h3 id="faders-por-canal-y-master"><span class="es">Faders por canal y master</span><span class="en">Per-channel &amp; master faders</span></h3>
       <p><span class="es">Un fader por cada canal de la partitura más el fader maestro. El master mueve el volumen global de toda la suite: es el mismo nivel que el mando VOL del Keyboard.</span><span class="en">One fader per score channel plus the master fader. The master moves the whole suite's global volume — the same level as the Keyboard's VOL knob.</span></p>
@@ -97,28 +174,6 @@
     </div>
 
     <div class="spec">
-      <h3 id="el-master-completo"><span class="es">El master, completo</span><span class="en">The master, complete</span></h3>
-      <p><span class="es">La tira <b>MASTER</b> ya no está partida. Además de nivel y balance, ahora tiene <b>REV</b>, <b>ECHO</b>, <b>TONE</b> y <b>WARM</b>: son las mismas perillas del Keyboard, donde vive el motor de audio. Giras una acá y se mueve allá; la giras allá y se mueve acá. No son dos ajustes parecidos: es uno solo, visto desde dos ventanas. Y conviene decirlo con todas las letras: son ajustes de la <b>sesión</b>, no de la obra. <b>No viajan en el archivo <code>.mmf</code></b> — guardas, abres mañana, y la obra vuelve como está escrita mientras estas tres vuelven a donde estaban. Si el Keyboard no está abierto, el bloque se apaga: son mandos a distancia, y sin motor no mandan nada.</span><span class="en">The <b>MASTER</b> strip is no longer split. Beyond level and balance it now carries <b>REV</b>, <b>ECHO</b>, <b>TONE</b> and <b>WARM</b>: the very same knobs as the Keyboard, where the audio engine lives. Turn one here and it moves there; turn it there and it moves here. They are not two similar settings: they are one, seen from two windows. And it is worth spelling out: these are <b>session</b> settings, not settings of the work. <b>They do not travel inside the <code>.mmf</code> file</b> — save, open it tomorrow, and the work comes back as written while these three return to wherever they were. If the Keyboard is not open the block goes dark: they are remote controls, and with no engine there is nothing to command.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="el-coach-en-la-mesa"><span class="es">El Coach en la mesa</span><span class="en">The Coach at the desk</span></h3>
-      <p><span class="es">La oreja <b>🎓</b> de arriba ya no está muda en esta ventana. El Coach dice acá las tres cosas que sólo se saben en la mesa, y cada una una sola vez. Que un <b>mute</b> o un <b>solo</b> son de la mesa y no de la partitura: lo que oyes no es la obra hasta que los saques. Que <b>REV · ECHO · TONE · WARM</b> son de la sesión y no viajan en el archivo. Y que un instrumento que queda muy por debajo del resto no está bajo: está <i>afuera</i> de la textura, que no es lo mismo y no se arregla subiendo el volumen general. Si prefieres trabajar en silencio, un clic en la oreja <b>🎓</b> la duerme.</span><span class="en">The <b>🎓</b> ear at the top is no longer mute in this window. Here the Coach says the three things only the desk knows, and each of them once. That a <b>mute</b> or a <b>solo</b> belongs to the desk and not to the score: what you hear is not the work until you take them off. That <b>REV · ECHO · TONE · WARM</b> belong to the session and never travel inside the file. And that an instrument sitting far below the rest is not quiet: it is <i>outside</i> the texture, which is not the same thing and is not fixed by raising the overall volume. If you would rather work in silence, one click on the <b>🎓</b> ear puts it to sleep.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="cuatro-perillas-por-canal-oir-para-decidir"><span class="es">Cuatro perillas por canal: oír para decidir</span><span class="en">Four knobs per channel: listen, then decide</span></h3>
-      <p><span class="es">Cada tira tiene su grilla de efectos: <b>AGOG</b> (la agógica por nota), <b>ASYM</b> (la agógica de frase), <b>PRES</b> (la presencia del ataque — arco arriba o abajo, soplado o articulado) y <b>ART</b> (la articulación escrita). 
-      La perilla no reemplaza lo que dice la partitura: <i>escala su desviación respecto de lo neutro</i>. Un canal con staccato al 50% de la figura, con la perilla a la mitad suena al 75%; al máximo se cierra más; en cero vuelve a durar entero. 
-      Sirve para lo que un director hace con la mano: oír el balance de un gesto en el conjunto y después corregirlo en la hoja. <b>ART ya está cableada</b> y se oye en vivo, sin parar la reproducción; las otras tres giran y esperan su turno.<br><br>
-      Y son <b>escucha, no documento</b>: no viajan al <code>.mmf</code>, no vuelven como edición, y <b>arrancan en neutro con cada archivo</b> — lo que ajustaste oyendo una obra no se queda puesto sobre la siguiente.</span>
-      <span class="en">Every strip has its effects grid: <b>AGOG</b> (per-note agogics), <b>ASYM</b> (phrase agogics), <b>PRES</b> (attack presence — up-bow or down-bow, breathed or tongued) and <b>ART</b> (written articulation). 
-      The knob does not replace what the score says: it <i>scales its deviation from neutral</i>. A channel with staccato at 50% of the figure sounds at 75% with the knob halfway; at maximum it closes further; at zero the note lasts its full value again. 
-      It is for what a conductor does with the hand: hear how a gesture balances in the ensemble, then correct it on the page. <b>ART is already wired</b> and is heard live, without stopping playback; the other three turn and wait their turn.<br><br>
-      And they are <b>listening, not document</b>: they never travel into the <code>.mmf</code>, they never come back as an edit, and they <b>start at neutral with every file</b> — what you set while listening to one piece is not left on top of the next.</span></p>
-    </div>
-
-    <div class="spec">
       <h3 id="sincronia-con-la-suite"><span class="es">Sincronía con la suite</span><span class="en">Synced with the suite</span></h3>
       <p><span class="es">Toma los canales del Score y el audio del Keyboard, y devuelve el equilibrio a toda la suite en vivo. Los medidores se muestran por ahora en modo demostración.</span><span class="en">It takes the Score's channels and the Keyboard's audio, and returns the balance to the whole suite live. The meters are shown in demo mode for now.</span></p>
     </div>
@@ -132,8 +187,8 @@
       <h3 id="treinta-y-dos-canales"><span class="es">Treinta y dos canales</span><span class="en">Thirty-two channels</span></h3>
       <p><span class="es">La mesa creció con la suite: treinta y dos tiras, una por canal de la partitura, con la misma paleta de colores que el Score y la Console comparten. Una obra de orquesta entra entera, sin repartirla en dos ventanas.</span><span class="en">The desk grew with the suite: thirty-two strips, one per score channel, with the same colour palette the Score and the Console share. An orchestral work fits whole, with no need to split it across two windows.</span></p>
     </div>
-
   </div>
+  </details>
 </section>
 
 </main>
@@ -145,6 +200,10 @@
   <span class="foot-rights">© 2001–2026 Music Motion · <a href="../contacto.html#marcas"><span class="es">Marcas registradas</span><span class="en">Trademarks</span></a> · <a href="../contacto.html#aviso-legal"><span class="es">Aviso legal</span><span class="en">Legal notice</span></a></span>
 </footer>
 
+<script>/* 2026-12-03: un enlace a una función plegada abre su bloque */
+(function(){function go(h){var t=h&&document.getElementById(h.slice(1));if(!t)return;var d=t.closest('details');if(d)d.open=true;setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});},30);}
+document.querySelectorAll('a[data-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));go(a.getAttribute('href'));});});
+if(location.hash)go(location.hash);})();</script>
 <script src="mm-theme.js"></script>
 <script src="site.js"></script>
 

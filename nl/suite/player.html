@@ -16,6 +16,49 @@
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte · Player (mismo modelo que keyboard.html) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.kb-h2{margin:44px 0 0}
+.kb-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+@media(max-width:1000px){.kb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kb-cards{grid-template-columns:1fr}}
+.kb-card{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:9px}
+.kb-card b{font-size:1.08rem;color:var(--text)}.kb-card p{margin:0;font-size:var(--fs-sm);max-width:none;flex-grow:1}
+.kb-card a{font-family:var(--ff-mono);font-size:.82rem;color:var(--blue);text-decoration:none}
+.kb-card-img{display:block;height:78px;width:auto;max-width:100%;object-fit:contain;object-position:left;border-radius:6px;border:1px solid var(--border);background:#e9dcb9}
+details.kb-fold{margin-top:34px}
+details.kb-fold>summary{cursor:pointer;font-family:var(--ff-display);font-weight:700;font-size:1.35rem;color:var(--text);list-style:none}
+details.kb-fold>summary::-webkit-details-marker{display:none}
+details.kb-fold>summary::after{content:" ▸";color:var(--blue)}details.kb-fold[open]>summary::after{content:" ▾"}
+.kb-card-img.big{height:150px;background:none;border:0}
+.kb-card-img.wide{height:auto;width:100%;background:none}
+.kb-cards{grid-template-columns:1fr!important;gap:14px}
+.kb-card{display:grid!important;grid-template-columns:340px 1fr;gap:22px!important;align-items:center}
+.kb-med{display:flex;justify-content:center;align-items:center}.kb-txt{display:flex;flex-direction:column;gap:8px}
+.kb-med .kb-card-img{height:auto;width:100%}
+@media(max-width:700px){.kb-card{grid-template-columns:1fr}}
+.kb-med img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--border)}
+.kb-bridge{margin:30px 0 0;max-width:none}
+</style>
+<style>
+/* 2026-12-03 Duarte · Player: muestra interactiva (archivo → zona de carga → roll) */
+.pl-demo{margin:28px 0 8px;padding:18px;border:1px solid var(--border);border-top:2px solid var(--kb-border,#7a2433);border-radius:var(--rad);background:#f3ead2}
+.pl-row{display:flex;gap:16px;align-items:stretch;flex-wrap:wrap;margin-top:8px}
+.pl-file{display:flex;gap:10px;align-items:center;padding:10px 14px;border:1px solid var(--border);border-radius:8px;background:#fbf5e4;cursor:grab;font-family:var(--ff-mono);font-size:.85rem;user-select:none}
+.pl-file:active{cursor:grabbing}.pl-file small{display:block;opacity:.7}
+.pl-ico{display:inline-grid;place-items:center;width:38px;height:46px;border:1px solid #b9a87a;border-radius:3px 12px 3px 3px;background:#efe3bd;font-size:.7rem;font-weight:700;color:#6b5a2a}
+.pl-drop{flex:1 1 260px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;min-height:76px;border:2px dashed #c9b98a;border-radius:8px;font-family:var(--ff-mono);font-size:.82rem;letter-spacing:.06em;color:var(--text);cursor:pointer;transition:background .15s}
+.pl-drop.over{background:#e9dcae;border-color:#7a6a2a}.pl-drop small{letter-spacing:0;opacity:.75}
+.pl-out{margin-top:14px}.pl-info{font-family:var(--ff-mono);font-size:.82rem;margin-bottom:8px}
+.pl-roll{display:block;width:100%;border-radius:8px;background:#2a2318;cursor:pointer}
+.pl-bar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:8px}.pl-bar .kb-play{margin:0}
+.pl-sel{flex:1 1 200px;font-family:var(--ff-mono);font-size:.82rem}.pl-score{font-family:var(--ff-mono);font-size:.82rem}
+.pl-demo .kb-play{display:inline-block;font-family:var(--ff-mono);font-size:.8rem;padding:5px 12px;border-radius:6px;border:1px solid var(--border);background:#fbf5e4;color:var(--text);cursor:pointer}.pl-demo .kb-play.on{background:#e9c75a}
+.pl-cap{margin:10px 0 0;font-size:.85rem;opacity:.8}
+.pl-msg{font-family:var(--ff-mono);font-size:.82rem;margin-top:8px}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/suite/player.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/suite/player.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/suite/player.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/suite/player.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/suite/player.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/suite/player.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -51,28 +94,68 @@
 
 <section style="border-bottom:none">
   <a class="backlink" href="index.html#apps">← <span class="tr">Terug naar de suite</span></a>
+  <!-- 2026-12-03 Duarte: primero lo que el lector hace (abrir un MIDI, oírlo, corregirlo, juntar movimientos); lo técnico, plegado. Antes: _HISTORY/sitio — antes de Player Duarte 2026-12-03/ -->
+  <div class="kb-hero">
+  <div>
   <div class="app-eyebrow">⊞ Player</div>
   <h1>
     
-    <span class="tr">De kopiist.</span>
+    <span class="tr">Breng een willekeurig MIDI-bestand en maak het van jou.</span>
   </h1>
   <p class="lead">
     
-    <span class="tr">Laad een <a href="https://musicmotionsuite.com/faq.html?lang=nl#midi" title="Veelgestelde vragen">MIDI</a>-bestand en munt het als <b>MMF</b> — het eigen formaat van de suite, waarin elke noot haar exacte pythagorese identiteit bewaart (verhoudingen 3ⁿ/2ᵐ, geen frequenties). Hij is ook het mastertransport: hij dirigeert het afspelen en de hele suite volgt.</span>
+    <span class="tr">De Player opent het bestand, geeft elke noot haar juiste naam en stemming, en zet het klaar om te beluisteren of te bewerken in de Score. Veel voorbeeldwerken van de suite kwamen zo binnen.</span>
   </p>
-
   <div class="launch">
-    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">▶ <span class="tr">Open het Cosmic Keyboard®</span></a>
+    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">⊞ <span class="tr">De volledige suite openen</span></a>
   </div>
-  <div class="note">
-    
-    <span class="tr">De Player <b>maakt geen klank</b>: hij stuurt elke noot door naar het <b>Cosmic Keyboard</b> — de enige motor van de suite — dat de frequentie bepaalt uit zijn pythagorese database. De kopiist verbetert ook: klik op een noot op de rol en corrigeer haar binnen het pythagorese rooster (hele toon, limma, apotome, komma, <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-octave" target="_blank" rel="noopener" title="Het boek — om verder te gaan">octaaf</a>, duur, velocity) — of een hele passage met Shift + slepen. En Score Intelligence leeft: het identificeert het werk en brengt periode, stijl en referentietempo's aan (altijd optioneel, met je eigen sleutel; de informatie wordt nooit opgelegd).</span>
+  </div>
+  <figure class="kb-hero-img"><img src="../../suite/media/pl/pl-hero.webp" alt="" width="1000" height="747"></figure>
   </div>
 
+  <!-- 2026-12-03 Duarte · muestra interactiva: los primeros compases de la Danza rumana nº 1, tal como el Player los convirtió desde el MIDI (bartrfd0.mid). Vista previa con Web Audio; en la suite suena el Cosmic Keyboard. -->
+  <div class="pl-demo" id="pl-demo">
+    <p class="kb-live-hint"><span class="tr">Probeer het: sleep het bestand naar de neerzetzone, zoals in de Player (of tik erop).</span></p>
+    <div class="pl-row">
+      <div class="pl-file" draggable="true" tabindex="0" role="button"><span class="pl-ico">MID</span><span><b>Bartok - Danzas rumanas.mid</b><small>25 KB</small></span></div>
+      <div class="pl-drop" tabindex="0" role="button"><b><span class="tr">ZET HET BESTAND HIER NEER</span></b><small><span class="tr">sleep een .mid</span></small></div>
+    </div>
+    <div class="pl-out" hidden>
+      <div class="pl-info"><b><span class="tr">Roemeense volksdansen · 1. Stokdans</span></b> · Béla Bartók · <span class="tr">2 sporen · C groot · 2/4</span></div>
+      <canvas class="pl-roll" height="220"></canvas>
+      <div class="pl-bar"><button type="button" class="kb-play pl-go"><span class="tr">▶ Luisteren</span></button><span class="pl-sel"><span class="tr">Klik op een streepje: het klinkt en zegt welke noot het is.</span></span><a class="pl-score" href="../../apps/mm-score-page.html?demo&amp;file=../suite/demos/bartok-danzas-rumanas.mmf"><span class="tr">Open het volledig in de Score →</span></a></div>
+    </div>
+    <p class="pl-cap"><span class="tr">Een fragment met de eerste maten, precies zoals de Player ze uit de MIDI heeft omgezet. In de suite klinkt het stuk via het Cosmic Keyboard; hier hoor je een eenvoudige voorbeeldweergave.</span></p>
+  </div>
+
+  <h2 class="kb-h2"><span class="tr">Wat je kunt doen</span></h2>
+  <div class="kb-cards">
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/pl/pl-abrir.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Elk MIDI-bestand openen</span></b>
+      <p><span class="tr">Je zet het bestand neer en de Player zet het om naar MMF, het formaat van de suite: elke noot met haar juiste naam volgens de toonsoort —Fis blijft Fis, geen Ges— en haar Pythagoreïsche stemming. Daarna open je het in de Score om het te lezen, te beluisteren of te bewerken.</span></p>
+      <a href="#midi-mmf" data-open><span class="tr">Hoe het werkt →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/pl/pl-roll.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Elk streepje is te horen</span></b>
+      <p><span class="tr">In de score roll is elke noot een streepje, en geen enkel is versiering: een klik laat het klinken en zegt welke noot het is. Zit er een fout in de MIDI, dan verbeter je die meteen daar, één noot of een hele passage met Shift + slepen.</span></p>
+      <a href="#copista" data-open><span class="tr">Hoe je verbetert →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/pl/pl-varios.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Meerdere MIDI-bestanden, één werk</span></b>
+      <p><span class="tr">Je zet de bestanden van een suite of een symfonie tegelijk neer en elk komt binnen als een deel, in volgorde. Om ze te scheiden, verwijder je een deel met een rechtermuisklik. En een MIDI-bestand met meerdere stukken erin blijft één werk, met een dubbele maatstreep ertussen.</span></p>
+      <a href="#varios-archivos" data-open><span class="tr">Hoe je het gebruikt →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/pl/pl-intel.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Score Intelligence, als je wilt</span></b>
+      <p><span class="tr">Een MIDI-bestand heeft geen titel of componist. Score Intelligence herkent het werk, geeft het een naam en haalt de referentietempo’s van elk deel op. Het is optioneel en werkt met je eigen Claude-sleutel: elke vraag kost centen, en een kleine opwaardering volstaat voor veel werken.</span></p>
+      <a href="#score-intelligence" data-open><span class="tr">Wat het doet →</span></a></div></div>
+  </div>
+
+  <p class="kb-bridge"><span class="tr">De Player heeft geen eigen klank: elke noot wordt gespeeld door het Cosmic Keyboard, de motor van de suite, en de andere toepassingen volgen zijn transport. Verderop elke functie, een voor een.</span></p>
+
+  <details class="kb-fold">
+  <summary><span class="tr">Alle functies, een voor een</span></summary>
   <div class="specs">
 
     <div class="spec">
-      <h3><span class="tr">MIDI → MMF</span></h3>
+      <h3 id="midi-mmf"><span class="tr">MIDI → MMF</span></h3>
       <p><span class="tr">Hij leest het MIDI-bestand — noten, voortekening, tempo, tracks — en ordent de toonhoogten volgens de voortekening: elke noot krijgt haar juiste spelling (fis is geen ges) en daarmee haar exacte verhouding. Dat is „munten”: uit <a href="https://musicmotionsuite.com/faq.html?lang=nl#temperado" title="Veelgestelde vragen">getempereerde</a> MIDI wordt een pythagorese MMF geboren.</span></p>
     </div>
 
@@ -87,17 +170,17 @@
     </div>
 
     <div class="spec">
-      <h3><span class="tr">De correctie van de kopiist</span></h3>
+      <h3 id="copista"><span class="tr">De correctie van de kopiist</span></h3>
       <p><span class="tr">Een klik op een noot op de rol opent de kopiist: haar naam, haar plaats in het rooster <b>[<a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-fifth" target="_blank" rel="noopener" title="Het boek — om verder te gaan">kwinten</a>, octaven]</b> en haar frequentie. De toonhoogteknoppen staan in twee rijen, <b>+</b> boven en <b>−</b> onder: <b>T</b> = hele toon · <b>L</b> = limma, de diatonische halve toon, de letter verandert (c → b) · <b>A</b> = apotome, de chromatische halve toon, de letter blijft (d → dis) · <b>K</b> = komma: de <b>kommabuur</b>, met een eigen naam — as3 +K = gis3, c5 +K = bis4. Gis en as zijn twee verschillende noten; de grens is een dubbel voorteken. Verder ±8va, ♯↔♭, delete, duur en velocity, met ♪ om te luisteren. Shift + slepen neemt een hele passage en past daar in één keer hetzelfde op toe. Wat je verbetert, wordt gemarkeerd en reist mee in de MMF.</span></p>
     </div>
 
     <div class="spec">
-      <h3><span class="tr">De Score Roll</span></h3>
+      <h3 id="score-roll"><span class="tr">De Score Roll</span></h3>
       <p><span class="tr">Elke noot is een streepje: de <b>hoogte</b> is de toonhoogte, de lengte is hoe lang ze duurt en de <b>kleur</b> is de track — één kleur per instrument. In een trio van 2 hobo's en fagot zijn de hobo's de bovenste banden en de fagot de lage band; beweeg de muis over een noot om haar te identificeren. Onderaan een <b>maatliniaal</b>, genummerd zoals de partituur (de opmaat is maat 0), en de klok geeft de positie in <b>maat:tel</b>. Om te bewegen: <b>Ctrl + scrollwiel</b> = zoomen rond de cursor; eenmaal ingezoomd, <b>scrollwiel</b> = op en neer door de toonhoogten en <b>Shift + scrollwiel</b> = vooruit en achteruit in de tijd; dubbelklikken op een lege plek brengt je terug naar het hele werk. De <b>rechtsklik</b> dient alleen voor de loop: <b>Set A here · Set B here · clear</b> (ook met de toetsen I/O), en het transport speelt het gedeelte in een lus. Om in delen op te slaan: de knop <b>⭳ export</b> in de kop van de rol — per instrument, de selectie of het A–B-gedeelte, elk als MMF met de voortekening van zijn deel. <b>⤢</b> vergroot de rol, en de <b>?</b>-tekens leiden naar de gebruikshandleiding.</span></p>
     </div>
 
     <div class="spec">
-      <h3><span class="tr">Meerdere bestanden, één werk</span></h3>
+      <h3 id="varios-archivos"><span class="tr">Meerdere bestanden, één werk</span></h3>
       <p><span class="tr">Laat meerdere MIDI-bestanden tegelijk los en elk bestand komt binnen als een <b>deel</b> van hetzelfde werk, in de volgorde van de bestandsnamen, met getallen correct gelezen (1, 2, 10). Is er al een werk geladen, dan wordt een extra MIDI-bestand als nog een deel <b>toegevoegd</b> — ook als je al noten met de kopiist hebt verbeterd of het werk vanuit een .mmf hebt geopend: je correcties blijven bewaard. Een MIDI-bestand met meerdere stukken erin, zoals de Roemeense dansen van Bartók, blijft één werk, en in de Score begint elk stuk na een dubbele maatstreep. Om een deel te verwijderen: rechtsklik erop → <b>✕ remove from work</b>.</span></p>
     </div>
 
@@ -112,7 +195,7 @@
     </div>
 
     <div class="spec">
-      <h3><span class="tr">Score Intelligence</span></h3>
+      <h3 id="score-intelligence"><span class="tr">Score Intelligence</span></h3>
       <p><span class="tr">Het identificeert het geladen stuk — componist, delen, referentietempo's — en bouwt de tempokaart per deel op. Aangedreven door Claude (Anthropic); je API-sleutel staat alleen in je browser, nooit in het bestand.</span></p>
       <p><span class="tr"><b>En het geeft het werk een naam.</b> Een MIDI-bestand bevat geen titel of componist (hooguit de bestandsnaam); met de werkfiche van Score Intelligence krijgt het werk zijn titel en componist, die meereizen in de .mmf en die de Score bij het openen ontvangt, samen met de tempoaanduiding.</span></p>
     </div>
@@ -123,6 +206,7 @@
     </div>
 
   </div>
+  </details>
 </section>
 
 <section id="howto">
@@ -144,6 +228,46 @@
   <span class="foot-rights">© 2001–2026 Music Motion · <a href="../contacto.html#marcas"><span class="tr">Gedeponeerde merken</span></a> · <a href="../contacto.html#aviso-legal"><span class="tr">Juridische informatie</span></a></span>
 </footer>
 
+<script>/* 2026-12-03: un enlace a una función plegada abre su bloque */
+(function(){function go(h){var t=h&&document.getElementById(h.slice(1));if(!t)return;var d=t.closest('details');if(d)d.open=true;setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});},30);}
+document.querySelectorAll('a[data-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));go(a.getAttribute('href'));});});
+if(location.hash)go(location.hash);})();</script>
+<script>/* 2026-12-03: muestra del Player — datos reales de la conversión MIDI → MMF (inicio, duración s, Hz pitagórico, pista, velocity, nota, tick) */
+(function(){var B=document.getElementById('pl-demo');if(!B)return;
+var N=[[0.9,0.3,521.481,0,92,"CN5",288],[1.2,0.1,495,0,92,"BN4",384],[1.35,0.1,521.481,0,92,"CN5",432],[1.2,0.6,110,1,75,"AN2",384],[1.5,0.6,586.667,0,92,"DN5",480],[2.1,0.294,521.481,0,96,"CN5",672],[1.8,0.6,220,1,75,"AN3",576],[1.8,0.6,260.741,1,75,"CN4",576],[1.8,0.6,330,1,75,"EN4",576],[2.4,0.15,586.667,0,98,"DN5",768],[2.55,0.144,660,0,99,"EN5",816],[2.4,0.602,73.333,1,75,"DN2",768],[2.7,0.607,660,0,100,"EN5",864],[3.307,0.3,742.5,0,104,"FS5",1056],[3.002,0.611,220,1,75,"AN3",960],[3.002,0.611,260.741,1,75,"CN4",960],[3.002,0.611,293.333,1,75,"DN4",960],[3.614,0.155,742.5,0,106,"FS5",1152],[3.768,0.148,782.222,0,107,"GN5",1200],[3.614,0.622,97.778,1,75,"GN2",1152],[3.923,0.625,782.222,0,108,"GN5",1248],[4.236,0.313,260.741,1,75,"CN4",1344],[4.548,0.132,695.309,0,92,"FN5",1440],[4.236,0.49,293.333,1,75,"DN4",1344],[4.68,0.131,660,0,92,"EN5",1488],[4.548,0.263,247.5,1,75,"BN3",1440],[4.817,0.141,660,0,82,"EN5",1536],[4.958,0.14,586.667,0,71,"DN5",1584],[5.105,0.1,521.481,0,60,"CN5",1632],[4.817,0.432,247.5,1,75,"BN3",1536],[4.817,0.432,260.741,1,75,"CN4",1536],[5.255,0.075,110,1,75,"AN2",1680],[5.33,0.075,165,1,75,"EN3",1704],[5.405,0.1,521.481,0,75,"CN5",1728],[5.405,0.1,220,1,75,"AN3",1728],[6.005,0.1,495,0,75,"BN4",1920],[6.155,0.1,521.481,0,75,"CN5",1968],[6.005,0.6,82.5,1,75,"EN2",1920],[6.305,0.744,586.667,0,75,"DN5",2016],[7.055,0.075,495,0,75,"BN4",2256],[7.13,0.075,586.667,0,75,"DN5",2280],[6.605,0.6,195.556,1,75,"GN3",2112],[6.605,0.6,247.5,1,75,"BN3",2112],[7.205,0.525,521.481,0,75,"CN5",2304],[7.73,0.075,440,0,89,"AN4",2472],[7.205,0.6,220,1,75,"AN3",2304],[7.205,0.6,260.741,1,75,"CN4",2304],[7.805,0.294,495,0,91,"BN4",2496],[8.105,0.1,391.111,0,99,"GN4",2592],[6.605,1.65,165,1,75,"EN3",2112],[7.805,0.6,247.5,1,75,"BN3",2496],[7.805,0.6,293.333,1,75,"DN4",2496],[8.405,0.5,220,1,75,"AN3",2688],[8.405,0.5,278.438,1,75,"CS4",2688],[8.405,0.5,330,1,75,"EN4",2688],[8.405,1.05,440,0,127,"AN4",2688],[9.005,0.6,110,1,75,"AN2",2880],[9.605,0.6,278.438,1,75,"CS4",3072],[9.605,0.6,330,1,75,"EN4",3072],[9.605,0.95,220,0,127,"AN3",3072],[10.655,0.1,521.481,0,75,"CN5",3408],[10.205,0.6,55,1,75,"AN1",3264],[10.805,0.1,495,0,75,"BN4",3456],[10.955,0.1,521.481,0,77,"CN5",3504],[10.805,0.6,220,1,75,"AN3",3456],[10.805,0.6,293.333,1,75,"DN4",3456],[10.805,0.6,371.25,1,75,"FS4",3456],[11.105,0.6,586.667,0,79,"DN5",3552],[11.705,0.294,521.481,0,91,"CN5",3744],[11.405,0.6,110,1,75,"AN2",3648],[12.005,0.15,586.667,0,97,"DN5",3840],[12.155,0.144,660,0,100,"EN5",3888],[12.005,0.444,220,1,75,"AN3",3840],[12.005,0.444,260.741,1,75,"CN4",3840],[12.005,0.444,330,1,75,"EN4",3840],[12.455,0.076,146.667,1,75,"DN3",3984],[12.531,0.076,220,1,75,"AN3",4008],[12.305,0.607,660,0,103,"EN5",3936],[12.911,0.3,742.5,0,115,"FS5",4128],[12.607,0.611,293.333,1,75,"DN4",4032],[13.218,0.155,742.5,0,121,"FS5",4224],[13.373,0.148,782.222,0,124,"GN5",4272],[13.218,0.466,260.741,1,75,"CN4",4224],[13.218,0.466,293.333,1,75,"DN4",4224],[13.684,0.078,97.778,1,75,"GN2",4368],[13.762,0.078,146.667,1,75,"DN3",4392],[13.528,0.625,782.222,0,127,"GN5",4320],[14.153,0.131,695.309,0,92,"FN5",4512],[14.284,0.129,660,0,92,"EN5",4560],[13.84,0.578,247.5,1,75,"BN3",4416],[14.418,0.137,660,0,89,"EN5",4608],[14.418,0.137,220,1,75,"AN3",4608],[14.556,0.135,586.667,0,86,"DN5",4656],[14.418,0.278,195.556,1,75,"GN3",4608],[14.556,0.14,247.5,1,75,"BN3",4656],[14.696,0.096,521.481,0,83,"CN5",4704],[14.696,0.096,260.741,1,75,"CN4",4704],[14.418,0.373,330,1,75,"EN4",4608],[14.988,0.1,521.481,0,75,"CN5",4800],[14.988,0.1,65.185,1,75,"CN2",4800],[15.288,0.1,73.333,1,75,"DN2",4896],[15.588,0.1,495,0,75,"BN4",4992],[15.738,0.1,521.481,0,75,"CN5",5040],[15.888,0.1,586.667,0,75,"DN5",5088],[15.588,0.6,82.5,1,75,"EN2",4992],[16.188,0.1,586.667,0,79,"DN5",5184],[16.488,0.15,495,0,83,"BN4",5280],[16.713,0.075,586.667,0,86,"DN5",5352],[16.188,0.6,195.556,1,75,"GN3",5184],[16.188,0.6,247.5,1,75,"BN3",5184],[16.788,0.1,521.481,0,87,"CN5",5376],[17.088,0.15,440,0,92,"AN4",5472],[17.313,0.075,521.481,0,96,"CN5",5544],[16.788,0.6,220,1,75,"AN3",5376],[16.788,0.6,260.741,1,75,"CN4",5376],[17.388,0.1,495,0,97,"BN4",5568],[17.688,0.1,391.111,0,102,"GN4",5664],[16.188,1.65,165,1,75,"EN3",5184],[17.388,0.6,247.5,1,75,"BN3",5568],[17.388,0.6,293.333,1,75,"DN4",5568],[17.988,0.6,220,1,75,"AN3",5760],[17.988,0.6,278.438,1,75,"CS4",5760],[17.988,0.6,330,1,75,"EN4",5760],[17.988,1.05,440,0,127,"AN4",5760],[18.588,0.6,110,1,75,"AN2",5952],[19.188,0.6,278.438,1,75,"CS4",6144],[19.188,0.6,330,1,75,"EN4",6144],[19.188,0.95,220,0,127,"AN3",6144],[19.788,0.6,55,1,75,"AN1",6336]];
+var file=B.querySelector('.pl-file'),drop=B.querySelector('.pl-drop'),out=B.querySelector('.pl-out'),cv=B.querySelector('.pl-roll'),go=B.querySelector('.pl-go'),sel=B.querySelector('.pl-sel');
+var COL=['#38b09a','#c8a84a'],T0=0.6,T1=21.2,FL=Math.log2(50),FH=Math.log2(900),ctx=null,play=null,hot=-1;
+var ES={C:'Do',D:'Re',E:'Mi',F:'Fa',G:'Sol',A:'La',B:'Si'},ACC={N:'',S:'♯',F:'♭'};
+function nm(s){var l=s[0],a=ACC[s[1]]||'',o=s.slice(2);return '<span class="es">'+ES[l]+a+o+'</span><span class="en">'+l+a+o+'</span>';}
+var TK=N.map(function(n){return [n[6],n[0]];}).sort(function(a,b){return a[0]-b[0];});
+function t4(k){for(var i=1;i<TK.length;i++)if(TK[i][0]>=k){var a=TK[i-1],b=TK[i];return b[0]===a[0]?b[1]:a[1]+(b[1]-a[1])*(k-a[0])/(b[0]-a[0]);}return TK[TK.length-1][1];}
+function X(t,w){return (t-T0)/(T1-T0)*w;}function Y(f,h){return h-14-(Math.log2(f)-FL)/(FH-FL)*(h-24);}
+function draw(pt){var r=window.devicePixelRatio||1,w=cv.clientWidth,h=220;cv.width=w*r;cv.height=h*r;var g=cv.getContext('2d');g.setTransform(r,0,0,r,0,0);
+ g.fillStyle='#2a2318';g.fillRect(0,0,w,h);g.font='10px monospace';
+ for(var m=1;m<=17;m++){var x=X(t4(384*m),w);g.fillStyle='rgba(200,180,120,.18)';g.fillRect(x,0,1,h-12);g.fillStyle='rgba(220,200,150,.55)';if(m<17)g.fillText(m,x+3,h-2);}
+ N.forEach(function(n,i){var on=pt!=null&&pt>=n[0]&&pt<n[0]+n[1];g.fillStyle=i===hot||on?'#fff3c4':COL[n[3]];g.fillRect(X(n[0],w),Y(n[2],h)-2,Math.max(3,X(n[0]+n[1],w)-X(n[0],w)-1),4);});
+ if(pt!=null){g.fillStyle='#e9c75a';g.fillRect(X(pt,w),0,2,h-12);}}
+function ac(){if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume();return ctx;}
+function tone(c,f,t,d,v,dst){var g=c.createGain(),a=.16*v/127;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(a,t+.008);g.gain.exponentialRampToValueAtTime(a*.35,t+Math.min(.5,d+.05));g.gain.exponentialRampToValueAtTime(.0005,t+d+.35);g.connect(dst);
+ [[1,1],[2,.4],[3,.18],[4,.08]].forEach(function(p){var o=c.createOscillator();o.frequency.value=f*p[0];var k=c.createGain();k.gain.value=p[1];o.connect(k);k.connect(g);o.start(t);o.stop(t+d+.4);});}
+function stop(){if(!play)return;try{play.bus.disconnect();}catch(e){}cancelAnimationFrame(play.raf);play=null;go.classList.remove('on');draw();}
+function start(){var c=ac(),bus=c.createGain();bus.connect(c.destination);var t0=c.currentTime+.08-T0;N.forEach(function(n){tone(c,n[2],t0+n[0],n[1],n[4],bus);});
+ play={bus:bus,t0:t0};go.classList.add('on');(function f(){if(!play)return;var p=c.currentTime-play.t0;if(p>T1){stop();return;}draw(p);play.raf=requestAnimationFrame(f);})();}
+go.addEventListener('click',function(){play?stop():start();});
+cv.addEventListener('click',function(e){var b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,w=b.width,best=-1,bd=99;
+ N.forEach(function(n,i){var x0=X(n[0],w),x1=Math.max(x0+3,X(n[0]+n[1],w)),dy=Math.abs(Y(n[2],220)-y);if(x>=x0-3&&x<=x1+3&&dy<bd){bd=dy;best=i;}});
+ if(best<0||bd>8)return;hot=best;var n=N[best];var c=ac();tone(c,n[2],c.currentTime+.02,Math.max(.4,n[1]),100,c.destination);
+ sel.innerHTML='<b>'+nm(n[5])+'</b> · '+n[2].toFixed(2).replace('.',',')+' Hz · '+(n[3]?'<span class="tr">linkerhand</span>':'<span class="tr">rechterhand</span>');if(!play)draw();});
+function load(){if(!out.hidden)return;out.hidden=false;drop.classList.remove('over');drop.innerHTML='<b><span class="tr">✓ Bartok - Danzas rumanas.mid · omgezet naar MMF</span></b>';draw();}
+file.addEventListener('dragstart',function(e){e.dataTransfer.setData('text/plain','pl-demo');e.dataTransfer.effectAllowed='copy';});
+['dragenter','dragover'].forEach(function(k){drop.addEventListener(k,function(e){e.preventDefault();drop.classList.add('over');});});
+drop.addEventListener('dragleave',function(){drop.classList.remove('over');});
+drop.addEventListener('drop',function(e){e.preventDefault();drop.classList.remove('over');
+ if(e.dataTransfer.files&&e.dataTransfer.files.length){var m=B.querySelector('.pl-msg')||B.insertBefore(document.createElement('p'),out);m.className='pl-msg';m.innerHTML='<span class="tr">Je eigen bestanden open je in de Player van de suite. Probeer hier die van Bartók.</span>';return;}
+ load();});
+[file,drop].forEach(function(el){el.addEventListener('click',load);el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();load();}});});
+window.addEventListener('resize',function(){if(!out.hidden&&!play)draw();});
+})();</script>
 <script src="../../suite/mm-theme.js"></script>
 <script src="../../suite/site.js"></script>
 
