@@ -47,7 +47,9 @@
 .puertas .app.ancho{grid-column:1/-1}
 .puertas .app.ninos img{grid-row:1/span 4;width:96px;height:96px;border-radius:22px}
 @media(max-width:640px){.puertas .app.ninos{grid-template-columns:1fr}.puertas .app.ninos img{grid-row:auto;width:72px;height:72px}}
-.caminos{grid-template-columns:repeat(3,1fr)}
+.caminos{grid-template-columns:1fr}
+/* 2026-12-03 Mario: los tres caminos en fichas horizontales — a la izquierda quién eres y el botón; a la derecha qué encuentras */
+@media(min-width:901px){.caminos .app{display:grid;grid-template-columns:minmax(240px,32%) 1fr;column-gap:32px;align-items:start}.caminos .cam-r>p:first-child{margin-top:0}}
 .caminos .app h3{font-size:1.12rem}
 .caminos .app p,.caminos .app li{font-size:var(--fs-sm)}
 @media(max-width:900px){.caminos{grid-template-columns:1fr}}
@@ -132,7 +134,7 @@
     </h1>
     <p class="lead">
       
-      <span class="tr">Vous jouez sur le clavier de votre ordinateur et la musique s’écrit toute seule, accordée comme votre oreille l’entend. <b>Pas besoin de vous y connaître en informatique</b> : vous ouvrez la page et l’application vous guide pas à pas.</span>
+      <span class="tr">Vous jouez sur le clavier de votre ordinateur et la musique s’écrit toute seule, accordée comme votre oreille l’entend. Et elle s’enregistre en <a href="suite/mmf.html" data-local="../website/mmf.html">MMF</a>, un format nouveau, né ici, qui garde chaque note avec son nom et son accord exacts. <b>Pas besoin de vous y connaître en informatique</b> : vous ouvrez la page et l’application vous guide pas à pas.</span>
     </p>
     <div class="hero-links">
       <a class="btn-main" id="btn-demo" href="../apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="tr">▶ L’écouter maintenant — gratuit</span></a>
@@ -225,32 +227,47 @@
   <p><span class="tr">Choisissez le vôtre : chaque chemin a ses supports et son point de départ.</span></p>
   <div class="apps caminos">
     <div class="app prod" style="--c:var(--teal)">
+      <div class="cam-l">
       <div class="tag"><span class="tr">École primaire</span></div>
       <h3><span class="tr">À l’école : l’enseignant qui n’est pas musicien</span></h3>
+      <div class="launch">
+        <a class="btn-launch" href="../suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="tr">▶ Voir les leçons</span></a>
+        <a class="btn-launch" href="colegios.html" style="--c:var(--gold)"><span class="tr">Programme pour les écoles →</span></a>
+      </div>
+      </div>
+      <div class="cam-r">
       <p><span class="tr">À l’école primaire, un seul enseignant donne toutes les matières. Avec Music Motion, il peut aussi donner le cours de musique sans formation musicale : des leçons de 50 minutes prêtes à l’emploi, avec le guide pas à pas et une fiche pour que les parents jouent à la maison avec leurs enfants.</span></p>
       <ul>
         <li><span class="tr">Un ordinateur portable ou une tablette et deux haut-parleurs suffisent : le coût est minime</span></li>
         <li><span class="tr">Une proposition aussi pour la pédagogie musicale : mémoires, stages ou projets dans les écoles</span></li>
       </ul>
-      <div class="launch">
-        <a class="btn-launch" href="../suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="tr">▶ Voir les leçons</span></a>
-        <a class="btn-launch" href="colegios.html" style="--c:var(--gold)"><span class="tr">Programme pour les écoles →</span></a>
       </div>
     </div>
     <div class="app prod" style="--c:var(--gold)">
+      <div class="cam-l">
       <div class="tag"><span class="tr">Pour tous</span></div>
       <h3><span class="tr">Pas à pas : découvrir les applications</span></h3>
+      <div class="launch">
+        <a class="btn-launch" href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="tr">▶ Commencer par l’exercice 1</span></a>
+      </div>
+      </div>
+      <div class="cam-r">
       <p><span class="tr">Des exercices guidés pour découvrir le clavier, la partition, la console et l’accompagnement, l’un après l’autre et à votre rythme. Rien à savoir au préalable.</span></p>
       <ul>
         <li><span class="tr">Chaque exercice en page web et en PDF, en cinq langues</span></li>
       </ul>
-      <div class="launch">
-        <a class="btn-launch" href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="tr">▶ Commencer par l’exercice 1</span></a>
       </div>
     </div>
     <div class="app prod" style="--c:var(--violet)">
+      <div class="cam-l">
       <div class="tag"><span class="tr">École de musique</span></div>
       <h3><span class="tr">Pour les musiciens : harmonie, contrepoint, orchestration et composition</span></h3>
+      <div class="launch">
+        <a class="btn-launch" href="suite/coach.html" data-local="../website/coach.html"><span class="tr">▶ Découvrir le Coach</span></a>
+        <a class="btn-launch" href="../apps/mm-coach.html" data-local="../_BASE/mm-coach.html" style="--c:var(--blue)"><span class="tr">Ouvrir le Coach →</span></a>
+      </div>
+      </div>
+      <div class="cam-r">
       <p><span class="tr">Pour les élèves des écoles de musique et des conservatoires, et pour leurs professeurs. Le Coach accompagne l’écriture étape par étape — mélodies, duos, trios et quatuors — avec les règles du contrepoint, et dans le <b>Salieri Atelier</b> le maître exigeant de la suite enseigne le contrepoint, l’harmonie, l’orchestration et la direction d’orchestre.</span></p>
       <ul>
         <li><span class="tr">Le coffre d’orchestration : tessiture, caractère et dynamique de chaque instrument</span></li>
@@ -258,9 +275,6 @@
         <li><span class="tr">La <a href="../suite/armonia-maquina.html" data-local="../website/armonia-maquina.html">machine d’harmonie</a> : choral, mélodie accompagnée et piano, du modal au jazz</span></li>
         <li><span class="tr"><a href="../suite/rk-mezclador.html" data-local="../website/rk-mezclador.html">Orchestration</a> : les 314 exemples de Rimski-Korsakov par instrument, et la <a href="../suite/conductor/" data-local="../website/conductor/index.html">direction d’orchestre</a></span></li>
       </ul>
-      <div class="launch">
-        <a class="btn-launch" href="suite/coach.html" data-local="../website/coach.html"><span class="tr">▶ Découvrir le Coach</span></a>
-        <a class="btn-launch" href="../apps/mm-coach.html" data-local="../_BASE/mm-coach.html" style="--c:var(--blue)"><span class="tr">Ouvrir le Coach →</span></a>
       </div>
     </div>
   </div>

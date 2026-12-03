@@ -47,7 +47,9 @@
 .puertas .app.ancho{grid-column:1/-1}
 .puertas .app.ninos img{grid-row:1/span 4;width:96px;height:96px;border-radius:22px}
 @media(max-width:640px){.puertas .app.ninos{grid-template-columns:1fr}.puertas .app.ninos img{grid-row:auto;width:72px;height:72px}}
-.caminos{grid-template-columns:repeat(3,1fr)}
+.caminos{grid-template-columns:1fr}
+/* 2026-12-03 Mario: los tres caminos en fichas horizontales — a la izquierda quién eres y el botón; a la derecha qué encuentras */
+@media(min-width:901px){.caminos .app{display:grid;grid-template-columns:minmax(240px,32%) 1fr;column-gap:32px;align-items:start}.caminos .cam-r>p:first-child{margin-top:0}}
 .caminos .app h3{font-size:1.12rem}
 .caminos .app p,.caminos .app li{font-size:var(--fs-sm)}
 @media(max-width:900px){.caminos{grid-template-columns:1fr}}
@@ -131,8 +133,8 @@
       <span class="en">What the <span class="hl">ear</span> sings, the&nbsp;<span class="hl">formula</span> writes.</span>
     </h1>
     <p class="lead">
-      <span class="es">Tocas en el teclado de tu computadora y la música se escribe sola, afinada como la escucha tu oído. <b>No necesitas saber de informática</b>: abres la página y la aplicación te guía paso a paso.</span>
-      <span class="en">You play on your computer keyboard and the music writes itself, tuned the way your ear hears it. <b>You don’t need to know about computers</b>: you open the page and the app guides you step by step.</span>
+      <span class="es">Tocas en el teclado de tu computadora y la música se escribe sola, afinada como la escucha tu oído. Y se guarda en <a href="suite/mmf.html" data-local="../website/mmf.html">MMF</a>, un formato nuevo, nacido aquí, que conserva cada nota con su nombre y su afinación exactos. <b>No necesitas saber de informática</b>: abres la página y la aplicación te guía paso a paso.</span>
+      <span class="en">You play on your computer keyboard and the music writes itself, tuned the way your ear hears it. And it is saved as <a href="suite/mmf.html" data-local="../website/mmf.html">MMF</a>, a new format, born here, that keeps every note with its exact name and tuning. <b>You don’t need to know about computers</b>: you open the page and the app guides you step by step.</span>
     </p>
     <div class="hero-links">
       <a class="btn-main" id="btn-demo" href="apps/mmk-demo.html" data-local="../_BASE/mmk-scorekeyboard.html"><span class="es">▶ Escúchalo ahora — gratis</span><span class="en">▶ Hear it now — free</span></a>
@@ -225,32 +227,47 @@
   <p><span class="es">Elige el tuyo: cada camino tiene sus materiales y su punto de partida.</span><span class="en">Pick yours: each path has its own materials and its own starting point.</span></p>
   <div class="apps caminos">
     <div class="app prod" style="--c:var(--teal)">
+      <div class="cam-l">
       <div class="tag"><span class="es">Escuela primaria</span><span class="en">Primary school</span></div>
       <h3><span class="es">En la escuela: el maestro que no es músico</span><span class="en">At school: the teacher who is not a musician</span></h3>
+      <div class="launch">
+        <a class="btn-launch" href="suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="es">▶ Ver las clases</span><span class="en">▶ See the lessons</span></a>
+        <a class="btn-launch" href="colegios.html" style="--c:var(--gold)"><span class="es">Programa para colegios →</span><span class="en">Schools programme →</span></a>
+      </div>
+      </div>
+      <div class="cam-r">
       <p><span class="es">En primaria un solo maestro da todas las materias. Con Music Motion puede dar también la clase de música sin formación musical: clases de 50 minutos listas para usar, con la guía paso a paso y una hoja para que los padres jueguen en casa con sus hijos.</span><span class="en">In primary school one teacher teaches every subject. With Music Motion they can teach music too, with no musical training: ready-to-use 50-minute lessons, with a step-by-step guide and a sheet so parents can play along at home with their children.</span></p>
       <ul>
         <li><span class="es">Basta un portátil o una tableta y unos parlantes: el gasto es mínimo</span><span class="en">A laptop or a tablet and a pair of speakers are enough: the cost is minimal</span></li>
         <li><span class="es">Una propuesta también para la pedagogía musical: tesis, prácticas o proyectos en escuelas</span><span class="en">Also a proposal for music education studies: theses, teaching practice or school projects</span></li>
       </ul>
-      <div class="launch">
-        <a class="btn-launch" href="suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="es">▶ Ver las clases</span><span class="en">▶ See the lessons</span></a>
-        <a class="btn-launch" href="colegios.html" style="--c:var(--gold)"><span class="es">Programa para colegios →</span><span class="en">Schools programme →</span></a>
       </div>
     </div>
     <div class="app prod" style="--c:var(--gold)">
+      <div class="cam-l">
       <div class="tag"><span class="es">Para todos</span><span class="en">For everyone</span></div>
       <h3><span class="es">Paso a paso: descubrir las aplicaciones</span><span class="en">Step by step: discovering the apps</span></h3>
+      <div class="launch">
+        <a class="btn-launch" href="suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="es">▶ Empezar por el ejercicio 1</span><span class="en">▶ Start with exercise 1</span></a>
+      </div>
+      </div>
+      <div class="cam-r">
       <p><span class="es">Ejercicios guiados para conocer el teclado, la partitura, la consola y el acompañamiento, uno detrás de otro y a tu ritmo. No hace falta saber nada antes.</span><span class="en">Guided exercises to get to know the keyboard, the score, the console and accompaniment, one after another and at your own pace. Nothing to know beforehand.</span></p>
       <ul>
         <li><span class="es">Cada ejercicio en página y en PDF, en cinco idiomas</span><span class="en">Each exercise as a page and as a PDF, in five languages</span></li>
       </ul>
-      <div class="launch">
-        <a class="btn-launch" href="suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="es">▶ Empezar por el ejercicio 1</span><span class="en">▶ Start with exercise 1</span></a>
       </div>
     </div>
     <div class="app prod" style="--c:var(--violet)">
+      <div class="cam-l">
       <div class="tag"><span class="es">Escuela de música</span><span class="en">Music school</span></div>
       <h3><span class="es">Para músicos: armonía, contrapunto, orquestación y composición</span><span class="en">For musicians: harmony, counterpoint, orchestration and composition</span></h3>
+      <div class="launch">
+        <a class="btn-launch" href="suite/coach.html" data-local="../website/coach.html"><span class="es">▶ Conocer el Coach</span><span class="en">▶ Meet the Coach</span></a>
+        <a class="btn-launch" href="apps/mm-coach.html" data-local="../_BASE/mm-coach.html" style="--c:var(--blue)"><span class="es">Abrir el Coach →</span><span class="en">Open the Coach →</span></a>
+      </div>
+      </div>
+      <div class="cam-r">
       <p><span class="es">Para estudiantes de escuelas de música y conservatorios, y para sus profesores. El Coach acompaña la escritura por etapas —melodías, dúos, tríos y cuartetos— con las reglas del contrapunto, y en el <b>Salieri Atelier</b> el maestro exigente de la suite enseña contrapunto, armonía, orquestación y dirección.</span><span class="en">For students at music schools and conservatoires, and for their teachers. The Coach guides your writing stage by stage — melodies, duos, trios and quartets — with the rules of counterpoint, and in the <b>Salieri Atelier</b> the suite's demanding master teaches counterpoint, harmony, orchestration and conducting.</span></p>
       <ul>
         <li><span class="es">El cofre de orquestación: registro, carácter y dinámica de cada instrumento</span><span class="en">The orchestration chest: range, character and dynamics of each instrument</span></li>
@@ -258,9 +275,6 @@
         <li><span class="es">La <a href="suite/armonia-maquina.html" data-local="../website/armonia-maquina.html">máquina de armonía</a>: coral, melodía acompañada y piano, de lo modal al jazz</span><span class="en">The <a href="suite/armonia-maquina.html" data-local="../website/armonia-maquina.html">harmony machine</a>: chorale, accompanied melody and piano, from modal to jazz</span></li>
         <li><span class="es"><a href="suite/rk-mezclador.html" data-local="../website/rk-mezclador.html">Orquestación</a>: los 314 ejemplos de Rimsky-Korsakov por instrumento, y la <a href="suite/conductor/" data-local="../website/conductor/index.html">dirección de orquesta</a></span><span class="en"><a href="suite/rk-mezclador.html" data-local="../website/rk-mezclador.html">Orchestration</a>: Rimsky-Korsakov's 314 examples by instrument, and <a href="suite/conductor/" data-local="../website/conductor/index.html">conducting</a></span></li>
       </ul>
-      <div class="launch">
-        <a class="btn-launch" href="suite/coach.html" data-local="../website/coach.html"><span class="es">▶ Conocer el Coach</span><span class="en">▶ Meet the Coach</span></a>
-        <a class="btn-launch" href="apps/mm-coach.html" data-local="../_BASE/mm-coach.html" style="--c:var(--blue)"><span class="es">Abrir el Coach →</span><span class="en">Open the Coach →</span></a>
       </div>
     </div>
   </div>
