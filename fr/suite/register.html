@@ -16,6 +16,32 @@
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte · Register Response (mismo modelo que keyboard.html) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.kb-h2{margin:44px 0 0}
+.kb-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+@media(max-width:1000px){.kb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kb-cards{grid-template-columns:1fr}}
+.kb-card{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:9px}
+.kb-card b{font-size:1.08rem;color:var(--text)}.kb-card p{margin:0;font-size:var(--fs-sm);max-width:none;flex-grow:1}
+.kb-card a{font-family:var(--ff-mono);font-size:.82rem;color:var(--blue);text-decoration:none}
+.kb-card-img{display:block;height:78px;width:auto;max-width:100%;object-fit:contain;object-position:left;border-radius:6px;border:1px solid var(--border);background:#e9dcb9}
+details.kb-fold{margin-top:34px}
+details.kb-fold>summary{cursor:pointer;font-family:var(--ff-display);font-weight:700;font-size:1.35rem;color:var(--text);list-style:none}
+details.kb-fold>summary::-webkit-details-marker{display:none}
+details.kb-fold>summary::after{content:" ▸";color:var(--blue)}details.kb-fold[open]>summary::after{content:" ▾"}
+.kb-card-img.big{height:150px;background:none;border:0}
+.kb-card-img.wide{height:auto;width:100%;background:none}
+.kb-cards{grid-template-columns:1fr!important;gap:14px}
+.kb-card{display:grid!important;grid-template-columns:340px 1fr;gap:22px!important;align-items:center}
+.kb-med{display:flex;justify-content:center;align-items:center}.kb-txt{display:flex;flex-direction:column;gap:8px}
+.kb-med .kb-card-img{height:auto;width:100%}
+@media(max-width:700px){.kb-card{grid-template-columns:1fr}}
+.kb-med img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--border)}
+.kb-bridge{margin:30px 0 0;max-width:none}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/suite/register.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/suite/register.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/suite/register.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/suite/register.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/suite/register.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/suite/register.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -51,24 +77,49 @@
 
 <section style="border-bottom:none">
   <a class="backlink" href="index.html#apps">← <span class="tr">Retour à la suite</span></a>
+  <!-- 2026-12-03 Duarte: para quien diseña sonidos — partir del banco, moldear el registro, darle carácter, guardarlo y oírlo en la obra; lo técnico, plegado. Antes: _HISTORY/sitio — antes de Register Duarte 2026-12-03/ -->
+  <div class="kb-hero">
+  <div>
   <div class="app-eyebrow">⊞ Register Response</div>
   <h1>
     
-    <span class="tr">La réponse du registre.</span>
+    <span class="tr">Votre instrument, avec votre son.</span>
   </h1>
   <p class="lead">
     
-    <span class="tr">Un banc d’essai du timbre et du registre : explorez comment chaque registre de l’instrument répond sur toute l’étendue du clavier, et concevez les presets qu’utilisent ensuite le Keyboard et la Console. Parcourez l’instrument <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-octave" target="_blank" rel="noopener" title="Le livre — pour aller plus loin">octave</a> par octave : chaque note sonne en <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener" title="Le livre — pour aller plus loin">accord pythagoricien</a>.</span>
+    <span class="tr">Register Response est l’atelier du son de la suite : vous prenez un instrument de la banque, vous l’écoutez du grave à l’aigu et vous le façonnez jusqu’à ce qu’il sonne comme vous l’entendez intérieurement. Vous l’enregistrez sous votre propre nom, et toute votre œuvre sonne avec lui.</span>
   </p>
-
   <div class="launch">
-    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">▶ <span class="tr">Ouvrir le Cosmic Keyboard®</span></a>
+    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">⊞ <span class="tr">Ouvrir la suite complète</span></a>
   </div>
-  <div class="note">
-    
-    <span class="tr">Il partage la liste des instruments avec la Console et le Keyboard par <b>mm-sync</b> : servez-le avec le reste depuis un seul <span class="mono">localhost</span>.</span>
+  </div>
+  <figure class="kb-hero-img"><img src="../../suite/media/rr/rr-hero.webp" alt="" width="1000" height="747"></figure>
   </div>
 
+  <h2 class="kb-h2"><span class="tr">Ce que vous pouvez faire</span></h2>
+  <div class="kb-cards">
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/rr/rr-partir.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Partir d’un instrument de la banque</span></b>
+      <p><span class="tr">Vous ne partez pas de zéro : la banque contient 45 instruments, classés par familles. Vous en choisissez un et l’écoutez sur toute son étendue, de la note la plus grave à la plus aiguë.</span></p>
+      <a href="#design"><span class="tr">Comment commencer →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/rr/rr-registro.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Façonner sa respiration dans chaque registre</span></b>
+      <p><span class="tr">Un instrument ne sonne pas pareil dans le grave et dans l’aigu. Les courbes vous laissent décider, zone par zone, combien de corps il a, combien de souffle s’entend, combien il brille, à quelle vitesse il parle et combien il vibre.</span></p>
+      <a href="#cada-knob"><span class="tr">Ce que fait chaque courbe →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/rr/rr-caracter.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Lui donner son caractère</span></b>
+      <p><span class="tr">Les boutons sont le caractère de l’instrument, expliqués sans jargon : le souffle, la brillance qui passe, la consonne par laquelle commence la note et la « gorge » —ce qui fait qu’un hautbois dit « è » et un cor dit « o ».</span></p>
+      <a href="#cada-knob"><span class="tr">Ce que fait chaque bouton →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/rr/rr-guardar.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">L’enregistrer et l’entendre dans votre œuvre</span></b>
+      <p><span class="tr">Vous lui donnez un nom —oboe_scuro n’écrase pas oboe— et vous l’enregistrez dans votre liste. Avec Send to Score, chaque canal de votre partition qui utilise cet instrument sonne aussitôt avec votre version, et il apparaît aussi dans la Console et le Keyboard.</span></p>
+      <a href="#a-donde-va"><span class="tr">Où il va →</span></a></div></div>
+  </div>
+
+  <p class="kb-bridge"><span class="tr">C’est un synthétiseur, pas un échantillonneur : chaque son est un ensemble de nombres que le moteur interprète, toujours en accord pythagoricien. Plus bas, le pas à pas, un exemple complet et chaque bouton.</span></p>
+
+  <details class="kb-fold">
+  <summary><span class="tr">Toutes les fonctions, une par une</span></summary>
   <div class="specs">
 
     <div class="spec">
@@ -97,6 +148,7 @@
     </div>
 
   </div>
+  </details>
 </section>
 
 <section id="howto">
@@ -134,7 +186,7 @@
     <li><span class="tr"><b>Enregistrez-le</b> — <b>Save preset to list</b> : il rejoint votre liste active, cet instrument seulement (un <i>name</i> différent conserve l’original — <span class="mono">oboe_scuro</span> n’écrase pas <span class="mono">oboe</span>). <b>Download .txt</b> : un fichier sur votre ordinateur avec le son complet. <b>Export list…</b> : toute votre liste sous forme de <span class="mono">mm-presets-&lt;name&gt;.js</span>, le format que comprend toute la suite.</span></li>
   </ol>
 
-  <h1 style="font-size:1.3em;margin-top:34px"><span class="tr">Où va-t-il ? — vers le Score</span></h1>
+  <h1 id="a-donde-va" style="font-size:1.3em;margin-top:34px"><span class="tr">Où va-t-il ? — vers le Score</span></h1>
   <p>
     
     <span class="tr"><b>▶ Send to Score</b> envoie le preset en direct. Le Score est le <b>propriétaire de la liste des instruments</b> : il le reçoit et le diffuse à la Console et au Keyboard. La conséquence : <b>chaque canal de votre partition qui utilise cet instrument se met à sonner avec votre version, instantanément</b> — rien à recharger. <b>Save preset to list</b> le diffuse aussi à l’enregistrement.</span>
@@ -148,7 +200,7 @@
     <span class="tr"><b>Exemple :</b> « Je veux un hautbois plus sombre pour mon adagio. » Choisissez <span class="mono">Oboe</span> → baissez <i>brightness</i> dans le médium et l’aigu et ajoutez une touche d’<i>air</i> dans le grave → écoutez avec <b>note</b> à travers les registres → <i>name</i> : <span class="mono">oboe_scuro</span> → <b>Save preset to list</b> (il a déjà voyagé jusqu’au Score) → sur le canal de hautbois de votre partition, choisissez <span class="mono">oboe_scuro</span> → votre adagio sonne avec votre hautbois. <b>Export list…</b> et ce son est à vous pour toujours, dans n’importe quelle session.</span>
   </div>
 
-  <h1 style="font-size:1.3em;margin-top:34px"><span class="tr">Ce que fait chaque bouton rotatif — sans jargon</span></h1>
+  <h1 id="cada-knob" style="font-size:1.3em;margin-top:34px"><span class="tr">Ce que fait chaque bouton rotatif — sans jargon</span></h1>
   <div class="specs">
     <div class="spec">
       <h3>Response</h3>
@@ -205,6 +257,10 @@
   <span class="foot-rights">© 2001–2026 Music Motion · <a href="../contacto.html#marcas"><span class="tr">Marques déposées</span></a> · <a href="../contacto.html#aviso-legal"><span class="tr">Mentions légales</span></a></span>
 </footer>
 
+<script>/* 2026-12-03: un enlace a una función plegada abre su bloque */
+(function(){function go(h){var t=h&&document.getElementById(h.slice(1));if(!t)return;var d=t.closest('details');if(d)d.open=true;setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});},30);}
+document.querySelectorAll('a[data-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));go(a.getAttribute('href'));});});
+if(location.hash)go(location.hash);})();</script>
 <script src="../../suite/mm-theme.js"></script>
 <script src="../../suite/site.js"></script>
 
