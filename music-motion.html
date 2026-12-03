@@ -31,6 +31,12 @@
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte: primera pantalla con imagen (mismo modelo que keyboard/score/coach) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/music-motion.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/music-motion.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/music-motion.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/music-motion.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/music-motion.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/music-motion.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -67,15 +73,52 @@
 <!-- ───────────── PRESENTACIÓN ───────────── -->
 <section id="inicio">
   <a class="backlink" href="index.html">← <span class="es">Inicio</span><span class="en">Home</span></a>
+  <div class="kb-hero">
+  <div>
   <div class="eyebrow"><span class="es">Qué es Music Motion</span><span class="en">What Music Motion is</span></div>
   <h1>
     <span class="es">Sentir primero, <span class="hl">nombrar después</span>.</span>
     <span class="en">Feel first, <span class="hl">name later</span>.</span>
   </h1>
   <p class="lead">
-    <span class="es">Music Motion nace en el atril: de años de afinar de oído en la orquesta, donde un sostenido nunca fue un bemol y donde la afinación no se calcula, se escucha. Es una familia de herramientas construida sobre esa práctica, para que suene en el navegador lo que el oído ya sabe.</span>
-    <span class="en">Music Motion was born at the music stand: from years of tuning by ear in the orchestra, where a sharp was never a flat and where intonation is not calculated but heard. It is a family of tools built on that practice, so that the browser sounds the way the ear already knows.</span>
+    <span class="es">Si afinas de oído —con la voz, con un violín, en un coro—, ya sabes que un sostenido no es un bemol y que la afinación no se calcula: se escucha. Music Motion nace de esa práctica, de años de atril en la orquesta, y la lleva al navegador para que suene lo que tu oído ya sabe.</span>
+    <span class="en">If you tune by ear —with your voice, a violin, in a choir—, you already know that a sharp is not a flat and that intonation is not calculated: it is heard. Music Motion comes from that practice, from years at the orchestra’s music stand, and brings it to the browser so that what your ear already knows can sound.</span>
   </p>
+  </div>
+  <figure class="kb-hero-img"><img src="media/mm-orquesta.webp" alt="" width="1000" height="747"></figure>
+  </div>
+</section>
+
+<!-- ───────────── PARA QUIÉN / CÓMO ───────────── -->
+<section id="uso">
+  <div class="eyebrow"><span class="es">Para quién, y cómo</span><span class="en">For whom, and how</span></div>
+  <h2><span class="es">Del atril al navegador</span><span class="en">From the music stand to the browser</span></h2>
+  <p><span class="es">Para músicos de orquesta y de cámara que afinan de oído y quieren verlo escrito; para estudiantes que están formando ese oído; y, con el Coach, para quien quiere componer sin haber estudiado teoría.</span><span class="en">For orchestral and chamber musicians who tune by ear and want to see it written; for students who are forming that ear; and, with the Coach, for anyone who wants to compose without having studied theory.</span></p>
+
+  <div class="steps">
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="es">Una ayuda para enseñar música, en todos los niveles</span><span class="en">A help for teaching music, at every level</span></h3>
+      <p><span class="es">Music Motion quiere ser una herramienta para la educación musical: en la escuela primaria, donde el maestro que no es músico puede dar la clase con guías paso a paso; en las escuelas de música y los conservatorios, para la armonía, el contrapunto y la orquestación; y para quien aprende por su cuenta, a su propio ritmo.</span><span class="en">Music Motion aims to be a tool for music education: in primary school, where a teacher who is not a musician can give the lesson with step-by-step guides; in music schools and conservatories, for harmony, counterpoint and orchestration; and for anyone learning on their own, at their own pace.</span></p>
+      <p style="margin-top:8px;line-height:1.9"><a href="colegios.html"><span class="es">Para colegios →</span><span class="en">For schools →</span></a> · <a href="suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="es">Clases para el aula →</span><span class="en">Classroom lessons →</span></a> · <a href="suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="es">Ejercicios paso a paso →</span><span class="en">Step-by-step exercises →</span></a> · <a href="suite/seikilos-ninos.html" data-local="../website/seikilos-ninos.html"><span class="es">Seikilos para niños →</span><span class="en">Seikilos for children →</span></a> · <a href="suite/seikilos.html" data-local="../website/seikilos.html"><span class="es">Seikilos para el profesor →</span><span class="en">Seikilos for the teacher →</span></a></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="es">Nada que instalar</span><span class="en">Nothing to install</span></h3>
+      <p><span class="es">El afinador, el teclado y la suite se abren desde su dirección en el navegador: en la computadora, la tableta o el teléfono. Los primeros siete días son de bienvenida; después, un año completo cuesta 29 €.</span><span class="en">The tuner, the keyboard and the suite open from their address in the browser: on a computer, a tablet or a phone. The first seven days are welcome days; after that, a full year costs €29.</span></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="es">Se elige de oído</span><span class="en">Chosen by ear</span></h3>
+      <p><span class="es">El sonido se ajusta escuchando contra grabaciones reales, instrumento por instrumento, y sólo entonces queda escrito. Lo que todavía no pasó por el oído está marcado como pendiente, no escondido.</span><span class="en">The sound is adjusted by listening against real recordings, instrument by instrument, and only then written down. What has not yet passed the ear is marked as pending, not hidden.</span></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="es">Crece con la suite</span><span class="en">It grows with the suite</span></h3>
+      <p><span class="es">El sitio de la suite, su guía y su biblioteca de instrumentos se actualizan con cada versión. Lo que ya está listo se usa hoy; lo que está en construcción lo dice.</span><span class="en">The suite's site, guide and instrument library update with every version. What is ready is in use today; what is under construction says so.</span></p>
+    </div></div>
+  </div>
+
+  <div class="launch">
+    <a class="btn-main" href="index.html#productos"><span class="es">Ver las aplicaciones</span><span class="en">See the apps</span></a>
+    <a class="btn-launch" href="descargas.html" style="--c:var(--violet)"><span class="es">Descargas →</span><span class="en">Downloads →</span></a>
+  </div>
 </section>
 
 <!-- ───────────── LA IDEA ───────────── -->
@@ -133,37 +176,7 @@
   </div>
 </section>
 
-<!-- ───────────── PARA QUIÉN / CÓMO ───────────── -->
-<section id="uso">
-  <div class="eyebrow"><span class="es">Para quién, y cómo</span><span class="en">For whom, and how</span></div>
-  <h2><span class="es">Del atril al navegador</span><span class="en">From the music stand to the browser</span></h2>
-  <p><span class="es">Para músicos de orquesta y de cámara que afinan de oído y quieren verlo escrito; para estudiantes que están formando ese oído; y, con el Coach, para quien quiere componer sin haber estudiado teoría.</span><span class="en">For orchestral and chamber musicians who tune by ear and want to see it written; for students who are forming that ear; and, with the Coach, for anyone who wants to compose without having studied theory.</span></p>
 
-  <div class="steps">
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="es">Una ayuda para enseñar música, en todos los niveles</span><span class="en">A help for teaching music, at every level</span></h3>
-      <p><span class="es">Music Motion quiere ser una herramienta para la educación musical: en la escuela primaria, donde el maestro que no es músico puede dar la clase con guías paso a paso; en las escuelas de música y los conservatorios, para la armonía, el contrapunto y la orquestación; y para quien aprende por su cuenta, a su propio ritmo.</span><span class="en">Music Motion aims to be a tool for music education: in primary school, where a teacher who is not a musician can give the lesson with step-by-step guides; in music schools and conservatories, for harmony, counterpoint and orchestration; and for anyone learning on their own, at their own pace.</span></p>
-      <p style="margin-top:8px;line-height:1.9"><a href="colegios.html"><span class="es">Para colegios →</span><span class="en">For schools →</span></a> · <a href="suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="es">Clases para el aula →</span><span class="en">Classroom lessons →</span></a> · <a href="suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="es">Ejercicios paso a paso →</span><span class="en">Step-by-step exercises →</span></a> · <a href="suite/seikilos-ninos.html" data-local="../website/seikilos-ninos.html"><span class="es">Seikilos para niños →</span><span class="en">Seikilos for children →</span></a> · <a href="suite/seikilos.html" data-local="../website/seikilos.html"><span class="es">Seikilos para el profesor →</span><span class="en">Seikilos for the teacher →</span></a></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="es">Nada que instalar</span><span class="en">Nothing to install</span></h3>
-      <p><span class="es">El afinador, el teclado y la suite se abren desde su dirección en el navegador: en la computadora, la tableta o el teléfono. El sonido funciona por días de uso: 100 días por 10 €, o un año completo por 29 €; los primeros siete son de regalo.</span><span class="en">The tuner, the keyboard and the suite open from their address in the browser: on a computer, a tablet or a phone. The sound works by days of use: 100 days for €10, or a full year for €29; the first seven are free.</span></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="es">Se elige de oído</span><span class="en">Chosen by ear</span></h3>
-      <p><span class="es">El sonido se ajusta escuchando contra grabaciones reales, instrumento por instrumento, y sólo entonces queda escrito. Lo que todavía no pasó por el oído está marcado como pendiente, no escondido.</span><span class="en">The sound is adjusted by listening against real recordings, instrument by instrument, and only then written down. What has not yet passed the ear is marked as pending, not hidden.</span></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="es">Crece con la suite</span><span class="en">It grows with the suite</span></h3>
-      <p><span class="es">El sitio de la suite, su guía y su biblioteca de instrumentos se actualizan con cada versión. Lo que ya está listo se usa hoy; lo que está en construcción lo dice.</span><span class="en">The suite's site, guide and instrument library update with every version. What is ready is in use today; what is under construction says so.</span></p>
-    </div></div>
-  </div>
-
-  <div class="launch">
-    <a class="btn-main" href="index.html#productos"><span class="es">Ver las aplicaciones</span><span class="en">See the apps</span></a>
-    <a class="btn-launch" href="descargas.html" style="--c:var(--violet)"><span class="es">Descargas →</span><span class="en">Downloads →</span></a>
-  </div>
-</section>
 
 <section id="libro">
   <div class="eyebrow"><span class="es">Para profundizar</span><span class="en">Further reading</span></div>

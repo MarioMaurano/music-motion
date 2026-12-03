@@ -16,6 +16,32 @@
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte · Score (mismo modelo que keyboard.html) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.kb-h2{margin:44px 0 0}
+.kb-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+@media(max-width:1000px){.kb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kb-cards{grid-template-columns:1fr}}
+.kb-card{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:9px}
+.kb-card b{font-size:1.08rem;color:var(--text)}.kb-card p{margin:0;font-size:var(--fs-sm);max-width:none;flex-grow:1}
+.kb-card a{font-family:var(--ff-mono);font-size:.82rem;color:var(--blue);text-decoration:none}
+.kb-card-img{display:block;height:78px;width:auto;max-width:100%;object-fit:contain;object-position:left;border-radius:6px;border:1px solid var(--border);background:#e9dcb9}
+details.kb-fold{margin-top:34px}
+details.kb-fold>summary{cursor:pointer;font-family:var(--ff-display);font-weight:700;font-size:1.35rem;color:var(--text);list-style:none}
+details.kb-fold>summary::-webkit-details-marker{display:none}
+details.kb-fold>summary::after{content:" ▸";color:var(--blue)}details.kb-fold[open]>summary::after{content:" ▾"}
+.kb-card-img.big{height:150px;background:none;border:0}
+.kb-card-img.wide{height:auto;width:100%;background:none}
+.kb-cards{grid-template-columns:1fr!important;gap:14px}
+.kb-card{display:grid!important;grid-template-columns:340px 1fr;gap:22px!important;align-items:center}
+.kb-med{display:flex;justify-content:center;align-items:center}.kb-txt{display:flex;flex-direction:column;gap:8px}
+.kb-med .kb-card-img{height:auto;width:100%}
+@media(max-width:700px){.kb-card{grid-template-columns:1fr}}
+.kb-med img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--border)}
+.kb-bridge{margin:30px 0 0;max-width:none}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/suite/score.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/suite/score.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/suite/score.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/suite/score.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/suite/score.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/suite/score.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -52,32 +78,52 @@
 
 <section style="border-bottom:none">
   <a class="backlink" href="index.html#apps">← <span class="tr">Terug naar de suite</span></a>
+  <!-- 2026-12-03 Duarte: el lector primero (qué gana), las cuatro fichas, lo de músicos y el resto plegados. Antes: _HISTORY/sitio — antes de Score Duarte 2026-12-03/ -->
+  <div class="kb-hero">
+  <div>
   <div class="app-eyebrow">⊞ Score Editor</div>
   <h1>
     
-    <span class="tr">De partituur.</span>
+    <span class="tr">Wat je schrijft, klinkt zoals je het hoort.</span>
   </h1>
   <p class="lead">
     
-    <span class="tr">Je schrijft muziek per kanaal. Met het mini-keyboard in de TODAL-modus speel je op de toontrappen van de toonaard (in F groot klinkt trap IV automatisch als bes). Zelf maakt het geen klank — die komt van het Keyboard, live gesynchroniseerd.</span>
+    <span class="tr">Je schrijft de muziek op de partituur en hoort ze meteen, gestemd zoals een violist ze zou spelen en met de adem van een musicus: het ritardando van de frase, de fermate die wacht, de dynamiek die groeit. Zonder iets te installeren.</span>
   </p>
-
   <div class="launch">
-    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">▶ <span class="tr">Open het Cosmic Keyboard®</span></a>
-    <a class="btn-launch" href="score-shortcuts.html">⌨ <span class="tr">Sneltoetsen en interacties (afdrukbaar)</span></a>
+    <a class="btn-launch" href="../../apps/mm-score-page.html?demo&amp;file=../suite/demos/ravel-concierto-sol-2mov.mmf">▶ <span class="tr">Luister naar Ravel in de Score</span></a>
+    <a class="btn-launch" href="score-shortcuts.html">⌨ <span class="tr">Sneltoetsen om af te drukken</span></a>
+    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">⊞ <span class="tr">De volledige suite openen</span></a>
   </div>
-  <div class="note">
-    
-    <span class="tr">De Score maakt op zichzelf geen klank: hij stuurt zijn noten naar het Keyboard via <b>mm-sync</b>, en dat vraagt een gedeelde oorsprong. Serveer alles vanaf één en dezelfde <span class="mono">localhost</span>.</span>
+  </div>
+  <figure class="kb-hero-img"><img src="../../suite/media/sc/sc-hero.webp" alt="" width="1400" height="781"></figure>
   </div>
 
+  <h2 class="kb-h2"><span class="tr">Wat je kunt doen</span></h2>
+  <div class="kb-cards">
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/sc/sc-escribir.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Schrijven door te spelen</span></b>
+      <p><span class="tr">Je opent het minikeyboard en speelt met de letters van de computer: elke noot die je speelt, wordt genoteerd. Met TODAL speel je per trap en de toonsoort zet zelf de kruisen en mollen.</span></p>
+      <a href="#el-mini-keyboard-modo-todal" data-open><span class="tr">Hoe gebruik je het →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/sc/sc-oir.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Je werk horen zoals een musicus het zou spelen</span></b>
+      <p><span class="tr">De Score speelt wat geschreven staat met adem: de frase houdt in bij aankomst, de fermate houdt aan, de dynamiek gaat naar haar noot. Het klinkt niet als een machine.</span></p>
+      <a href="#asym-agog" data-open><span class="tr">Hoe gebruik je het →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/sc/sc-abrir.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Openen wat je al hebt</span></b>
+      <p><span class="tr">Je partituren uit Finale, MuseScore of Sibelius komen binnen als MusicXML (.xml of .mxl) of als MIDI, met hun aanduidingen, herhalingen en tekst.</span></p>
+      <a href="#abrir-un-mxl" data-open><span class="tr">Hoe gebruik je het →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/suite-compartes.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Het werk en de partijen afdrukken</span></b>
+      <p><span class="tr">Je kiest de instrumenten en het blad komt opgemaakt uit, klaar om af te drukken of als pdf te bewaren. Elke musicus krijgt zijn partij, met zijn naam en de titel op elk blad.</span></p>
+      <a href="#imprimir-y-sacar-las-partes" data-open><span class="tr">Hoe gebruik je het →</span></a></div></div>
+  </div>
+
+  <p class="kb-bridge"><span class="tr">Achter die vier dingen zit een editor bedacht door een orkestmusicus. Schrijf je muziek, open dan wat hem anders maakt; zoek je een bepaalde functie, ze staan allemaal verderop.</span></p>
+
+  <details class="kb-fold" open>
+  <summary><span class="tr">Voor musici: wat deze editor anders maakt</span></summary>
   <div class="specs">
-
-    <div class="spec">
-      <h3 id="escritura-por-canales"><span class="tr">Schrijven per kanaal</span></h3>
-      <p><span class="tr">Je componeert per kanaal —tot 32—, elk met een eigen instrument. CH10 is vast voorbehouden aan slagwerk. Per kanaal kun je het geluid uitzetten (mute) en de partij tonen of verbergen, om je op één stem tegelijk te concentreren.</span></p>
-    </div>
-
     <div class="spec">
       <h3 id="el-mini-keyboard-modo-todal"><span class="tr">Het mini-keyboard (TODAL-modus)</span></h3>
       <p><span class="tr">De strook onderaan, in drie zones: links hoe je speelt, in het midden de toetsen, rechts het kanaal waarin je schrijft. <b>WRITE</b> schrijft op de cursor en <b>LISTEN</b> laat alleen horen, zonder aan de partituur te raken. De WRITE-knop wisselt af tussen ✏ WRITE → TODAL PLAY → TODAL WRITE: in <strong>TODAL</strong> dragen de toetsen het opschrift van hun trap in de actieve toonaard, en dezelfde trap geeft altijd de juiste noot — daarom kan iemand zonder muzikale opleiding correct schrijven in elke toonaard, en kan een musicus componeren zonder piano te kunnen spelen. Daaronder de stemming: <b>System</b> (zuiver pythagorese Axiom · Tonal met posities), <b>Mode</b> (groot, of klein: natuurlijk, harmonisch en melodisch) en <b>Sens</b>, hoeveel de leidtoon verhoogd wordt. En in de rechterzone de kaart van het actieve kanaal met zijn volume en het raster van de 32, om met één klik van kanaal te wisselen.</span></p>
@@ -85,28 +131,8 @@
     </div>
 
     <div class="spec">
-      <h3 id="el-panel-dos-sistemas-a-la-vista"><span class="tr">Het Panel: twee systemen in beeld</span></h3>
-      <p><span class="tr">De knop <b>▭ PANEL</b> opent een tweede weergave onder de partituur, om twee dingen tegelijk te volgen: de solist en de bas, de stem die je overschrijft en de stem die je schrijft. De <b>CH chips</b> in de kop kiezen welke kanalen het Panel weerspiegelt —elk in zijn eigen kleur—, en als je schrijft in een kanaal dat er nog niet bij was, voegt het Panel het zelf toe. Het heeft een eigen zoom (Ctrl + scrollwiel) en wordt groter als je aan zijn balk trekt. <b>🎧 SOLO</b> vraagt de Console om die kanalen te isoleren en geeft de mengtafel terug zoals ze was wanneer je het uitzet; <b>🖨 PRINT VIEW</b> opent ze in de afdrukweergave. En het is niet alleen om naar te kijken: de rechtsklik werkt er ook in, met dezelfde editors als op het grote blad. Het Panel en het klavier wisselen elkaar af: het ene openen verbergt het andere.</span></p>
-    </div>
-
-    <div class="spec">
       <h3 id="armadura-automatica"><span class="tr">Automatische voortekening</span></h3>
       <p><span class="tr">Kies de grondtoon en de voortekening stelt zich vanzelf in. De spelling wordt diatonisch bepaald door de voortekening, met de trapaanduidingen in goud: je ziet de functie van elke noot, niet alleen haar naam.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="duraciones-y-silencios"><span class="tr">Duurwaarden en rusten</span></h3>
-      <p><span class="tr">Je bepaalt de duur van elke noot (van hele noot tot 64ste noot). Een tweede klik op dezelfde waarde maakt er een rust van, zodat je ritme en pauzes met hetzelfde gebaar schrijft. En met het <strong>numerieke toetsenblok</strong> kies je ze met één hand —van 1 (de kortste) tot 7 (de hele noot), het punt op de punttoets— volgens de gewoonte van notatieprogramma's.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="la-banda-flotante"><span class="tr">De zwevende strook</span></h3>
-      <p><span class="tr">De nootwaarden reizen met je mee: een zwevende strook met de duurwaarden, het punt, voorslagen en tuplets, die je meesleept naar waar je aan het schrijven bent. Trek ze uit tot een lijn of vouw ze op tot een blok — ze onthoudt waar je ze liet. Zo kun je componeren met het mini-keyboard gesloten, met de partituur over de volle pagina. Ze is ook een <strong>bewerkingstafel</strong>: op de geselecteerde noot breng je articulaties (staccato, accent, tenuto, marcato, fermate…) en dynamiek aan, zonder andere panelen te openen.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="notas-que-se-arrastran"><span class="tr">Noten naar de notenbalk slepen</span></h3>
-      <p><span class="tr">Pak een waarde uit de strook en laat ze los op de notenbalk: een spooknoot toont precies waar ze zal landen — lijn of tussenruimte volgens de sleutel van het kanaal, en de juiste tel van de maat — terwijl je ze op elke hoogte zacht hoort klinken. Kom je te laat in de maat binnen, dan vult de Score het gat met de juiste rusten, en de Coach (als hij wakker is) vertelt je waarom. Ook wat al geschreven staat, kan bewegen: één klik pakt de noot op, ze reist klinkend met de muis mee, en een tweede klik zet ze neer.</span></p>
     </div>
 
     <div class="spec">
@@ -133,6 +159,56 @@
     <div class="spec">
       <h3 id="la-obra-respira-antes-de-empezar"><span class="tr">Het werk ademt voordat het begint</span></h3>
       <p><span class="tr">Vroeger begon de muziek op hetzelfde moment als de klik: je drukte op play en de eerste noot kwam uit het niets. Nu, wanneer je <b>vanaf het begin</b> start, is er een kort moment stilte vóór de eerste klank — de adem die een dirigent neemt voordat hij de opmaat geeft. In het bestand verandert niets: de adem wordt aan de <b>klok</b> gegeven, niet aan de muziek, dus geen enkele noot verschuift en de maatindeling blijft intact. Vanuit het midden start play nog altijd onmiddellijk: dat is een sprong, geen inzet.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-acento-es-una-llegada"><span class="tr">Een accent is een aankomst, geen klap</span></h3>
+      <p><span class="tr">Een <b>accent</b> zonder eigen getal woog te zwaar: in een snelle groep kreeg het <b>13,6 dB</b> meer dan zijn buren en klonk het als een klap in plaats van als het rustpunt waar de groep naartoe gaat. En wat opviel, was niet het gewicht maar de <b>helderheid</b>: gemeten leverde het teken alleen 3,7 dB op, en 2,4 daarvan was de scherpte van de aanzet. Nu krijgt een accent zonder getal ongeveer <b>2 dB</b> meer dan zijn groep — een trede, geen sprong — en het teken alleen 1,3. Er is nog altijd een accent, het zet sneller en helderder in, maar het bedekt de noten met staccatopunt eromheen niet meer. Wat niet verandert, en goed is om te weten: een accent dat <b>al een eigen getal heeft</b> (de <b>Weight</b> in zijn pop-up) kijkt niet naar de nieuwe waarde en klinkt zoals je het liet; als een oud stuk te sterke accenten heeft, verbeter je ze teken per teken in hun pop-up. <b>Marcato</b> en <b>stress</b> blijven zoals ze waren.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="la-arcada-escrita-rige-el-tramo"><span class="tr">Een geschreven streekteken geldt tot het volgende</span></h3>
+      <p><span class="tr">Een <b>⊓</b> of een <b>V</b> schrijven corrigeert niet langer één enkele noot: het <b>opent een streek</b> die duurt tot het volgende teken in dat kanaal, en elke noot van dat traject wordt in dezelfde richting gespeeld. Een <b>geschreven rust onderbreekt die</b>, want over een rust ga je niet met de stok op de snaar. Zonder enig geschreven teken verandert er niets: de motor wisselt nog altijd per noot af, waarbij de legatoboog en de keten van overbindingen als <b>één</b> streek tellen. Waarvoor het dient: <b>de frase die terugkomt, wordt hetzelfde gespeeld</b>. Als je ⊓ schrijft aan het begin van de frase en ⊓ aan het begin van de herhaling, klinken beide met dezelfde streek, in plaats van te landen waar de telling ze toevallig brengt. Vroeger telde de motor <b>één streek per noot</b>, dus in een groep die je in één streek speelt, gebruikte hij er drie, en een paar maten verder was de richting omgekeerd. De streken bepaalt de speler, niet de nootwaarden: ze automatisch afleiden is geprobeerd en verworpen — in één en dezelfde passage staan groepen met een voorslag en zonder accent, en elke automatische regel heeft het bij sommige goed en bij andere fout.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="gesto"><span class="tr">Het gebaar van de noot</span></h3>
+      <p><span class="tr">In een gebalkte groep beslissen de Intelligent Beams zelf welke noot gewicht draagt. Op een losse noot —een aangehouden noot, een hele noot— deed niemand dat, en daarvoor dient het <b>gebaar</b>: de rij <b>Gesture</b> van de noteneditor biedt <b>&lt;</b> openbloeien, <b>&gt;</b> wegsterven, <b>&lt;&gt;</b> messa di voce, <b>&gt;º&lt;</b> omgekeerd —zakt in het midden en groeit terug, prachtig bij het koper— of <b>—</b> sostenuto, en de <b>º</b> brengt dat uiteinde tot niets. Rechtsklik op het teken om zijn editor te openen: wissel van gebaar zonder terug te gaan, spiegel het, verplaats het, zet het onder de notenbalk en bepaal hoeveel het stijgt en daalt — in stappen <i>relatief tot de dynamiek die daar geldt</i>, niet in absolute getallen. De motor schaalt het naar de werkelijke duur: op een achtste noot wordt het nauwelijks aangeduid, op een hele noot ontvouwt het zich helemaal. Niet te verwarren met <b>Pres</b>, dat de aanzet verschuift; het gebaar bepaalt wat er daarna gebeurt.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="reescritura-enarmonica"><span class="tr">Bis is geen c</span></h3>
+      <p><span class="tr">Op een gelijkzwevend <a href="https://musicmotionsuite.com/faq.html?lang=nl#temperado" title="Veelgestelde vragen">getempereerd</a> klavier zijn bis en c dezelfde toets. In <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener" title="Het boek — om verder te gaan">pythagorese stemming</a> niet: er ligt een komma tussen, en die komma zorgt ervoor dat een leidtoon naar boven trekt. Daarom heeft de Score geen knop die de ene schrijfwijze door de andere vervangt — er was er een gedurende enkele dagen in september en die is ingetrokken: hij behandelde twee verschillende klanken als één, en hij beschadigde bovendien de noot. Een noot schrijf je met haar eigen letter: voor een bis de noot <b>B</b> en de <b>♯</b> van de Acc-knoppen. Elke schrijfwijze heeft haar eigen verhouding in de pythagorese tabel, zodat die bis ook <b>klinkt</b> als een bis: een komma boven de c, waar het oor hem plaatst. En wanneer het stuk uit een <a href="https://musicmotionsuite.com/faq.html?lang=nl#midi" title="Veelgestelde vragen">MIDI</a>-bestand komt, leidt de <b>Player</b> bij het omzetten de schrijfwijzen af uit de voortekening.</span></p>
+    </div>
+  </div>
+  </details>
+
+  <details class="kb-fold">
+  <summary><span class="tr">Alle functies, een voor een</span></summary>
+  <div class="specs">
+    <div class="spec">
+      <h3 id="escritura-por-canales"><span class="tr">Schrijven per kanaal</span></h3>
+      <p><span class="tr">Je componeert per kanaal —tot 32—, elk met een eigen instrument. CH10 is vast voorbehouden aan slagwerk. Per kanaal kun je het geluid uitzetten (mute) en de partij tonen of verbergen, om je op één stem tegelijk te concentreren.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-panel-dos-sistemas-a-la-vista"><span class="tr">Het Panel: twee systemen in beeld</span></h3>
+      <p><span class="tr">De knop <b>▭ PANEL</b> opent een tweede weergave onder de partituur, om twee dingen tegelijk te volgen: de solist en de bas, de stem die je overschrijft en de stem die je schrijft. De <b>CH chips</b> in de kop kiezen welke kanalen het Panel weerspiegelt —elk in zijn eigen kleur—, en als je schrijft in een kanaal dat er nog niet bij was, voegt het Panel het zelf toe. Het heeft een eigen zoom (Ctrl + scrollwiel) en wordt groter als je aan zijn balk trekt. <b>🎧 SOLO</b> vraagt de Console om die kanalen te isoleren en geeft de mengtafel terug zoals ze was wanneer je het uitzet; <b>🖨 PRINT VIEW</b> opent ze in de afdrukweergave. En het is niet alleen om naar te kijken: de rechtsklik werkt er ook in, met dezelfde editors als op het grote blad. Het Panel en het klavier wisselen elkaar af: het ene openen verbergt het andere.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="duraciones-y-silencios"><span class="tr">Duurwaarden en rusten</span></h3>
+      <p><span class="tr">Je bepaalt de duur van elke noot (van hele noot tot 64ste noot). Een tweede klik op dezelfde waarde maakt er een rust van, zodat je ritme en pauzes met hetzelfde gebaar schrijft. En met het <strong>numerieke toetsenblok</strong> kies je ze met één hand —van 1 (de kortste) tot 7 (de hele noot), het punt op de punttoets— volgens de gewoonte van notatieprogramma's.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="la-banda-flotante"><span class="tr">De zwevende strook</span></h3>
+      <p><span class="tr">De nootwaarden reizen met je mee: een zwevende strook met de duurwaarden, het punt, voorslagen en tuplets, die je meesleept naar waar je aan het schrijven bent. Trek ze uit tot een lijn of vouw ze op tot een blok — ze onthoudt waar je ze liet. Zo kun je componeren met het mini-keyboard gesloten, met de partituur over de volle pagina. Ze is ook een <strong>bewerkingstafel</strong>: op de geselecteerde noot breng je articulaties (staccato, accent, tenuto, marcato, fermate…) en dynamiek aan, zonder andere panelen te openen.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="notas-que-se-arrastran"><span class="tr">Noten naar de notenbalk slepen</span></h3>
+      <p><span class="tr">Pak een waarde uit de strook en laat ze los op de notenbalk: een spooknoot toont precies waar ze zal landen — lijn of tussenruimte volgens de sleutel van het kanaal, en de juiste tel van de maat — terwijl je ze op elke hoogte zacht hoort klinken. Kom je te laat in de maat binnen, dan vult de Score het gat met de juiste rusten, en de Coach (als hij wakker is) vertelt je waarom. Ook wat al geschreven staat, kan bewegen: één klik pakt de noot op, ze reist klinkend met de muis mee, en een tweede klik zet ze neer.</span></p>
     </div>
 
     <div class="spec">
@@ -188,11 +264,6 @@
     <div class="spec">
       <h3 id="la-leccion-bloques-y-la-fila-ex"><span class="tr">De les: blokken en de Ex.-rij</span></h3>
       <p><span class="tr">Wanneer je een oefening van de Coach opent, schikken de 32 kanalen zich in acht blokken van vier stemmen en verschijnt boven de partituur een rij chips <b>Ex.1-8</b>: één klik en dat blok staat alleen, klinkend en gecentreerd, met de rest gedempt. Het is de weergave om aan één stem tegelijk te werken. <a href="coach.html">Het compositiespel →</a></span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="gesto"><span class="tr">Het gebaar van de noot</span></h3>
-      <p><span class="tr">In een gebalkte groep beslissen de Intelligent Beams zelf welke noot gewicht draagt. Op een losse noot —een aangehouden noot, een hele noot— deed niemand dat, en daarvoor dient het <b>gebaar</b>: de rij <b>Gesture</b> van de noteneditor biedt <b>&lt;</b> openbloeien, <b>&gt;</b> wegsterven, <b>&lt;&gt;</b> messa di voce, <b>&gt;º&lt;</b> omgekeerd —zakt in het midden en groeit terug, prachtig bij het koper— of <b>—</b> sostenuto, en de <b>º</b> brengt dat uiteinde tot niets. Rechtsklik op het teken om zijn editor te openen: wissel van gebaar zonder terug te gaan, spiegel het, verplaats het, zet het onder de notenbalk en bepaal hoeveel het stijgt en daalt — in stappen <i>relatief tot de dynamiek die daar geldt</i>, niet in absolute getallen. De motor schaalt het naar de werkelijke duur: op een achtste noot wordt het nauwelijks aangeduid, op een hele noot ontvouwt het zich helemaal. Niet te verwarren met <b>Pres</b>, dat de aanzet verschuift; het gebaar bepaalt wat er daarna gebeurt.</span></p>
     </div>
 
     <div class="spec">
@@ -269,11 +340,6 @@
     <div class="spec">
       <h3 id="editar-desde-el-panel-de-canales"><span class="tr">Bewerken vanuit het kanaalpaneel</span></h3>
       <p><span class="tr">Het kanaalpaneel was om naar te kijken: de rechtsklik-editors zaten allemaal op de hoofdpartituur, en om iets te verbeteren dat je daar zag, moest je terug naar het hoofdcanvas. Nu <b>werkt de rechtsklik ook in het paneel</b>, met precies dezelfde editors — noot, boog, dynamiek, gebaar, tuplet, tempo —, waarbij elke rij haar echte kanaal herkent en de pop-up onder de aanwijzer opent, precies waar je kijkt.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="reescritura-enarmonica"><span class="tr">Bis is geen c</span></h3>
-      <p><span class="tr">Op een gelijkzwevend <a href="https://musicmotionsuite.com/faq.html?lang=nl#temperado" title="Veelgestelde vragen">getempereerd</a> klavier zijn bis en c dezelfde toets. In <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener" title="Het boek — om verder te gaan">pythagorese stemming</a> niet: er ligt een komma tussen, en die komma zorgt ervoor dat een leidtoon naar boven trekt. Daarom heeft de Score geen knop die de ene schrijfwijze door de andere vervangt — er was er een gedurende enkele dagen in september en die is ingetrokken: hij behandelde twee verschillende klanken als één, en hij beschadigde bovendien de noot. Een noot schrijf je met haar eigen letter: voor een bis de noot <b>B</b> en de <b>♯</b> van de Acc-knoppen. Elke schrijfwijze heeft haar eigen verhouding in de pythagorese tabel, zodat die bis ook <b>klinkt</b> als een bis: een komma boven de c, waar het oor hem plaatst. En wanneer het stuk uit een <a href="https://musicmotionsuite.com/faq.html?lang=nl#midi" title="Veelgestelde vragen">MIDI</a>-bestand komt, leidt de <b>Player</b> bij het omzetten de schrijfwijzen af uit de voortekening.</span></p>
     </div>
 
     <div class="spec">
@@ -372,16 +438,6 @@
     </div>
 
     <div class="spec">
-      <h3 id="el-acento-es-una-llegada"><span class="tr">Een accent is een aankomst, geen klap</span></h3>
-      <p><span class="tr">Een <b>accent</b> zonder eigen getal woog te zwaar: in een snelle groep kreeg het <b>13,6 dB</b> meer dan zijn buren en klonk het als een klap in plaats van als het rustpunt waar de groep naartoe gaat. En wat opviel, was niet het gewicht maar de <b>helderheid</b>: gemeten leverde het teken alleen 3,7 dB op, en 2,4 daarvan was de scherpte van de aanzet. Nu krijgt een accent zonder getal ongeveer <b>2 dB</b> meer dan zijn groep — een trede, geen sprong — en het teken alleen 1,3. Er is nog altijd een accent, het zet sneller en helderder in, maar het bedekt de noten met staccatopunt eromheen niet meer. Wat niet verandert, en goed is om te weten: een accent dat <b>al een eigen getal heeft</b> (de <b>Weight</b> in zijn pop-up) kijkt niet naar de nieuwe waarde en klinkt zoals je het liet; als een oud stuk te sterke accenten heeft, verbeter je ze teken per teken in hun pop-up. <b>Marcato</b> en <b>stress</b> blijven zoals ze waren.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="la-arcada-escrita-rige-el-tramo"><span class="tr">Een geschreven streekteken geldt tot het volgende</span></h3>
-      <p><span class="tr">Een <b>⊓</b> of een <b>V</b> schrijven corrigeert niet langer één enkele noot: het <b>opent een streek</b> die duurt tot het volgende teken in dat kanaal, en elke noot van dat traject wordt in dezelfde richting gespeeld. Een <b>geschreven rust onderbreekt die</b>, want over een rust ga je niet met de stok op de snaar. Zonder enig geschreven teken verandert er niets: de motor wisselt nog altijd per noot af, waarbij de legatoboog en de keten van overbindingen als <b>één</b> streek tellen. Waarvoor het dient: <b>de frase die terugkomt, wordt hetzelfde gespeeld</b>. Als je ⊓ schrijft aan het begin van de frase en ⊓ aan het begin van de herhaling, klinken beide met dezelfde streek, in plaats van te landen waar de telling ze toevallig brengt. Vroeger telde de motor <b>één streek per noot</b>, dus in een groep die je in één streek speelt, gebruikte hij er drie, en een paar maten verder was de richting omgekeerd. De streken bepaalt de speler, niet de nootwaarden: ze automatisch afleiden is geprobeerd en verworpen — in één en dezelfde passage staan groepen met een voorslag en zonder accent, en elke automatische regel heeft het bij sommige goed en bij andere fout.</span></p>
-    </div>
-
-    <div class="spec">
       <h3 id="save-as-wav"><span class="tr">🔊 SAVE AS WAV — het stuk, of de gekozen maten, als audiobestand</span></h3>
       <p><span class="tr">In het menu <b>File</b>, onder PRINT / PDF. De Score heeft geen klank —de motor is het <b>Cosmic Keyboard</b>—, dus de Score <i>dirigeert</i>: hij vraagt het Keyboard om op te nemen, speelt het hele stuk of de maten van de <b>SELECT</b>-regio, en aan het eind wacht hij op de nagalm van de reverb en downloadt hij een <b>24-bit stereo-WAV</b> met de naam van het stuk (<span class="mono">Titel.wav</span> · <span class="mono">Titel - M2-M3.wav</span>). Het is een <b>live-opname</b>, geen conversie: exporteren duurt zo lang als de muziek. Ondertussen toont een kaart het logo dat zich met teal vult naarmate het stuk vordert —het ademt op de puls—, hoeveel er nog rest, welke maat er speelt en, aan het eind, de naam, de duur en de grootte van het bestand; <b>CANCEL</b> of Esc annuleren zonder te downloaden. Omdat <i>wat klinkt</i> wordt opgenomen, komt alles wat je tijdens het exporteren in de <b>Console</b> verschuift —faders, pan, mute, master, reverb— in het bestand terecht: het is een live mix. Wat je op het Keyboard speelt, komt er ook in. Is het Keyboard niet open, dan zegt de kaart het je en wordt er geen stilte opgenomen.</span></p>
     </div>
@@ -414,6 +470,7 @@
       <p><span class="tr">Vanuit de machine opent de Score met het <b>mini-keyboard dicht</b>; open het met zijn knop als je het nodig hebt. Op zichzelf geopend toont de Score de knop niet en blijft alles zoals altijd.</span></p>
     </div>
   </div>
+  </details>
 </section>
 
 </main>
@@ -425,6 +482,10 @@
   <span class="foot-rights">© 2001–2026 Music Motion · <a href="../contacto.html#marcas"><span class="tr">Gedeponeerde merken</span></a> · <a href="../contacto.html#aviso-legal"><span class="tr">Juridische informatie</span></a></span>
 </footer>
 
+<script>/* 2026-12-03: un enlace a una función plegada abre su bloque */
+(function(){function go(h){var t=h&&document.getElementById(h.slice(1));if(!t)return;var d=t.closest('details');if(d)d.open=true;setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});},30);}
+document.querySelectorAll('a[data-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));go(a.getAttribute('href'));});});
+if(location.hash)go(location.hash);})();</script>
 <script src="../../suite/mm-theme.js"></script>
 <script src="../../suite/site.js"></script>
 

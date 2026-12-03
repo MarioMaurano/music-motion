@@ -31,6 +31,12 @@
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte: primera pantalla con imagen (mismo modelo que keyboard/score/coach) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/music-motion.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/music-motion.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/music-motion.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/music-motion.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/music-motion.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/music-motion.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -67,6 +73,8 @@
 <!-- ───────────── PRESENTACIÓN ───────────── -->
 <section id="inicio">
   <a class="backlink" href="index.html">← <span class="tr">Start</span></a>
+  <div class="kb-hero">
+  <div>
   <div class="eyebrow"><span class="tr">Was Music Motion ist</span></div>
   <h1>
     
@@ -74,8 +82,43 @@
   </h1>
   <p class="lead">
     
-    <span class="tr">Music Motion ist am Notenpult entstanden: aus vielen Jahren des Stimmens nach Gehör im Orchester, wo ein Kreuz nie ein B war und wo Intonation nicht berechnet, sondern gehört wird. Es ist eine Familie von Werkzeugen, die auf dieser Praxis aufbaut, damit der Browser so klingt, wie das Gehör es schon kennt.</span>
+    <span class="tr">Wenn du nach Gehör stimmst —mit der Stimme, einer Geige, im Chor—, weißt du schon, dass ein Kreuz kein B ist und dass Intonation nicht berechnet wird: Sie wird gehört. Music Motion kommt aus dieser Praxis, aus Jahren am Pult im Orchester, und bringt sie in den Browser, damit klingt, was dein Ohr schon weiß.</span>
   </p>
+  </div>
+  <figure class="kb-hero-img"><img src="../media/mm-orquesta.webp" alt="" width="1000" height="747"></figure>
+  </div>
+</section>
+
+<!-- ───────────── PARA QUIÉN / CÓMO ───────────── -->
+<section id="uso">
+  <div class="eyebrow"><span class="tr">Für wen, und wie</span></div>
+  <h2><span class="tr">Vom Notenpult in den Browser</span></h2>
+  <p><span class="tr">Für Orchester- und Kammermusiker, die nach Gehör stimmen und es geschrieben sehen wollen; für Schüler, die dieses Gehör gerade ausbilden; und, mit dem Coach, für alle, die komponieren wollen, ohne Theorie studiert zu haben.</span></p>
+
+  <div class="steps">
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Eine Hilfe für den Musikunterricht, auf jeder Stufe</span></h3>
+      <p><span class="tr">Music Motion möchte ein Werkzeug für die Musikerziehung sein: in der Grundschule, wo eine Lehrkraft ohne musikalische Ausbildung den Unterricht mit Schritt-für-Schritt-Anleitungen geben kann; an Musikschulen und Konservatorien für Harmonielehre, Kontrapunkt und Orchestrierung; und für alle, die selbstständig lernen, im eigenen Tempo.</span></p>
+      <p style="margin-top:8px;line-height:1.9"><a href="colegios.html"><span class="tr">Für Schulen →</span></a> · <a href="../suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="tr">Unterrichtsstunden für die Klasse →</span></a> · <a href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="tr">Übungen Schritt für Schritt →</span></a> · <a href="suite/seikilos-ninos.html" data-local="../website/seikilos-ninos.html"><span class="tr">Seikilos für Kinder →</span></a> · <a href="suite/seikilos.html" data-local="../website/seikilos.html"><span class="tr">Seikilos für die Lehrkraft →</span></a></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Nichts zu installieren</span></h3>
+      <p><span class="tr">Das Stimmgerät, die Tastatur und die Suite öffnen sich über ihre Adresse im Browser: auf dem Computer, dem Tablet oder dem Handy. Die ersten sieben Tage sind Willkommenstage; danach kostet ein ganzes Jahr 29 €.</span></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Nach Gehör gewählt</span></h3>
+      <p><span class="tr">Der Klang wird durch Zuhören an echten Aufnahmen eingestellt, Instrument für Instrument, und erst danach aufgeschrieben. Was das Gehör noch nicht geprüft hat, wird als ausstehend markiert, nicht versteckt.</span></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Es wächst mit der Suite</span></h3>
+      <p><span class="tr">Die Website der Suite, die Anleitung und die Instrumentenbibliothek werden mit jeder Version aktualisiert. Was fertig ist, wird heute benutzt; was im Aufbau ist, sagt das auch.</span></p>
+    </div></div>
+  </div>
+
+  <div class="launch">
+    <a class="btn-main" href="index.html#productos"><span class="tr">Die Apps ansehen</span></a>
+    <a class="btn-launch" href="descargas.html" style="--c:var(--violet)"><span class="tr">Downloads →</span></a>
+  </div>
 </section>
 
 <!-- ───────────── LA IDEA ───────────── -->
@@ -133,37 +176,7 @@
   </div>
 </section>
 
-<!-- ───────────── PARA QUIÉN / CÓMO ───────────── -->
-<section id="uso">
-  <div class="eyebrow"><span class="tr">Für wen, und wie</span></div>
-  <h2><span class="tr">Vom Notenpult in den Browser</span></h2>
-  <p><span class="tr">Für Orchester- und Kammermusiker, die nach Gehör stimmen und es geschrieben sehen wollen; für Schüler, die dieses Gehör gerade ausbilden; und, mit dem Coach, für alle, die komponieren wollen, ohne Theorie studiert zu haben.</span></p>
 
-  <div class="steps">
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Eine Hilfe für den Musikunterricht, auf jeder Stufe</span></h3>
-      <p><span class="tr">Music Motion möchte ein Werkzeug für die Musikerziehung sein: in der Grundschule, wo eine Lehrkraft ohne musikalische Ausbildung den Unterricht mit Schritt-für-Schritt-Anleitungen geben kann; an Musikschulen und Konservatorien für Harmonielehre, Kontrapunkt und Orchestrierung; und für alle, die selbstständig lernen, im eigenen Tempo.</span></p>
-      <p style="margin-top:8px;line-height:1.9"><a href="colegios.html"><span class="tr">Für Schulen →</span></a> · <a href="../suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="tr">Unterrichtsstunden für die Klasse →</span></a> · <a href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="tr">Übungen Schritt für Schritt →</span></a> · <a href="suite/seikilos-ninos.html" data-local="../website/seikilos-ninos.html"><span class="tr">Seikilos für Kinder →</span></a> · <a href="suite/seikilos.html" data-local="../website/seikilos.html"><span class="tr">Seikilos für die Lehrkraft →</span></a></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Nichts zu installieren</span></h3>
-      <p><span class="tr">Das Stimmgerät, die Tastatur und die Suite öffnen sich über ihre Adresse im Browser: auf dem Computer, dem Tablet oder dem Handy. Der Klang funktioniert über Nutzungstage: 100 Tage für 10 € oder ein ganzes Jahr für 29 €; die ersten sieben sind kostenlos.</span></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Nach Gehör gewählt</span></h3>
-      <p><span class="tr">Der Klang wird durch Zuhören an echten Aufnahmen eingestellt, Instrument für Instrument, und erst danach aufgeschrieben. Was das Gehör noch nicht geprüft hat, wird als ausstehend markiert, nicht versteckt.</span></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Es wächst mit der Suite</span></h3>
-      <p><span class="tr">Die Website der Suite, die Anleitung und die Instrumentenbibliothek werden mit jeder Version aktualisiert. Was fertig ist, wird heute benutzt; was im Aufbau ist, sagt das auch.</span></p>
-    </div></div>
-  </div>
-
-  <div class="launch">
-    <a class="btn-main" href="index.html#productos"><span class="tr">Die Apps ansehen</span></a>
-    <a class="btn-launch" href="descargas.html" style="--c:var(--violet)"><span class="tr">Downloads →</span></a>
-  </div>
-</section>
 
 <section id="libro">
   <div class="eyebrow"><span class="tr">Zum Weiterlesen</span></div>

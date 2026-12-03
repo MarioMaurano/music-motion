@@ -31,6 +31,12 @@
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte: primera pantalla con imagen (mismo modelo que keyboard/score/coach) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/music-motion.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/music-motion.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/music-motion.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/music-motion.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/music-motion.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/music-motion.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -67,6 +73,8 @@
 <!-- ───────────── PRESENTACIÓN ───────────── -->
 <section id="inicio">
   <a class="backlink" href="index.html">← <span class="tr">Home</span></a>
+  <div class="kb-hero">
+  <div>
   <div class="eyebrow"><span class="tr">Wat Music Motion is</span></div>
   <h1>
     
@@ -74,8 +82,43 @@
   </h1>
   <p class="lead">
     
-    <span class="tr">Music Motion is geboren achter de lessenaar: uit jarenlang stemmen op het gehoor in het orkest, waar een kruis nooit een mol was en waar zuiverheid niet berekend maar gehoord wordt. Het is een familie van tools die op die praktijk is gebouwd, zodat de browser klinkt zoals het gehoor het al kent.</span>
+    <span class="tr">Als je op het gehoor stemt —met je stem, een viool, in een koor—, weet je al dat een kruis geen mol is en dat zuiverheid niet berekend wordt: ze wordt gehoord. Music Motion komt voort uit die praktijk, uit jaren aan de lessenaar in het orkest, en brengt ze naar de browser, zodat klinkt wat je oor al weet.</span>
   </p>
+  </div>
+  <figure class="kb-hero-img"><img src="../media/mm-orquesta.webp" alt="" width="1000" height="747"></figure>
+  </div>
+</section>
+
+<!-- ───────────── PARA QUIÉN / CÓMO ───────────── -->
+<section id="uso">
+  <div class="eyebrow"><span class="tr">Voor wie, en hoe</span></div>
+  <h2><span class="tr">Van de lessenaar naar de browser</span></h2>
+  <p><span class="tr">Voor orkest- en kamermuzikanten die op het gehoor stemmen en het geschreven willen zien; voor leerlingen die dat gehoor aan het vormen zijn; en, met de Coach, voor iedereen die wil componeren zonder theorie te hebben gestudeerd.</span></p>
+
+  <div class="steps">
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Een hulp om muziek te onderwijzen, op elk niveau</span></h3>
+      <p><span class="tr">Music Motion wil een hulpmiddel zijn voor muziekonderwijs: in de lagere school, waar een leerkracht die geen muzikant is de les kan geven met stapsgewijze gidsen; in muziekscholen en conservatoria, voor harmonie, contrapunt en orkestratie; en voor wie op eigen houtje leert, in zijn eigen tempo.</span></p>
+      <p style="margin-top:8px;line-height:1.9"><a href="colegios.html"><span class="tr">Voor scholen →</span></a> · <a href="../suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="tr">Lessen voor de klas →</span></a> · <a href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="tr">Oefeningen stap voor stap →</span></a> · <a href="suite/seikilos-ninos.html" data-local="../website/seikilos-ninos.html"><span class="tr">Seikilos voor kinderen →</span></a> · <a href="suite/seikilos.html" data-local="../website/seikilos.html"><span class="tr">Seikilos voor de leerkracht →</span></a></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Niets te installeren</span></h3>
+      <p><span class="tr">De stemapp, het klavier en de suite openen vanaf hun adres in de browser: op een computer, een tablet of een telefoon. De eerste zeven dagen zijn welkomstdagen; daarna kost een volledig jaar € 29.</span></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Op het gehoor gekozen</span></h3>
+      <p><span class="tr">De klank wordt afgesteld door te luisteren naar echte opnames, instrument per instrument, en pas daarna opgeschreven. Wat nog niet langs het gehoor is gepasseerd, wordt als voorlopig gemarkeerd, niet verborgen.</span></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Het groeit met de suite</span></h3>
+      <p><span class="tr">De site van de suite, de handleiding en de instrumentenbibliotheek worden met elke versie bijgewerkt. Wat klaar is, wordt vandaag gebruikt; wat nog in opbouw is, zegt dat ook.</span></p>
+    </div></div>
+  </div>
+
+  <div class="launch">
+    <a class="btn-main" href="index.html#productos"><span class="tr">Bekijk de apps</span></a>
+    <a class="btn-launch" href="descargas.html" style="--c:var(--violet)"><span class="tr">Downloads →</span></a>
+  </div>
 </section>
 
 <!-- ───────────── LA IDEA ───────────── -->
@@ -133,37 +176,7 @@
   </div>
 </section>
 
-<!-- ───────────── PARA QUIÉN / CÓMO ───────────── -->
-<section id="uso">
-  <div class="eyebrow"><span class="tr">Voor wie, en hoe</span></div>
-  <h2><span class="tr">Van de lessenaar naar de browser</span></h2>
-  <p><span class="tr">Voor orkest- en kamermuzikanten die op het gehoor stemmen en het geschreven willen zien; voor leerlingen die dat gehoor aan het vormen zijn; en, met de Coach, voor iedereen die wil componeren zonder theorie te hebben gestudeerd.</span></p>
 
-  <div class="steps">
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Een hulp om muziek te onderwijzen, op elk niveau</span></h3>
-      <p><span class="tr">Music Motion wil een hulpmiddel zijn voor muziekonderwijs: in de lagere school, waar een leerkracht die geen muzikant is de les kan geven met stapsgewijze gidsen; in muziekscholen en conservatoria, voor harmonie, contrapunt en orkestratie; en voor wie op eigen houtje leert, in zijn eigen tempo.</span></p>
-      <p style="margin-top:8px;line-height:1.9"><a href="colegios.html"><span class="tr">Voor scholen →</span></a> · <a href="../suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="tr">Lessen voor de klas →</span></a> · <a href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="tr">Oefeningen stap voor stap →</span></a> · <a href="suite/seikilos-ninos.html" data-local="../website/seikilos-ninos.html"><span class="tr">Seikilos voor kinderen →</span></a> · <a href="suite/seikilos.html" data-local="../website/seikilos.html"><span class="tr">Seikilos voor de leerkracht →</span></a></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Niets te installeren</span></h3>
-      <p><span class="tr">De stemapp, het klavier en de suite openen vanaf hun adres in de browser: op een computer, een tablet of een telefoon. De klank werkt met gebruiksdagen: 100 dagen voor € 10, of een volledig jaar voor € 29; de eerste zeven zijn gratis.</span></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Op het gehoor gekozen</span></h3>
-      <p><span class="tr">De klank wordt afgesteld door te luisteren naar echte opnames, instrument per instrument, en pas daarna opgeschreven. Wat nog niet langs het gehoor is gepasseerd, wordt als voorlopig gemarkeerd, niet verborgen.</span></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Het groeit met de suite</span></h3>
-      <p><span class="tr">De site van de suite, de handleiding en de instrumentenbibliotheek worden met elke versie bijgewerkt. Wat klaar is, wordt vandaag gebruikt; wat nog in opbouw is, zegt dat ook.</span></p>
-    </div></div>
-  </div>
-
-  <div class="launch">
-    <a class="btn-main" href="index.html#productos"><span class="tr">Bekijk de apps</span></a>
-    <a class="btn-launch" href="descargas.html" style="--c:var(--violet)"><span class="tr">Downloads →</span></a>
-  </div>
-</section>
 
 <section id="libro">
   <div class="eyebrow"><span class="tr">Om verder te lezen</span></div>

@@ -34,6 +34,12 @@ a.es,a.en{display:inline-block}[data-lang="es"] a.en,[data-lang="en"] a.es{displ
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte: primera pantalla con imagen (mismo modelo que keyboard/score/coach) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/descargas.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/descargas.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/descargas.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/descargas.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/descargas.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/descargas.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -70,15 +76,20 @@ a.es,a.en{display:inline-block}[data-lang="es"] a.en,[data-lang="en"] a.es{displ
 <!-- ───────────── DESCARGAS ───────────── -->
 <section id="inicio">
   <a class="backlink" href="index.html">← <span class="tr">Home</span></a>
+  <div class="kb-hero">
+  <div>
   <div class="eyebrow"><span class="tr">Downloads</span></div>
   <h1>
     
-    <span class="tr">Wat je kunt <span class="hl">downloaden</span>.</span>
+    <span class="tr">Neem de muziek mee <span class="hl">naar je tafel</span>.</span>
   </h1>
   <p class="lead">
     
-    <span class="tr">De hulpmiddelen van Music Motion leven in de browser: ze openen vanaf hun adres en er is niets te installeren. Hier download je de demonstratiewerken en de oefeningen, om te openen in de Score.</span>
+    <span class="tr">De applicaties worden niet geïnstalleerd: ze openen vanaf hun adres in de browser. Wat je wel meeneemt, zijn de werken en de oefeningen, om ze in de Score te openen, te beluisteren, te veranderen en er in je eigen tempo mee te leren.</span>
   </p>
+  </div>
+  <figure class="kb-hero-img"><img src="../media/de-hero.webp" alt="" width="1400" height="781"></figure>
+  </div>
   <!-- 2026-11-21 (nivel 14): qué hacer con lo que se baja -->
   <p style="margin:16px 0 4px"><b><span class="tr">Hoe je opent wat je downloadt</span></b></p>
   <ol style="margin:4px 0 0 20px;line-height:1.6">
@@ -104,7 +115,7 @@ a.es,a.en{display:inline-block}[data-lang="es"] a.en,[data-lang="en"] a.es{displ
   <div class="dl">
     <div class="who">ScoreSuite <span class="tr">(site)</span></div>
     <div class="what">
-      <p><span class="tr">De voorstelling van de zes apps, de gebruikshandleiding, de sneltoetsen en de instrumentenbibliotheek. De apps openen vanuit de browser en je gebruikt ze per dag: elke dag waarop je ze opent telt als één gebruiksdag, en de eerste zeven zijn gratis.</span></p>
+      <p><span class="tr">De voorstelling van de zes apps, de gebruikshandleiding, de sneltoetsen en de instrumentenbibliotheek. De apps openen vanuit de browser en je gebruikt ze per dag: elke dag waarop je ze opent telt als één gebruiksdag, en de eerste zeven zijn welkomstdagen.</span></p>
       <p><a href="suite/index.html" data-local="../website/index.html"><span class="tr">Naar de suite →</span></a></p>
     </div>
   </div>

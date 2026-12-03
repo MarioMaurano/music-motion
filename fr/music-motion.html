@@ -31,6 +31,12 @@
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte: primera pantalla con imagen (mismo modelo que keyboard/score/coach) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/music-motion.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/music-motion.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/music-motion.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/music-motion.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/music-motion.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/music-motion.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -67,6 +73,8 @@
 <!-- ───────────── PRESENTACIÓN ───────────── -->
 <section id="inicio">
   <a class="backlink" href="index.html">← <span class="tr">Accueil</span></a>
+  <div class="kb-hero">
+  <div>
   <div class="eyebrow"><span class="tr">Ce qu’est Music Motion</span></div>
   <h1>
     
@@ -74,8 +82,43 @@
   </h1>
   <p class="lead">
     
-    <span class="tr">Music Motion est né au pupitre : de nombreuses années d’accord à l’oreille dans l’orchestre, où un dièse n’a jamais été un bémol et où la justesse ne se calcule pas, elle s’entend. C’est une famille d’outils construite sur cette pratique, pour que le navigateur sonne comme l’oreille le sait déjà.</span>
+    <span class="tr">Si vous accordez à l’oreille —avec la voix, un violon, dans un chœur—, vous savez déjà qu’un dièse n’est pas un bémol et que la justesse ne se calcule pas : elle s’écoute. Music Motion naît de cette pratique, d’années de pupitre à l’orchestre, et la porte dans le navigateur pour que sonne ce que votre oreille sait déjà.</span>
   </p>
+  </div>
+  <figure class="kb-hero-img"><img src="../media/mm-orquesta.webp" alt="" width="1000" height="747"></figure>
+  </div>
+</section>
+
+<!-- ───────────── PARA QUIÉN / CÓMO ───────────── -->
+<section id="uso">
+  <div class="eyebrow"><span class="tr">Pour qui, et comment</span></div>
+  <h2><span class="tr">Du pupitre au navigateur</span></h2>
+  <p><span class="tr">Pour les musiciens d’orchestre et de chambre qui accordent à l’oreille et veulent le voir écrit ; pour les élèves qui forment cette oreille ; et, avec le Coach, pour tous ceux qui veulent composer sans avoir étudié la théorie.</span></p>
+
+  <div class="steps">
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Une aide pour enseigner la musique, à tous les niveaux</span></h3>
+      <p><span class="tr">Music Motion veut être un outil pour l’éducation musicale : à l’école primaire, où l’enseignant qui n’est pas musicien peut donner la leçon avec des guides pas à pas ; dans les écoles de musique et les conservatoires, pour l’harmonie, le contrepoint et l’orchestration ; et pour qui apprend seul, à son propre rythme.</span></p>
+      <p style="margin-top:8px;line-height:1.9"><a href="colegios.html"><span class="tr">Pour les écoles →</span></a> · <a href="../suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="tr">Leçons pour la classe →</span></a> · <a href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="tr">Exercices pas à pas →</span></a> · <a href="suite/seikilos-ninos.html" data-local="../website/seikilos-ninos.html"><span class="tr">Seikilos pour les enfants →</span></a> · <a href="suite/seikilos.html" data-local="../website/seikilos.html"><span class="tr">Seikilos pour l’enseignant →</span></a></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Rien à installer</span></h3>
+      <p><span class="tr">L’accordeur, le clavier et la suite s’ouvrent depuis leur adresse dans le navigateur : sur un ordinateur, une tablette ou un téléphone. Les sept premiers jours sont des jours de bienvenue ; ensuite, une année complète coûte 29 €.</span></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Choisi à l’oreille</span></h3>
+      <p><span class="tr">Le son se règle en écoutant, face à de vrais enregistrements, instrument par instrument, et c’est seulement ensuite qu’il est écrit. Ce qui n’est pas encore passé par l’oreille est marqué comme en attente, pas caché.</span></p>
+    </div></div>
+    <div class="step"><div class="n"></div><div>
+      <h3><span class="tr">Il grandit avec la suite</span></h3>
+      <p><span class="tr">Le site de la suite, le guide et la bibliothèque d’instruments se mettent à jour à chaque version. Ce qui est prêt s’utilise aujourd’hui ; ce qui est en construction le dit.</span></p>
+    </div></div>
+  </div>
+
+  <div class="launch">
+    <a class="btn-main" href="index.html#productos"><span class="tr">Voir les applications</span></a>
+    <a class="btn-launch" href="descargas.html" style="--c:var(--violet)"><span class="tr">Téléchargements →</span></a>
+  </div>
 </section>
 
 <!-- ───────────── LA IDEA ───────────── -->
@@ -133,37 +176,7 @@
   </div>
 </section>
 
-<!-- ───────────── PARA QUIÉN / CÓMO ───────────── -->
-<section id="uso">
-  <div class="eyebrow"><span class="tr">Pour qui, et comment</span></div>
-  <h2><span class="tr">Du pupitre au navigateur</span></h2>
-  <p><span class="tr">Pour les musiciens d’orchestre et de chambre qui accordent à l’oreille et veulent le voir écrit ; pour les élèves qui forment cette oreille ; et, avec le Coach, pour tous ceux qui veulent composer sans avoir étudié la théorie.</span></p>
 
-  <div class="steps">
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Une aide pour enseigner la musique, à tous les niveaux</span></h3>
-      <p><span class="tr">Music Motion veut être un outil pour l’éducation musicale : à l’école primaire, où l’enseignant qui n’est pas musicien peut donner la leçon avec des guides pas à pas ; dans les écoles de musique et les conservatoires, pour l’harmonie, le contrepoint et l’orchestration ; et pour qui apprend seul, à son propre rythme.</span></p>
-      <p style="margin-top:8px;line-height:1.9"><a href="colegios.html"><span class="tr">Pour les écoles →</span></a> · <a href="../suite/ejercicios/#aula" data-local="../website/ejercicios/index.html#aula"><span class="tr">Leçons pour la classe →</span></a> · <a href="../suite/ejercicios/#suite" data-local="../website/ejercicios/index.html#suite"><span class="tr">Exercices pas à pas →</span></a> · <a href="suite/seikilos-ninos.html" data-local="../website/seikilos-ninos.html"><span class="tr">Seikilos pour les enfants →</span></a> · <a href="suite/seikilos.html" data-local="../website/seikilos.html"><span class="tr">Seikilos pour l’enseignant →</span></a></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Rien à installer</span></h3>
-      <p><span class="tr">L’accordeur, le clavier et la suite s’ouvrent depuis leur adresse dans le navigateur : sur un ordinateur, une tablette ou un téléphone. Le son fonctionne par jours d’utilisation : 100 jours pour 10 €, ou une année complète pour 29 € ; les sept premiers sont offerts.</span></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Choisi à l’oreille</span></h3>
-      <p><span class="tr">Le son se règle en écoutant, face à de vrais enregistrements, instrument par instrument, et c’est seulement ensuite qu’il est écrit. Ce qui n’est pas encore passé par l’oreille est marqué comme en attente, pas caché.</span></p>
-    </div></div>
-    <div class="step"><div class="n"></div><div>
-      <h3><span class="tr">Il grandit avec la suite</span></h3>
-      <p><span class="tr">Le site de la suite, le guide et la bibliothèque d’instruments se mettent à jour à chaque version. Ce qui est prêt s’utilise aujourd’hui ; ce qui est en construction le dit.</span></p>
-    </div></div>
-  </div>
-
-  <div class="launch">
-    <a class="btn-main" href="index.html#productos"><span class="tr">Voir les applications</span></a>
-    <a class="btn-launch" href="descargas.html" style="--c:var(--violet)"><span class="tr">Téléchargements →</span></a>
-  </div>
-</section>
 
 <section id="libro">
   <div class="eyebrow"><span class="tr">Pour aller plus loin</span></div>

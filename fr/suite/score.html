@@ -16,6 +16,32 @@
 <link rel="manifest" href="/icons/web.webmanifest">
 <meta name="theme-color" content="#07070e">
 <meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>
+/* 2026-12-03 Duarte · Score (mismo modelo que keyboard.html) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.kb-h2{margin:44px 0 0}
+.kb-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+@media(max-width:1000px){.kb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kb-cards{grid-template-columns:1fr}}
+.kb-card{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:9px}
+.kb-card b{font-size:1.08rem;color:var(--text)}.kb-card p{margin:0;font-size:var(--fs-sm);max-width:none;flex-grow:1}
+.kb-card a{font-family:var(--ff-mono);font-size:.82rem;color:var(--blue);text-decoration:none}
+.kb-card-img{display:block;height:78px;width:auto;max-width:100%;object-fit:contain;object-position:left;border-radius:6px;border:1px solid var(--border);background:#e9dcb9}
+details.kb-fold{margin-top:34px}
+details.kb-fold>summary{cursor:pointer;font-family:var(--ff-display);font-weight:700;font-size:1.35rem;color:var(--text);list-style:none}
+details.kb-fold>summary::-webkit-details-marker{display:none}
+details.kb-fold>summary::after{content:" ▸";color:var(--blue)}details.kb-fold[open]>summary::after{content:" ▾"}
+.kb-card-img.big{height:150px;background:none;border:0}
+.kb-card-img.wide{height:auto;width:100%;background:none}
+.kb-cards{grid-template-columns:1fr!important;gap:14px}
+.kb-card{display:grid!important;grid-template-columns:340px 1fr;gap:22px!important;align-items:center}
+.kb-med{display:flex;justify-content:center;align-items:center}.kb-txt{display:flex;flex-direction:column;gap:8px}
+.kb-med .kb-card-img{height:auto;width:100%}
+@media(max-width:700px){.kb-card{grid-template-columns:1fr}}
+.kb-med img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--border)}
+.kb-bridge{margin:30px 0 0;max-width:none}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/suite/score.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/suite/score.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/suite/score.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/suite/score.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/suite/score.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/suite/score.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -52,32 +78,52 @@
 
 <section style="border-bottom:none">
   <a class="backlink" href="index.html#apps">← <span class="tr">Retour à la suite</span></a>
+  <!-- 2026-12-03 Duarte: el lector primero (qué gana), las cuatro fichas, lo de músicos y el resto plegados. Antes: _HISTORY/sitio — antes de Score Duarte 2026-12-03/ -->
+  <div class="kb-hero">
+  <div>
   <div class="app-eyebrow">⊞ Score Editor</div>
   <h1>
     
-    <span class="tr">La partition.</span>
+    <span class="tr">Ce que vous écrivez sonne comme vous l’entendez.</span>
   </h1>
   <p class="lead">
     
-    <span class="tr">Vous écrivez la musique par canaux. Son mini-keyboard en mode TODAL vous permet de jouer par degrés de la tonalité (en Fa majeur, le degré IV fait entendre Si♭, automatiquement). Il ne produit aucun son par lui-même — c’est le Keyboard qui le génère, synchronisé en direct.</span>
+    <span class="tr">Vous écrivez la musique sur la partition et vous l’entendez aussitôt, accordée comme la jouerait un violoniste et avec la respiration d’un musicien : le ritardando de la phrase, le point d’orgue qui attend, la nuance qui grandit. Sans rien installer.</span>
   </p>
-
   <div class="launch">
-    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">▶ <span class="tr">Ouvrir le Cosmic Keyboard®</span></a>
-    <a class="btn-launch" href="score-shortcuts.html">⌨ <span class="tr">Raccourcis et interactions (imprimable)</span></a>
+    <a class="btn-launch" href="../../apps/mm-score-page.html?demo&amp;file=../suite/demos/ravel-concierto-sol-2mov.mmf">▶ <span class="tr">Écoutez Ravel dans le Score</span></a>
+    <a class="btn-launch" href="score-shortcuts.html">⌨ <span class="tr">Raccourcis à imprimer</span></a>
+    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">⊞ <span class="tr">Ouvrir la suite complète</span></a>
   </div>
-  <div class="note">
-    
-    <span class="tr">Le Score ne produit aucun son par lui-même : il envoie ses notes au Keyboard par <b>mm-sync</b>, qui exige une origine commune. Servez-le depuis un seul <span class="mono">localhost</span>.</span>
+  </div>
+  <figure class="kb-hero-img"><img src="../../suite/media/sc/sc-hero.webp" alt="" width="1400" height="781"></figure>
   </div>
 
+  <h2 class="kb-h2"><span class="tr">Ce que vous pouvez faire</span></h2>
+  <div class="kb-cards">
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/sc/sc-escribir.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Écrire en jouant</span></b>
+      <p><span class="tr">Vous ouvrez le minikeyboard et jouez avec les lettres de l’ordinateur : chaque note jouée est écrite. Avec TODAL vous jouez par degrés et la tonalité ajoute d’elle-même les dièses et les bémols.</span></p>
+      <a href="#el-mini-keyboard-modo-todal" data-open><span class="tr">Comment l’utiliser →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/sc/sc-oir.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Entendre votre œuvre comme la jouerait un musicien</span></b>
+      <p><span class="tr">Le Score joue ce qui est écrit avec respiration : la phrase retient en arrivant, le point d’orgue tient, la nuance va vers sa note. Cela ne sonne pas comme une machine.</span></p>
+      <a href="#asym-agog" data-open><span class="tr">Comment l’utiliser →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/sc/sc-abrir.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Ouvrir ce que vous avez déjà</span></b>
+      <p><span class="tr">Vos partitions de Finale, MuseScore ou Sibelius entrent en MusicXML (.xml ou .mxl) ou en MIDI, avec leurs indications, leurs reprises et leurs paroles.</span></p>
+      <a href="#abrir-un-mxl" data-open><span class="tr">Comment l’utiliser →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/suite-compartes.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Imprimer l’œuvre et les parties</span></b>
+      <p><span class="tr">Vous choisissez les instruments et la page sort mise en page, prête à imprimer ou à enregistrer en PDF. Chaque musicien reçoit sa partie, avec son nom et le titre sur chaque page.</span></p>
+      <a href="#imprimir-y-sacar-las-partes" data-open><span class="tr">Comment l’utiliser →</span></a></div></div>
+  </div>
+
+  <p class="kb-bridge"><span class="tr">Derrière ces quatre choses, il y a un éditeur pensé par un musicien d’orchestre. Si vous écrivez de la musique, ouvrez ce qui le rend différent ; si vous cherchez une fonction précise, elles sont toutes plus bas.</span></p>
+
+  <details class="kb-fold" open>
+  <summary><span class="tr">Pour les musiciens : ce qui rend cet éditeur différent</span></summary>
   <div class="specs">
-
-    <div class="spec">
-      <h3 id="escritura-por-canales"><span class="tr">L’écriture par canaux</span></h3>
-      <p><span class="tr">Vous composez par canaux — jusqu’à 32 —, chacun avec son propre instrument. Le CH10 est réservé aux percussions. Pour chaque canal, vous pouvez couper le son et afficher ou masquer sa ligne, pour vous concentrer sur une voix à la fois.</span></p>
-    </div>
-
     <div class="spec">
       <h3 id="el-mini-keyboard-modo-todal"><span class="tr">Le Mini-keyboard (mode TODAL)</span></h3>
       <p><span class="tr">La bande du bas, en trois zones : à gauche, la manière dont vous jouez ; au centre, les touches ; à droite, le canal dans lequel vous écrivez. <b>WRITE</b> écrit à l’emplacement du curseur et <b>LISTEN</b> se contente de faire sonner, sans toucher à la partition. Le bouton WRITE passe successivement de ✏ WRITE à TODAL PLAY puis à TODAL WRITE : en <strong>TODAL</strong>, les touches sont étiquetées selon le degré de la tonalité active, et un même degré donne toujours la bonne note — c’est pourquoi une personne sans formation musicale peut écrire correctement dans n’importe quelle tonalité, et un musicien composer sans savoir jouer du piano. En dessous, l’accord : <b>System</b> (Axiom pythagoricien pur · Tonal avec positions), <b>Mode</b> (majeur, ou mineur naturel, harmonique et mélodique) et <b>Sens</b>, de combien la sensible est rehaussée. Et, dans la zone de droite, la fiche du canal actif avec son volume et la grille des 32, pour changer de canal d’un clic.</span></p>
@@ -85,28 +131,8 @@
     </div>
 
     <div class="spec">
-      <h3 id="el-panel-dos-sistemas-a-la-vista"><span class="tr">Le Panel : deux systèmes sous les yeux</span></h3>
-      <p><span class="tr">Le bouton <b>▭ PANEL</b> ouvre une seconde vue sous la partition, pour suivre deux choses à la fois : le soliste et la basse, la voix que vous recopiez et celle que vous écrivez. Les <b>pastilles CH</b> de l’en-tête choisissent les canaux qu’il reflète — chacun dans sa couleur —, et si vous écrivez dans un canal qui n’y figurait pas, le Panel l’ajoute de lui-même. Il a son propre zoom (Ctrl + molette) et s’agrandit en faisant glisser sa barre. <b>🎧 SOLO</b> demande à la Console d’isoler ces canaux et vous rend la table de mixage telle qu’elle était lorsque vous le désactivez ; <b>🖨 PRINT VIEW</b> les ouvre dans la vue d’impression. Et il ne sert pas qu’à regarder : le clic droit y fonctionne, avec les mêmes éditeurs que sur la grande page. Le Panel et le clavier alternent : ouvrir l’un masque l’autre.</span></p>
-    </div>
-
-    <div class="spec">
       <h3 id="armadura-automatica"><span class="tr">Armure automatique</span></h3>
       <p><span class="tr">Choisissez la tonique et l’armure se place d’elle-même. La résolution est diatonique selon l’armure, avec les étiquettes de degré en doré : vous voyez la fonction de chaque note, et pas seulement son nom.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="duraciones-y-silencios"><span class="tr">Durées et silences</span></h3>
-      <p><span class="tr">Vous fixez la durée de chaque note (de la ronde à la quadruple croche). Un second clic sur la même valeur la transforme en silence : vous écrivez ainsi rythme et pauses d’un même geste. Et avec le <strong>pavé numérique</strong>, vous les choisissez d’une seule main — de 1 (la plus courte) à 7 (la ronde), le point sur la touche du point —, selon la convention des éditeurs de partitions.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="la-banda-flotante"><span class="tr">La bande flottante</span></h3>
-      <p><span class="tr">Les valeurs de note vous accompagnent : une bande flottante avec les durées, le point, les notes d’agrément et les n-olets, que vous faites glisser là où vous écrivez. Étirez-la en ligne ou repliez-la en bloc — elle se souvient de l’endroit où vous l’avez laissée. Avec elle, vous pouvez composer mini-keyboard fermé, la partition en pleine page. C’est aussi un <strong>pupitre d’édition</strong> : sur la note sélectionnée, vous appliquez les articulations (staccato, accent, tenuto, marcato, point d’orgue…) et les nuances, sans ouvrir d’autres panneaux.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="notas-que-se-arrastran"><span class="tr">Glisser des notes sur la portée</span></h3>
-      <p><span class="tr">Saisissez une valeur dans la bande et déposez-la sur la portée : une note fantôme montre exactement où elle va se placer — ligne ou interligne selon la clé du canal, et le bon temps de la mesure — tandis que vous l’entendez doucement à chaque hauteur. Si vous entrez tard dans la mesure, le Score comble le vide avec les silences appropriés, et le Coach (s’il est éveillé) vous explique pourquoi. Ce qui est écrit peut aussi se déplacer : un clic saisit la note, elle suit la souris en sonnant au passage, et un second clic la dépose.</span></p>
     </div>
 
     <div class="spec">
@@ -133,6 +159,56 @@
     <div class="spec">
       <h3 id="la-obra-respira-antes-de-empezar"><span class="tr">L’œuvre respire avant de commencer</span></h3>
       <p><span class="tr">Auparavant, la musique démarrait à l’instant même du clic : vous lanciez la lecture et la première note arrivait de nulle part. Désormais, quand vous partez <b>du début</b>, il y a un bref instant de silence avant le premier son — l’air que prend un chef avant de donner la levée. Rien ne change dans le fichier : la respiration est donnée à l’<b>horloge</b>, pas à la musique, si bien qu’aucune note ne bouge et que la disposition des mesures reste intacte. Depuis le milieu, la lecture reste immédiate : c’est un saut, pas une entrée.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-acento-es-una-llegada"><span class="tr">Un accent est une arrivée, pas un coup</span></h3>
+      <p><span class="tr">Un <b>accent</b> écrit sans valeur chiffrée propre pesait trop : dans un groupe rapide, il gagnait <b>13,6 dB</b> sur ses voisines et s’entendait comme un coup, au lieu du point d’appui vers lequel mène le groupe. Et ce qui ressortait n’était pas le poids mais la <b>brillance</b> : mesuré, le signe à lui seul apportait 3,7 dB, dont 2,4 venaient du tranchant de l’attaque. Désormais, un accent sans valeur chiffrée gagne environ <b>2 dB</b> sur son groupe — une marche, pas un saut — et le signe seul 1,3. L’accent est toujours là, il entre plus vite et plus brillant, mais il cesse de couvrir les notes piquées qui l’entourent. Ce qui ne change pas, et qu’il est bon de savoir : un accent qui <b>porte déjà sa propre valeur</b> (le <b>Weight</b> de sa fenêtre) ne tient pas compte de la nouvelle valeur et sonne comme vous l’avez laissé ; si une pièce ancienne a des accents trop forts, ils se corrigent signe par signe dans leur fenêtre. <b>Marcato</b> et <b>stress</b> restent inchangés.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="la-arcada-escrita-rige-el-tramo"><span class="tr">Un coup d’archet écrit commande jusqu’au suivant</span></h3>
+      <p><span class="tr">Écrire un <b>⊓</b> ou un <b>V</b> ne corrige plus une seule note : cela <b>ouvre un coup d’archet</b> qui dure jusqu’au signe suivant sur ce canal, et toutes les notes de ce passage sont jouées dans le même sens. Un <b>silence écrit l’interrompt</b>, car on ne traverse pas un silence dans le même coup d’archet. Sans aucun signe écrit, rien ne change : le moteur alterne toujours note par note, la liaison et la chaîne de liaisons de prolongation comptant pour <b>un seul</b> coup. À quoi cela sert : <b>la phrase qui se répète se joue de la même façon</b>. Si vous écrivez ⊓ au début de la phrase et ⊓ au début de sa reprise, les deux sonnent avec le même coup d’archet au lieu de tomber là où le compte les mène. Auparavant, le moteur comptait <b>un coup par note</b>, si bien que, dans un groupe que l’on joue en un seul coup, il en dépensait trois, et quelques mesures plus loin le sens était inversé. Les coups d’archet sont décidés par l’instrumentiste, pas par les valeurs de note : on a essayé de les déduire automatiquement et on y a renoncé — dans un seul et même passage, il y a des groupes avec une note d’agrément et sans accent, et toute règle automatique en réussit certains et en rate d’autres.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="gesto"><span class="tr">Le geste de la note</span></h3>
+      <p><span class="tr">Dans un groupe ligaturé, les ligatures intelligentes décident seules quelle note porte le poids. Sur une note isolée — une note tenue, une ronde —, personne ne le faisait, et c’est à cela que sert le <b>geste</b> : la rangée <b>Gesture</b> de l’éditeur de note propose <b>&lt;</b> éclosion, <b>&gt;</b> extinction, <b>&lt;&gt;</b> messa di voce, <b>&gt;º&lt;</b> inverse — qui se creuse au milieu puis renaît, superbe aux cuivres — ou <b>—</b> sostenuto, et le <b>º</b> mène cette extrémité jusqu’au néant. Clic droit sur le signe pour ouvrir son éditeur : changez de geste sans revenir en arrière, renversez-le en miroir, déplacez-le, envoyez-le sous la portée, et réglez de combien il monte et descend — par degrés <i>relatifs au niveau en vigueur à cet endroit</i>, et non en valeurs absolues. Le moteur l’adapte à la durée réelle : une croche l’esquisse à peine, une ronde le déploie entièrement. À ne pas confondre avec <b>Pres</b>, qui agit sur l’attaque ; le geste agit sur ce qui se passe après elle.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="reescritura-enarmonica"><span class="tr">Si♯ n’est pas Do</span></h3>
+      <p><span class="tr">Sur un clavier <a href="https://musicmotionsuite.com/faq.html?lang=fr#temperado" title="Questions fréquentes">tempéré</a> à tempérament égal, Si♯ et Do sont la même touche. En <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener" title="Le livre — pour aller plus loin">accord pythagoricien</a>, ils ne le sont pas : un comma les sépare, et c’est ce comma qui fait qu’une sensible tire vers le haut. C’est pourquoi le Score n’a aucun bouton qui remplace une graphie par une autre — il y en a eu un pendant quelques jours en septembre et il a été retiré : il traitait deux sons différents comme un seul, et en plus il altérait la note. Une note s’écrit avec son propre nom : pour un Si♯, la note <b>Si</b> et le <b>♯</b> des boutons Acc. Chaque graphie a son propre rapport dans la table pythagoricienne, si bien que ce Si♯ <b>sonne</b> comme un Si♯ : un comma au-dessus du Do, là où l’oreille le place. Et quand la pièce vient d’un fichier <a href="https://musicmotionsuite.com/faq.html?lang=fr#midi" title="Questions fréquentes">MIDI</a>, le <b>Player</b> déduit les graphies de l’armure lors de la conversion.</span></p>
+    </div>
+  </div>
+  </details>
+
+  <details class="kb-fold">
+  <summary><span class="tr">Toutes les fonctions, une par une</span></summary>
+  <div class="specs">
+    <div class="spec">
+      <h3 id="escritura-por-canales"><span class="tr">L’écriture par canaux</span></h3>
+      <p><span class="tr">Vous composez par canaux — jusqu’à 32 —, chacun avec son propre instrument. Le CH10 est réservé aux percussions. Pour chaque canal, vous pouvez couper le son et afficher ou masquer sa ligne, pour vous concentrer sur une voix à la fois.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-panel-dos-sistemas-a-la-vista"><span class="tr">Le Panel : deux systèmes sous les yeux</span></h3>
+      <p><span class="tr">Le bouton <b>▭ PANEL</b> ouvre une seconde vue sous la partition, pour suivre deux choses à la fois : le soliste et la basse, la voix que vous recopiez et celle que vous écrivez. Les <b>pastilles CH</b> de l’en-tête choisissent les canaux qu’il reflète — chacun dans sa couleur —, et si vous écrivez dans un canal qui n’y figurait pas, le Panel l’ajoute de lui-même. Il a son propre zoom (Ctrl + molette) et s’agrandit en faisant glisser sa barre. <b>🎧 SOLO</b> demande à la Console d’isoler ces canaux et vous rend la table de mixage telle qu’elle était lorsque vous le désactivez ; <b>🖨 PRINT VIEW</b> les ouvre dans la vue d’impression. Et il ne sert pas qu’à regarder : le clic droit y fonctionne, avec les mêmes éditeurs que sur la grande page. Le Panel et le clavier alternent : ouvrir l’un masque l’autre.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="duraciones-y-silencios"><span class="tr">Durées et silences</span></h3>
+      <p><span class="tr">Vous fixez la durée de chaque note (de la ronde à la quadruple croche). Un second clic sur la même valeur la transforme en silence : vous écrivez ainsi rythme et pauses d’un même geste. Et avec le <strong>pavé numérique</strong>, vous les choisissez d’une seule main — de 1 (la plus courte) à 7 (la ronde), le point sur la touche du point —, selon la convention des éditeurs de partitions.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="la-banda-flotante"><span class="tr">La bande flottante</span></h3>
+      <p><span class="tr">Les valeurs de note vous accompagnent : une bande flottante avec les durées, le point, les notes d’agrément et les n-olets, que vous faites glisser là où vous écrivez. Étirez-la en ligne ou repliez-la en bloc — elle se souvient de l’endroit où vous l’avez laissée. Avec elle, vous pouvez composer mini-keyboard fermé, la partition en pleine page. C’est aussi un <strong>pupitre d’édition</strong> : sur la note sélectionnée, vous appliquez les articulations (staccato, accent, tenuto, marcato, point d’orgue…) et les nuances, sans ouvrir d’autres panneaux.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="notas-que-se-arrastran"><span class="tr">Glisser des notes sur la portée</span></h3>
+      <p><span class="tr">Saisissez une valeur dans la bande et déposez-la sur la portée : une note fantôme montre exactement où elle va se placer — ligne ou interligne selon la clé du canal, et le bon temps de la mesure — tandis que vous l’entendez doucement à chaque hauteur. Si vous entrez tard dans la mesure, le Score comble le vide avec les silences appropriés, et le Coach (s’il est éveillé) vous explique pourquoi. Ce qui est écrit peut aussi se déplacer : un clic saisit la note, elle suit la souris en sonnant au passage, et un second clic la dépose.</span></p>
     </div>
 
     <div class="spec">
@@ -188,11 +264,6 @@
     <div class="spec">
       <h3 id="la-leccion-bloques-y-la-fila-ex"><span class="tr">La leçon : les blocs et la rangée Ex.</span></h3>
       <p><span class="tr">Lorsque vous ouvrez un exercice du Coach, les 32 canaux s’organisent en huit blocs de quatre voix et une rangée de pastilles <b>Ex.1-8</b> apparaît au-dessus de la partition : un clic et ce bloc reste seul, sonore et centré, les autres étant rendus muets. C’est la vue idéale pour travailler une voix à la fois. <a href="coach.html">Le jeu de composition →</a></span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="gesto"><span class="tr">Le geste de la note</span></h3>
-      <p><span class="tr">Dans un groupe ligaturé, les ligatures intelligentes décident seules quelle note porte le poids. Sur une note isolée — une note tenue, une ronde —, personne ne le faisait, et c’est à cela que sert le <b>geste</b> : la rangée <b>Gesture</b> de l’éditeur de note propose <b>&lt;</b> éclosion, <b>&gt;</b> extinction, <b>&lt;&gt;</b> messa di voce, <b>&gt;º&lt;</b> inverse — qui se creuse au milieu puis renaît, superbe aux cuivres — ou <b>—</b> sostenuto, et le <b>º</b> mène cette extrémité jusqu’au néant. Clic droit sur le signe pour ouvrir son éditeur : changez de geste sans revenir en arrière, renversez-le en miroir, déplacez-le, envoyez-le sous la portée, et réglez de combien il monte et descend — par degrés <i>relatifs au niveau en vigueur à cet endroit</i>, et non en valeurs absolues. Le moteur l’adapte à la durée réelle : une croche l’esquisse à peine, une ronde le déploie entièrement. À ne pas confondre avec <b>Pres</b>, qui agit sur l’attaque ; le geste agit sur ce qui se passe après elle.</span></p>
     </div>
 
     <div class="spec">
@@ -269,11 +340,6 @@
     <div class="spec">
       <h3 id="editar-desde-el-panel-de-canales"><span class="tr">Éditer depuis le panneau des canaux</span></h3>
       <p><span class="tr">Le panneau des canaux servait à regarder : les éditeurs du clic droit vivaient tous sur la partition principale, et pour corriger quelque chose que vous voyiez dans le panneau, il fallait revenir au canevas principal. Désormais, <b>le clic droit fonctionne aussi dans le panneau</b>, avec exactement les mêmes éditeurs — note, liaison, nuance, geste, n-olet, tempo —, chaque ligne retrouvant son vrai canal et la fenêtre s’ouvrant sous le pointeur, là où vous regardez.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="reescritura-enarmonica"><span class="tr">Si♯ n’est pas Do</span></h3>
-      <p><span class="tr">Sur un clavier <a href="https://musicmotionsuite.com/faq.html?lang=fr#temperado" title="Questions fréquentes">tempéré</a> à tempérament égal, Si♯ et Do sont la même touche. En <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/pythagorean-intervals" target="_blank" rel="noopener" title="Le livre — pour aller plus loin">accord pythagoricien</a>, ils ne le sont pas : un comma les sépare, et c’est ce comma qui fait qu’une sensible tire vers le haut. C’est pourquoi le Score n’a aucun bouton qui remplace une graphie par une autre — il y en a eu un pendant quelques jours en septembre et il a été retiré : il traitait deux sons différents comme un seul, et en plus il altérait la note. Une note s’écrit avec son propre nom : pour un Si♯, la note <b>Si</b> et le <b>♯</b> des boutons Acc. Chaque graphie a son propre rapport dans la table pythagoricienne, si bien que ce Si♯ <b>sonne</b> comme un Si♯ : un comma au-dessus du Do, là où l’oreille le place. Et quand la pièce vient d’un fichier <a href="https://musicmotionsuite.com/faq.html?lang=fr#midi" title="Questions fréquentes">MIDI</a>, le <b>Player</b> déduit les graphies de l’armure lors de la conversion.</span></p>
     </div>
 
     <div class="spec">
@@ -372,16 +438,6 @@
     </div>
 
     <div class="spec">
-      <h3 id="el-acento-es-una-llegada"><span class="tr">Un accent est une arrivée, pas un coup</span></h3>
-      <p><span class="tr">Un <b>accent</b> écrit sans valeur chiffrée propre pesait trop : dans un groupe rapide, il gagnait <b>13,6 dB</b> sur ses voisines et s’entendait comme un coup, au lieu du point d’appui vers lequel mène le groupe. Et ce qui ressortait n’était pas le poids mais la <b>brillance</b> : mesuré, le signe à lui seul apportait 3,7 dB, dont 2,4 venaient du tranchant de l’attaque. Désormais, un accent sans valeur chiffrée gagne environ <b>2 dB</b> sur son groupe — une marche, pas un saut — et le signe seul 1,3. L’accent est toujours là, il entre plus vite et plus brillant, mais il cesse de couvrir les notes piquées qui l’entourent. Ce qui ne change pas, et qu’il est bon de savoir : un accent qui <b>porte déjà sa propre valeur</b> (le <b>Weight</b> de sa fenêtre) ne tient pas compte de la nouvelle valeur et sonne comme vous l’avez laissé ; si une pièce ancienne a des accents trop forts, ils se corrigent signe par signe dans leur fenêtre. <b>Marcato</b> et <b>stress</b> restent inchangés.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="la-arcada-escrita-rige-el-tramo"><span class="tr">Un coup d’archet écrit commande jusqu’au suivant</span></h3>
-      <p><span class="tr">Écrire un <b>⊓</b> ou un <b>V</b> ne corrige plus une seule note : cela <b>ouvre un coup d’archet</b> qui dure jusqu’au signe suivant sur ce canal, et toutes les notes de ce passage sont jouées dans le même sens. Un <b>silence écrit l’interrompt</b>, car on ne traverse pas un silence dans le même coup d’archet. Sans aucun signe écrit, rien ne change : le moteur alterne toujours note par note, la liaison et la chaîne de liaisons de prolongation comptant pour <b>un seul</b> coup. À quoi cela sert : <b>la phrase qui se répète se joue de la même façon</b>. Si vous écrivez ⊓ au début de la phrase et ⊓ au début de sa reprise, les deux sonnent avec le même coup d’archet au lieu de tomber là où le compte les mène. Auparavant, le moteur comptait <b>un coup par note</b>, si bien que, dans un groupe que l’on joue en un seul coup, il en dépensait trois, et quelques mesures plus loin le sens était inversé. Les coups d’archet sont décidés par l’instrumentiste, pas par les valeurs de note : on a essayé de les déduire automatiquement et on y a renoncé — dans un seul et même passage, il y a des groupes avec une note d’agrément et sans accent, et toute règle automatique en réussit certains et en rate d’autres.</span></p>
-    </div>
-
-    <div class="spec">
       <h3 id="save-as-wav"><span class="tr">🔊 SAVE AS WAV — la pièce, ou les mesures choisies, en fichier audio</span></h3>
       <p><span class="tr">Dans le menu <b>File</b>, sous PRINT / PDF. Le Score n’a pas de son — le moteur, c’est le <b>Cosmic Keyboard</b> —, alors le Score <i>dirige</i> : il demande au Keyboard d’enregistrer, joue toute la pièce ou les mesures de la région <b>SELECT</b>, et à la fin il attend la queue de réverbération et télécharge un <b>WAV stéréo 24 bits</b> qui porte le nom de la pièce (<span class="mono">Titre.wav</span> · <span class="mono">Titre - M2-M3.wav</span>). C’est une <b>capture en direct</b>, pas une conversion : l’export dure aussi longtemps que la musique. Pendant ce temps, une carte montre le logo qui se remplit de sarcelle à mesure que la pièce avance — il respire avec la pulsation —, ce qui reste, quelle mesure est jouée et, à la fin, le nom, la durée et la taille du fichier ; <b>CANCEL</b> ou Échap annulent sans télécharger. Comme <i>ce qui sonne</i> est ce qui est enregistré, tout ce que vous bougez dans la <b>Console</b> pendant l’export — faders, panoramique, mute, master, réverbération — se retrouve dans le fichier : c’est un mixage en direct. Ce que vous jouez sur le Keyboard y entre aussi. Si le Keyboard n’est pas ouvert, la carte vous le signale et rien de vide n’est enregistré.</span></p>
     </div>
@@ -414,6 +470,7 @@
       <p><span class="tr">Depuis la machine, le Score s’ouvre avec le <b>mini-clavier fermé</b> ; ouvrez-le avec son bouton si vous en avez besoin. Ouvert seul, le Score n’affiche pas le bouton et tout reste comme toujours.</span></p>
     </div>
   </div>
+  </details>
 </section>
 
 </main>
@@ -425,6 +482,10 @@
   <span class="foot-rights">© 2001–2026 Music Motion · <a href="../contacto.html#marcas"><span class="tr">Marques déposées</span></a> · <a href="../contacto.html#aviso-legal"><span class="tr">Mentions légales</span></a></span>
 </footer>
 
+<script>/* 2026-12-03: un enlace a una función plegada abre su bloque */
+(function(){function go(h){var t=h&&document.getElementById(h.slice(1));if(!t)return;var d=t.closest('details');if(d)d.open=true;setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});},30);}
+document.querySelectorAll('a[data-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));go(a.getAttribute('href'));});});
+if(location.hash)go(location.hash);})();</script>
 <script src="../../suite/mm-theme.js"></script>
 <script src="../../suite/site.js"></script>
 

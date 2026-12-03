@@ -19,6 +19,32 @@
 <!-- 2026-10-14 · nombres para los buscadores -->
 <meta name="keywords" content="Music Motion, MusicMotion, Music Motion Suite, mm Suite, Pythagorean Tuner, ScoreSuite, Cosmic Keyboard, Score Editor, Coach, afinación pitagórica, Pythagorean tuning, accord pythagoricien, pythagorese stemming, pythagoreische Stimmung, afinador gratis, free tuner, afinador no temperado, Re♯ ≠ Mi♭, teclado pitagórico, clases de música gratis, free music lessons, cours de musique gratuits, gratis muzieklessen, kostenloser Musikunterricht, clases de música para primaria, primary school music lessons, pedagogía musical, music education, éducation musicale, muziekeducatie, Musikpädagogik, educación musical">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Coach — Music Motion", "isPartOf": {"@type": "WebSite", "@id": "https://musicmotionsuite.com/#website", "name": "Music Motion", "alternateName": ["MusicMotion", "Music Motion Suite", "mm Suite"], "url": "https://musicmotionsuite.com/"}}</script>
+<style>
+/* 2026-12-03 Duarte · Coach (mismo modelo que keyboard.html y score.html) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.kb-h2{margin:44px 0 0}
+.kb-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+@media(max-width:1000px){.kb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kb-cards{grid-template-columns:1fr}}
+.kb-card{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:9px}
+.kb-card b{font-size:1.08rem;color:var(--text)}.kb-card p{margin:0;font-size:var(--fs-sm);max-width:none;flex-grow:1}
+.kb-card a{font-family:var(--ff-mono);font-size:.82rem;color:var(--blue);text-decoration:none}
+.kb-card-img{display:block;height:78px;width:auto;max-width:100%;object-fit:contain;object-position:left;border-radius:6px;border:1px solid var(--border);background:#e9dcb9}
+details.kb-fold{margin-top:34px}
+details.kb-fold>summary{cursor:pointer;font-family:var(--ff-display);font-weight:700;font-size:1.35rem;color:var(--text);list-style:none}
+details.kb-fold>summary::-webkit-details-marker{display:none}
+details.kb-fold>summary::after{content:" ▸";color:var(--blue)}details.kb-fold[open]>summary::after{content:" ▾"}
+.kb-card-img.big{height:150px;background:none;border:0}
+.kb-card-img.wide{height:auto;width:100%;background:none}
+.kb-cards{grid-template-columns:1fr!important;gap:14px}
+.kb-card{display:grid!important;grid-template-columns:340px 1fr;gap:22px!important;align-items:center}
+.kb-med{display:flex;justify-content:center;align-items:center}.kb-txt{display:flex;flex-direction:column;gap:8px}
+.kb-med .kb-card-img{height:auto;width:100%}
+@media(max-width:700px){.kb-card{grid-template-columns:1fr}}
+.kb-med img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--border)}
+.kb-bridge{margin:30px 0 0;max-width:none}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/suite/coach.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/suite/coach.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/suite/coach.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/suite/coach.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/suite/coach.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/suite/coach.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -54,30 +80,177 @@
 
 <section style="border-bottom:none">
   <a class="backlink" href="index.html#apps">← <span class="tr">Retour à la suite</span></a>
+  <!-- 2026-12-03 Duarte: primero lo que gana el lector (un maestro que escucha y un camino para componer); el manejo, después. Antes: _HISTORY/sitio — antes de Coach Duarte 2026-12-03/ -->
+  <div class="kb-hero">
+  <div>
   <div class="app-eyebrow">⊞ Coach</div>
   <h1>
     
-    <span class="tr">Le conseiller, et la classe.</span>
+    <span class="tr">Vous écrivez, et un maître vous écoute.</span>
   </h1>
   <p class="lead">
     
-    <span class="tr">Deux choses en une. Pendant que vous écrivez, le Coach regarde par-dessus votre épaule et vous avertit : la mesure qui ne se complète pas, le saut laissé sans résolution, la note que cet instrument ne possède pas. Et quand vous voulez apprendre, il vous guide : tout un niveau de composition, d’une mélodie à une pièce à quatre voix. Il avertit, il ne bloque jamais — et il ne dit pas un mot tant que vous ne l’avez pas activé.</span>
+    <span class="tr">Pendant que vous écrivez, l’application Coach regarde votre partition et vous prévient comme le ferait un professeur : la mesure qui ne tombe pas juste, le saut resté sans résolution, la note que cet instrument n’a pas. Et si vous voulez apprendre, elle vous mène d’une mélodie à une œuvre à quatre voix écrite par vous. Elle prévient, elle ne bloque jamais.</span>
   </p>
-
   <div class="launch">
     <a class="btn-launch" href="../../apps/mm-coach.html">▶ <span class="tr">Ouvrir la fenêtre du Coach</span></a>
-    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">▶ <span class="tr">Ouvrir le Cosmic Keyboard®</span></a>
+    <a class="btn-launch" href="../../apps/mmk-scorekeyboard.html">⊞ <span class="tr">Ouvrir la suite complète</span></a>
   </div>
-  <div class="note">
-    <span class="tr"><b>Le Coach enseigne déjà.</b> Au-delà du conseil, il guide : le <b>Niveau 1</b> du jeu de composition est terminé et jouable de bout en bout. Vous partez d’une mélodie modèle — <i>Ah, vous dirai-je, Maman</i> — et vous aboutissez à une pièce à quatre voix écrite par vous, sans avoir étudié la théorie. Il continue de grandir, et cette page grandit avec lui.</span>
+  </div>
+  <figure class="kb-hero-img"><img src="../../suite/media/co/co-hero.webp" alt="" width="1400" height="781"></figure>
   </div>
 
-  <p class="small" style="margin-top:14px"><span class="tr">Cette page avance par niveaux : <a href="#manejo">la prise en main</a> · <a href="#avisos">ce qu’il vous signale pendant que vous écrivez, et le jeu de composition</a> · <a href="#avanzado">l’étude avancée</a>. Elle grandit à chaque version.</span></p>
+  <h2 class="kb-h2"><span class="tr">Ce que vous pouvez faire</span></h2>
+  <div class="kb-cards">
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/co/co-dice.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Écrire avec quelqu’un qui vous prévient</span></b>
+      <p><span class="tr">La mesure qui ne fait pas le compte, la note hors de la tessiture de l’instrument, la mélodie que l’oreille n’attend pas. L’avertissement arrive en une phrase courte et, si vous voulez le pourquoi, vous le demandez.</span></p>
+      <a href="#avisos"><span class="tr">Ce qu’elle vous signale →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/co/co-juego.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Composer d’une mélodie à quatre voix</span></b>
+      <p><span class="tr">Le jeu de composition commence avec <i>Ah, vous dirai-je, Maman</i> et se termine par une œuvre à quatre voix écrite par vous, sans avoir étudié la théorie. C’est un seul fichier qui grandit étape par étape.</span></p>
+      <a href="#juego"><span class="tr">Le jeu, étape par étape →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/suite-salieri.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Aller plus loin avec Salieri</span></b>
+      <p><span class="tr">Pour ceux qui connaissent déjà la musique : contrepoint, harmonie et orchestration, avec Salieri comme maître qui corrige dans l’application.</span></p>
+      <a href="#avanzado"><span class="tr">L’étude avancée →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="../../suite/media/co/co-idioma.webp" alt=""></div><div class="kb-txt">
+      <b><span class="tr">Dans votre langue, et seulement quand vous le voulez</span></b>
+      <p><span class="tr">Elle parle espagnol, anglais, français, néerlandais et allemand. Elle ne dit pas un mot tant que vous ne l’allumez pas, et vous choisissez qui vous accompagne : le Suite Coach, proche, ou Salieri, exigeant.</span></p>
+      <a href="#manejo"><span class="tr">Comment l’allumer →</span></a></div></div>
+  </div>
+
+  <p class="kb-bridge"><span class="tr">D’abord, ce qu’elle vous dit pendant que vous écrivez ; ensuite, le jeu qui vous apprend à composer ; et à la fin, comment l’ouvrir et l’allumer.</span></p>
 </section>
 
 
+<section id="avisos">
+  <div class="eyebrow"><span class="tr">Pendant que vous écrivez</span></div>
+  <h2><span class="tr">Ce que le Coach vous signale</span></h2>
+  <p class="lead"><span class="tr">Avec l’oreille réveillée, le Coach regarde ce que vous écrivez et vous prévient comme le ferait un professeur. Il ne bloque jamais.</span></p>
+
+  <div class="specs">
+
+    <div class="spec">
+      <h3 id="el-compas-siempre-suma"><span class="tr">Premier conseil : la mesure est toujours complète</span></h3>
+      <p><span class="tr">Si votre première note tombe sur le 3e temps, les temps 1 et 2 ne disparaissent pas : le Score les remplit de silences et vous le dit sur-le-champ, avec une seule <i>annulation</i> pour revenir en arrière. De même pour un vide que vous laissez avant une note à l’intérieur de la mesure. Et si la valeur choisie ne tient pas dans ce qui reste, le Coach ne la raccourcit pas : il vous dit de la <b>lier</b> à la note suivante, ce que fait un musicien, plutôt que de laisser une valeur pointée déborder de la mesure. Depuis le message, le 🎓 ouvre la mini-leçon : la mesure comme une boîte de temps, le silence jumeau de chaque valeur, et comment compter les silences pour entrer à temps.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-registro"><span class="tr">Hors tessiture, et à qui la note convient mieux</span></h3>
+      <p><span class="tr">Le Coach connaît la tessiture de chaque instrument. Si vous écrivez une note que cet instrument ne possède pas, il le dit aussitôt ; et à l’ouverture d’un fichier, il parcourt l’œuvre et avertit une fois par cas, sans se répéter. Il va un pas plus loin : si la note tombe dans une <b>zone faible</b> de l’instrument — où elle sonne mais ne porte pas —, il suggère lequel des autres la dirait mieux.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="las-reglas-melodicas"><span class="tr">Les règles mélodiques · ce que l’oreille attend</span></h3>
+      <p><span class="tr">Quatre avertissements, tous formulés comme le ferait un professeur, pas un correcteur orthographique. Le <b>triton</b> : le saut le plus difficile à entonner, avec la suggestion d’y arriver par degrés conjoints. La <b>septième</b> : presque impossible à chanter sans référence. <b>Rattraper le saut</b> : après une sixte ou plus, l’oreille attend un retour par degré conjoint dans la direction opposée. Et la <b>tonique</b> : une phrase commence mieux à la maison, et se termine en y revenant — l’avertissement de conclusion attend que la dernière note complète la mesure finale, et pas seulement qu’elle soit la dernière que vous avez écrite. Le seuil se situe volontairement au-dessus de la <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-fifth" target="_blank" rel="noopener" title="Le livre — pour aller plus loin">quinte</a> : la mélodie modèle elle-même s’ouvre sur un saut de quinte et ne le rattrape jamais. Et elles ne s’appliquent pas à la <b>basse</b> : une basse saute des <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-octave" target="_blank" rel="noopener" title="Le livre — pour aller plus loin">octaves</a> par nature.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="avisan-no-bloquean"><span class="tr">Elles avertissent, elles ne bloquent pas · et c’est l’œuvre qui décide de ce qui est surveillé</span></h3>
+      <p><span class="tr">Aucune règle ne vous empêche d’écrire quoi que ce soit : si votre oreille préfère autre chose, c’est vous qui décidez. Et le choix des règles surveillées n’appartient pas au programme : il appartient <b>au fichier</b> — chaque œuvre ou exercice porte en lui la liste des règles, avec leur sévérité et les canaux auxquels elles s’appliquent. Un exercice du Niveau 1 surveille le contrepoint ; une œuvre à vous peut ne rien surveiller du tout. La seule chose qui retient vraiment l’écriture est le <b>verrou</b> sur la voix modèle d’une leçon, et même celui-ci peut être ouvert délibérément.</span></p>
+    </div>
+
+  </div>
+</section>
+
+<section id="juego">
+  <h2><span class="tr">Le jeu de composition · Niveau 1</span></h2>
+  <p class="lead"><span class="tr">Un seul fichier qui grandit. Vous ne changez jamais de document : la même œuvre s’agrandit d’étape en étape, et à la fin le fichier est le portrait de votre parcours. Les règles vous avertissent ; elles ne vous bloquent jamais — vous pouvez toujours écrire ce que vous voulez.</span></p>
+
+  <div class="steps">
+    <div class="step"><div class="n"></div><div><h3 id="etapa-melodias"><span class="tr">Les mélodies · section A</span></h3><p><span class="tr">La mélodie modèle reste fixe en haut et vous en écrivez sept de votre cru sur le même moule rythmique. Le Coach vous avertit si un saut reste sans résolution ou si la phrase ne revient pas à la maison.</span></p></div></div>
+    <div class="step"><div class="n"></div><div><h3 id="etapa-seccion-b"><span class="tr">Section B</span></h3><p><span class="tr">L’œuvre s’agrandit avec le B modèle, paroles comprises, et vous prolongez vos sept mélodies. Le B reste ouvert à dessein : c’est une longue question.</span></p></div></div>
+    <div class="step"><div class="n"></div><div><h3 id="etapa-parte-c"><span class="tr">Partie C + cadence</span></h3><p><span class="tr">Réexposition et cadence. Avec cela, la pièce se referme : A · B · C.</span></p></div></div>
+    <div class="step"><div class="n"></div><div><h3 id="etapa-duos"><span class="tr">Les duos</span></h3><p><span class="tr">Vous écrivez la basse sous chaque mélodie, en clé de fa : la voix qui porte l’harmonie. Les règles de contrepoint entrent ici en jeu — quintes et octaves parallèles, croisements. Et à la naissance de chaque duo, le Coach propose une idée : une quinte, un canon, un renversement, un miroir.</span></p></div></div>
+    <div class="step"><div class="n"></div><div><h3 id="etapa-trios"><span class="tr">Les trios</span></h3><p><span class="tr">La deuxième voix complète l’accord à l’intérieur du cadre que la mélodie et la basse ont déjà fixé.</span></p></div></div>
+    <div class="step"><div class="n"></div><div><h3 id="etapa-cuartetos"><span class="tr">Les quatuors</span></h3><p><span class="tr">Le ténor entre en clé de fa et la basse descend d’une octave : chaque bloc finit à quatre voix.</span></p></div></div>
+  </div>
+
+  <div class="specs">
+
+    <div class="spec">
+      <h3 id="como-se-cumple-una-etapa"><span class="tr">Quand une étape est terminée</span></h3>
+      <p><span class="tr">Rien à déclarer et aucun bouton à presser : une étape se referme quand <b>la dernière mesure de chaque voix est pleine</b> — de notes ou de silences, un accord comptant pour un —, sur les sept mélodies des trois premières étapes, les huit basses des duos, la deuxième voix des trios et le ténor des quatuors. Tant qu’il en manque, le Coach vous dit lesquelles sont terminées et lesquelles ne le sont pas, une fois par voix achevée.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-archivo-crece"><span class="tr">Et alors le fichier grandit de lui-même</span></h3>
+      <p><span class="tr">L’étape refermée, l’œuvre s’agrandit sans que vous ayez rien à faire : les nouvelles mesures arrivent, les notes et les paroles du modèle et l’étiquette de la partie, et la disposition s’adapte à ce qui suit — le zoom, le clavier en mode écriture, le bandeau ouvert et le curseur placé dans la première voix qui manque encore. Vous continuez à écrire là où vous vous étiez arrêté.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-candado"><span class="tr">Le verrou sur la voix modèle</span></h3>
+      <p><span class="tr">La mélodie modèle est scellée : si vous essayez d’écrire par-dessus, le Coach vous explique pourquoi il ne vous laisse pas faire plutôt que de vous laisser deviner. Les voix de référence de chaque bloc sont scellées elles aussi à mesure que vous vous en servez comme base, et celles-ci peuvent être <b>ouvertes délibérément</b> : quand vous le faites, le Coach vous dit ce que cela va vous coûter — que les voix que vous avez écrites au-dessus ont été pensées par rapport à la version précédente.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="las-imitaciones"><span class="tr">Les idées qu’il propose · avec vos propres notes</span></h3>
+      <p><span class="tr">À la naissance de chaque duo, le Coach en propose une sur quatre : l’imitation à la <b>quinte</b>, le <b>canon</b>, le <b>renversement</b> ou le <b>miroir</b> — la rétrogradation —, une par duo, dans l’ordre où vous les ouvrez. Et il ne l’explique pas dans l’abstrait : il la raconte sur vos propres <b>quatre premières notes</b>, nommées en do-ré-mi. C’est une proposition, pas un devoir : elle n’est enregistrée nulle part.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="la-estrella"><span class="tr">L’étoile, et celles qui s’accumulent</span></h3>
+      <p><span class="tr">Chaque étape refermée laisse une <b>☆ blanche</b> ; les six, une <b>★ dorée</b> ; toutes les cinq dorées, un <b>laurier</b>. L’étoile dorée n’est pas une décoration : elle est enregistrée dans le fichier avec votre nom, l’exercice et la date, elle s’accumule d’un exercice à l’autre, et elle s’ajoute aussi à votre nom d’auteur — elle est donc signée dans chaque copie de l’œuvre que vous en tirez.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="la-bitacora"><span class="tr">Le journal voyage dans l’œuvre</span></h3>
+      <p><span class="tr">Chaque jalon du parcours est enregistré avec sa date <b>dans le .mmf</b>, pas dans le programme : l’étape que vous avez refermée, le prix, le verrou que vous avez ouvert. Enregistrez sous, emportez le fichier, et le parcours est à l’intérieur. Votre nom s’écrit une seule fois et chaque exercice que vous ouvrez ensuite en hérite.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="la-cuenta-del-juego"><span class="tr">Votre mélodie est une parmi des billions</span></h3>
+      <p><span class="tr">Le moule de la section A compte quatorze cellules. Avec les huit degrés de l’octave, cela fait 8¹⁴ mélodies possibles — plus de quatre billions — et la pièce entière donne un nombre à trente-huit chiffres, de l’ordre des atomes de toute l’humanité réunie. Le Coach ne l’a pas noté quelque part : il <b>le calcule à partir de votre propre fichier</b>, et le dit à l’ouverture du niveau. <b>Clic droit sur le titre</b> de l’œuvre pour le relire quand vous voulez. Chaque choix que vous faites est un acte d’identité.</span></p>
+    </div>
+
+  </div>
+</section>
+
+<section id="avanzado">
+  <div class="eyebrow"><span class="tr">Troisième niveau · étude avancée</span></div>
+  <h2><span class="tr">Contrepoint, harmonie, orchestration et composition</span></h2>
+  <p class="lead"><span class="tr">Pour ceux qui connaissent déjà la musique et veulent aller plus loin. Cette partie est en construction et grandit à chaque version : ce qui fonctionne déjà a son lien.</span></p>
+
+  <div class="specs">
+
+    <div class="spec">
+      <h3 id="el-contrapunto"><span class="tr">Contrepoint · dès qu’il y a deux voix</span></h3>
+      <p><span class="tr">Dès que vous écrivez une deuxième voix, le Coach surveille ce qui se passe <b>entre</b> les voix : les <b>quintes</b> et les <b>octaves parallèles</b>, où les deux voix se fondent en une seule ; le <b>mouvement direct</b> vers une quinte ou une octave, qui laisse la consonance à découvert ; et le <b>croisement</b>, quand la voix inférieure passe au-dessus de la voix supérieure. Ce sont les règles selon lesquelles l’écriture à quatre voix s’enseigne depuis quatre cents ans, dites en une phrase et sans latin.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="rk-y-metrica"><span class="tr">R·K et 3·2 · deux rapports que vous demandez</span></h3>
+      <p><span class="tr">Deux boutons du Score qui ne parlent jamais d’eux-mêmes : vous les appelez quand vous voulez savoir. <b>R·K</b> lit chaque voix et indique dans quelle zone de son instrument se trouve l’essentiel de la musique, avec le caractère que Rimsky-Korsakov attribuait à cette zone — c’est le verdict sur la question de savoir si la ligne est écrite là où cet instrument parle. <b>3·2</b>, c’est la <b>métrique ressentie</b> : il mesure où tombe la basse, compte l’œuvre en 2+2+2 et en 3+3, et vous dit si ce qui sonne contredit la mesure écrite, ou si deux canaux jouent une hémiole que personne n’a écrite.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="pestana-orquestacion"><span class="tr">🎻 Orchestration · le coffre à instruments de la suite</span></h3>
+      <p><span class="tr">Tous les instruments, par pupitre — bois, cuivres, percussions, harpe et claviers, cordes, voix, synthétiseurs —, chacun avec sa tessiture, son régime et une barre qui montre où il a de la force. Un clic ouvre sa <b>fiche</b> : les quatre zones de Rimsky-Korsakov avec le caractère et la dynamique de chacune, et — quand cela existe — comment il <b>s’écrit</b> et comment il <b>se joue</b>, avec la source citée. C’est le même coffre qu’utilisent le Score, le Keyboard et le Register : une seule source pour toute la suite.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="salieri"><span class="tr">Salieri · le Music School Coach</span></h3>
+      <p><span class="tr">Le Suite Coach est patient et guide quelqu’un qui ne connaît pas la musique. <b>Salieri</b> est le maître exigeant de la suite : il sait tout ce qu’enseigne le Suite Coach et va plus loin. Il vit dans l’onglet <b>Salieri Atelier</b> du Coach et dans ces pages, qui forment le <b>Music School Coach</b>. Il coûte <b>49 € par an</b> et comprend toute la suite. Si vous avez déjà payé l’année de la suite (29 €) ou si votre école a une licence, Salieri s’ajoute pour <b>20 €</b>, jusqu’à la même date.</span></p>
+      <ul>
+        <li><span class="tr"><a href="../../suite/contrapunto.html">Contrepoint avec Salieri</a> : les cinq espèces de Fux sur son cantus firmus, l’imitation et le canon, l’exposition de la fugue et la fugue complète, en huit leçons avec des exemples à ouvrir dans le Score et des feuilles à travailler au crayon.</span></li>
+        <li><span class="tr"><a href="../../suite/fuga-maquina.html">La machine à fugues</a> : les rouleaux proposent un sujet et la machine construit la réponse, les entrées et la longueur de la fugue ; elle s’ouvre dans le Score pour continuer à écrire.</span></li>
+        <li><span class="tr"><a href="../../suite/armonia-maquina.html">La machine d’harmonie</a> : choral, mélodie accompagnée et piano, par époque — modale, baroque, classique, romantique, impressionniste et jazz — et dans les sept modes ; on la corrige dans le Score et elle revient à la machine.</span></li>
+        <li><span class="tr"><a href="../../suite/rk-mezclador.html">Orchestration</a> : les 314 exemples des <i>Principes d’orchestration</i> de Rimski-Korsakov, par instrument, rôle, mouvement, registre et technique, pour les écouter en accord pythagoricien dans le Score.</span></li>
+        <li><span class="tr"><a href="../../suite/conductor/index.html">Direction d’orchestre</a> : quand l’orchestre joue bien et que quelque chose ne colle pas, le conflit d’intonation ou d’enharmonie en rouge et sa solution, l’un après l’autre.</span></li>
+      </ul>
+    </div>
+
+    <div class="spec">
+      <h3 id="composicion"><span class="tr">Composition · en construction</span></h3>
+      <p><span class="tr">Le jeu du Niveau 1 est la première porte : d’une mélodie à une œuvre à quatre voix. La suite est en construction : des machines de composition qui partent de chorals, de fugues et de quatuors du répertoire, pour construire des progressions, des répliques et des formes avec votre propre matériau, et les ouvrir dans le Score pour continuer à écrire.</span></p>
+    </div>
+
+  </div>
+</section>
+
 <section id="manejo">
-  <div class="eyebrow"><span class="tr">Premier niveau · prise en main</span></div>
+  <div class="eyebrow"><span class="tr">Le côté pratique · prise en main</span></div>
   <h2><span class="tr">Ouvrir le Coach, l’allumer et choisir la langue</span></h2>
   <p class="lead"><span class="tr">Ce qu’il faut pour l’utiliser : où il s’ouvre, comment l’allumer et l’éteindre, dans quelle langue il parle et ce que contient chaque onglet.</span></p>
 
@@ -156,135 +329,6 @@
   </div>
 </section>
 
-
-<section id="avisos">
-  <div class="eyebrow"><span class="tr">Deuxième niveau · pendant que vous écrivez</span></div>
-  <h2><span class="tr">Ce que le Coach vous signale</span></h2>
-  <p class="lead"><span class="tr">Avec l’oreille réveillée, le Coach regarde ce que vous écrivez et vous prévient comme le ferait un professeur. Il ne bloque jamais.</span></p>
-
-  <div class="specs">
-
-    <div class="spec">
-      <h3 id="el-compas-siempre-suma"><span class="tr">Premier conseil : la mesure est toujours complète</span></h3>
-      <p><span class="tr">Si votre première note tombe sur le 3e temps, les temps 1 et 2 ne disparaissent pas : le Score les remplit de silences et vous le dit sur-le-champ, avec une seule <i>annulation</i> pour revenir en arrière. De même pour un vide que vous laissez avant une note à l’intérieur de la mesure. Et si la valeur choisie ne tient pas dans ce qui reste, le Coach ne la raccourcit pas : il vous dit de la <b>lier</b> à la note suivante, ce que fait un musicien, plutôt que de laisser une valeur pointée déborder de la mesure. Depuis le message, le 🎓 ouvre la mini-leçon : la mesure comme une boîte de temps, le silence jumeau de chaque valeur, et comment compter les silences pour entrer à temps.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="el-registro"><span class="tr">Hors tessiture, et à qui la note convient mieux</span></h3>
-      <p><span class="tr">Le Coach connaît la tessiture de chaque instrument. Si vous écrivez une note que cet instrument ne possède pas, il le dit aussitôt ; et à l’ouverture d’un fichier, il parcourt l’œuvre et avertit une fois par cas, sans se répéter. Il va un pas plus loin : si la note tombe dans une <b>zone faible</b> de l’instrument — où elle sonne mais ne porte pas —, il suggère lequel des autres la dirait mieux.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="las-reglas-melodicas"><span class="tr">Les règles mélodiques · ce que l’oreille attend</span></h3>
-      <p><span class="tr">Quatre avertissements, tous formulés comme le ferait un professeur, pas un correcteur orthographique. Le <b>triton</b> : le saut le plus difficile à entonner, avec la suggestion d’y arriver par degrés conjoints. La <b>septième</b> : presque impossible à chanter sans référence. <b>Rattraper le saut</b> : après une sixte ou plus, l’oreille attend un retour par degré conjoint dans la direction opposée. Et la <b>tonique</b> : une phrase commence mieux à la maison, et se termine en y revenant — l’avertissement de conclusion attend que la dernière note complète la mesure finale, et pas seulement qu’elle soit la dernière que vous avez écrite. Le seuil se situe volontairement au-dessus de la <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-fifth" target="_blank" rel="noopener" title="Le livre — pour aller plus loin">quinte</a> : la mélodie modèle elle-même s’ouvre sur un saut de quinte et ne le rattrape jamais. Et elles ne s’appliquent pas à la <b>basse</b> : une basse saute des <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-octave" target="_blank" rel="noopener" title="Le livre — pour aller plus loin">octaves</a> par nature.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="avisan-no-bloquean"><span class="tr">Elles avertissent, elles ne bloquent pas · et c’est l’œuvre qui décide de ce qui est surveillé</span></h3>
-      <p><span class="tr">Aucune règle ne vous empêche d’écrire quoi que ce soit : si votre oreille préfère autre chose, c’est vous qui décidez. Et le choix des règles surveillées n’appartient pas au programme : il appartient <b>au fichier</b> — chaque œuvre ou exercice porte en lui la liste des règles, avec leur sévérité et les canaux auxquels elles s’appliquent. Un exercice du Niveau 1 surveille le contrepoint ; une œuvre à vous peut ne rien surveiller du tout. La seule chose qui retient vraiment l’écriture est le <b>verrou</b> sur la voix modèle d’une leçon, et même celui-ci peut être ouvert délibérément.</span></p>
-    </div>
-
-  </div>
-</section>
-
-
-<section>
-  <h2><span class="tr">Le jeu de composition · Niveau 1</span></h2>
-  <p class="lead"><span class="tr">Un seul fichier qui grandit. Vous ne changez jamais de document : la même œuvre s’agrandit d’étape en étape, et à la fin le fichier est le portrait de votre parcours. Les règles vous avertissent ; elles ne vous bloquent jamais — vous pouvez toujours écrire ce que vous voulez.</span></p>
-
-  <div class="steps">
-    <div class="step"><div class="n"></div><div><h3 id="etapa-melodias"><span class="tr">Les mélodies · section A</span></h3><p><span class="tr">La mélodie modèle reste fixe en haut et vous en écrivez sept de votre cru sur le même moule rythmique. Le Coach vous avertit si un saut reste sans résolution ou si la phrase ne revient pas à la maison.</span></p></div></div>
-    <div class="step"><div class="n"></div><div><h3 id="etapa-seccion-b"><span class="tr">Section B</span></h3><p><span class="tr">L’œuvre s’agrandit avec le B modèle, paroles comprises, et vous prolongez vos sept mélodies. Le B reste ouvert à dessein : c’est une longue question.</span></p></div></div>
-    <div class="step"><div class="n"></div><div><h3 id="etapa-parte-c"><span class="tr">Partie C + cadence</span></h3><p><span class="tr">Réexposition et cadence. Avec cela, la pièce se referme : A · B · C.</span></p></div></div>
-    <div class="step"><div class="n"></div><div><h3 id="etapa-duos"><span class="tr">Les duos</span></h3><p><span class="tr">Vous écrivez la basse sous chaque mélodie, en clé de fa : la voix qui porte l’harmonie. Les règles de contrepoint entrent ici en jeu — quintes et octaves parallèles, croisements. Et à la naissance de chaque duo, le Coach propose une idée : une quinte, un canon, un renversement, un miroir.</span></p></div></div>
-    <div class="step"><div class="n"></div><div><h3 id="etapa-trios"><span class="tr">Les trios</span></h3><p><span class="tr">La deuxième voix complète l’accord à l’intérieur du cadre que la mélodie et la basse ont déjà fixé.</span></p></div></div>
-    <div class="step"><div class="n"></div><div><h3 id="etapa-cuartetos"><span class="tr">Les quatuors</span></h3><p><span class="tr">Le ténor entre en clé de fa et la basse descend d’une octave : chaque bloc finit à quatre voix.</span></p></div></div>
-  </div>
-
-  <div class="specs">
-
-    <div class="spec">
-      <h3 id="como-se-cumple-una-etapa"><span class="tr">Quand une étape est terminée</span></h3>
-      <p><span class="tr">Rien à déclarer et aucun bouton à presser : une étape se referme quand <b>la dernière mesure de chaque voix est pleine</b> — de notes ou de silences, un accord comptant pour un —, sur les sept mélodies des trois premières étapes, les huit basses des duos, la deuxième voix des trios et le ténor des quatuors. Tant qu’il en manque, le Coach vous dit lesquelles sont terminées et lesquelles ne le sont pas, une fois par voix achevée.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="el-archivo-crece"><span class="tr">Et alors le fichier grandit de lui-même</span></h3>
-      <p><span class="tr">L’étape refermée, l’œuvre s’agrandit sans que vous ayez rien à faire : les nouvelles mesures arrivent, les notes et les paroles du modèle et l’étiquette de la partie, et la disposition s’adapte à ce qui suit — le zoom, le clavier en mode écriture, le bandeau ouvert et le curseur placé dans la première voix qui manque encore. Vous continuez à écrire là où vous vous étiez arrêté.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="el-candado"><span class="tr">Le verrou sur la voix modèle</span></h3>
-      <p><span class="tr">La mélodie modèle est scellée : si vous essayez d’écrire par-dessus, le Coach vous explique pourquoi il ne vous laisse pas faire plutôt que de vous laisser deviner. Les voix de référence de chaque bloc sont scellées elles aussi à mesure que vous vous en servez comme base, et celles-ci peuvent être <b>ouvertes délibérément</b> : quand vous le faites, le Coach vous dit ce que cela va vous coûter — que les voix que vous avez écrites au-dessus ont été pensées par rapport à la version précédente.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="las-imitaciones"><span class="tr">Les idées qu’il propose · avec vos propres notes</span></h3>
-      <p><span class="tr">À la naissance de chaque duo, le Coach en propose une sur quatre : l’imitation à la <b>quinte</b>, le <b>canon</b>, le <b>renversement</b> ou le <b>miroir</b> — la rétrogradation —, une par duo, dans l’ordre où vous les ouvrez. Et il ne l’explique pas dans l’abstrait : il la raconte sur vos propres <b>quatre premières notes</b>, nommées en do-ré-mi. C’est une proposition, pas un devoir : elle n’est enregistrée nulle part.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="la-estrella"><span class="tr">L’étoile, et celles qui s’accumulent</span></h3>
-      <p><span class="tr">Chaque étape refermée laisse une <b>☆ blanche</b> ; les six, une <b>★ dorée</b> ; toutes les cinq dorées, un <b>laurier</b>. L’étoile dorée n’est pas une décoration : elle est enregistrée dans le fichier avec votre nom, l’exercice et la date, elle s’accumule d’un exercice à l’autre, et elle s’ajoute aussi à votre nom d’auteur — elle est donc signée dans chaque copie de l’œuvre que vous en tirez.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="la-bitacora"><span class="tr">Le journal voyage dans l’œuvre</span></h3>
-      <p><span class="tr">Chaque jalon du parcours est enregistré avec sa date <b>dans le .mmf</b>, pas dans le programme : l’étape que vous avez refermée, le prix, le verrou que vous avez ouvert. Enregistrez sous, emportez le fichier, et le parcours est à l’intérieur. Votre nom s’écrit une seule fois et chaque exercice que vous ouvrez ensuite en hérite.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="la-cuenta-del-juego"><span class="tr">Votre mélodie est une parmi des billions</span></h3>
-      <p><span class="tr">Le moule de la section A compte quatorze cellules. Avec les huit degrés de l’octave, cela fait 8¹⁴ mélodies possibles — plus de quatre billions — et la pièce entière donne un nombre à trente-huit chiffres, de l’ordre des atomes de toute l’humanité réunie. Le Coach ne l’a pas noté quelque part : il <b>le calcule à partir de votre propre fichier</b>, et le dit à l’ouverture du niveau. <b>Clic droit sur le titre</b> de l’œuvre pour le relire quand vous voulez. Chaque choix que vous faites est un acte d’identité.</span></p>
-    </div>
-
-  </div>
-</section>
-
-
-<section id="avanzado">
-  <div class="eyebrow"><span class="tr">Troisième niveau · étude avancée</span></div>
-  <h2><span class="tr">Contrepoint, harmonie, orchestration et composition</span></h2>
-  <p class="lead"><span class="tr">Pour ceux qui connaissent déjà la musique et veulent aller plus loin. Cette partie est en construction et grandit à chaque version : ce qui fonctionne déjà a son lien.</span></p>
-
-  <div class="specs">
-
-    <div class="spec">
-      <h3 id="el-contrapunto"><span class="tr">Contrepoint · dès qu’il y a deux voix</span></h3>
-      <p><span class="tr">Dès que vous écrivez une deuxième voix, le Coach surveille ce qui se passe <b>entre</b> les voix : les <b>quintes</b> et les <b>octaves parallèles</b>, où les deux voix se fondent en une seule ; le <b>mouvement direct</b> vers une quinte ou une octave, qui laisse la consonance à découvert ; et le <b>croisement</b>, quand la voix inférieure passe au-dessus de la voix supérieure. Ce sont les règles selon lesquelles l’écriture à quatre voix s’enseigne depuis quatre cents ans, dites en une phrase et sans latin.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="rk-y-metrica"><span class="tr">R·K et 3·2 · deux rapports que vous demandez</span></h3>
-      <p><span class="tr">Deux boutons du Score qui ne parlent jamais d’eux-mêmes : vous les appelez quand vous voulez savoir. <b>R·K</b> lit chaque voix et indique dans quelle zone de son instrument se trouve l’essentiel de la musique, avec le caractère que Rimsky-Korsakov attribuait à cette zone — c’est le verdict sur la question de savoir si la ligne est écrite là où cet instrument parle. <b>3·2</b>, c’est la <b>métrique ressentie</b> : il mesure où tombe la basse, compte l’œuvre en 2+2+2 et en 3+3, et vous dit si ce qui sonne contredit la mesure écrite, ou si deux canaux jouent une hémiole que personne n’a écrite.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="pestana-orquestacion"><span class="tr">🎻 Orchestration · le coffre à instruments de la suite</span></h3>
-      <p><span class="tr">Tous les instruments, par pupitre — bois, cuivres, percussions, harpe et claviers, cordes, voix, synthétiseurs —, chacun avec sa tessiture, son régime et une barre qui montre où il a de la force. Un clic ouvre sa <b>fiche</b> : les quatre zones de Rimsky-Korsakov avec le caractère et la dynamique de chacune, et — quand cela existe — comment il <b>s’écrit</b> et comment il <b>se joue</b>, avec la source citée. C’est le même coffre qu’utilisent le Score, le Keyboard et le Register : une seule source pour toute la suite.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="salieri"><span class="tr">Salieri · le Music School Coach</span></h3>
-      <p><span class="tr">Le Suite Coach est patient et guide quelqu’un qui ne connaît pas la musique. <b>Salieri</b> est le maître exigeant de la suite : il sait tout ce qu’enseigne le Suite Coach et va plus loin. Il vit dans l’onglet <b>Salieri Atelier</b> du Coach et dans ces pages, qui forment le <b>Music School Coach</b>. Il coûte <b>49 € par an</b> et comprend toute la suite. Si vous avez déjà payé l’année de la suite (29 €) ou si votre école a une licence, Salieri s’ajoute pour <b>20 €</b>, jusqu’à la même date.</span></p>
-      <ul>
-        <li><span class="tr"><a href="../../suite/contrapunto.html">Contrepoint avec Salieri</a> : les cinq espèces de Fux sur son cantus firmus, l’imitation et le canon, l’exposition de la fugue et la fugue complète, en huit leçons avec des exemples à ouvrir dans le Score et des feuilles à travailler au crayon.</span></li>
-        <li><span class="tr"><a href="../../suite/fuga-maquina.html">La machine à fugues</a> : les rouleaux proposent un sujet et la machine construit la réponse, les entrées et la longueur de la fugue ; elle s’ouvre dans le Score pour continuer à écrire.</span></li>
-        <li><span class="tr"><a href="../../suite/armonia-maquina.html">La machine d’harmonie</a> : choral, mélodie accompagnée et piano, par époque — modale, baroque, classique, romantique, impressionniste et jazz — et dans les sept modes ; on la corrige dans le Score et elle revient à la machine.</span></li>
-        <li><span class="tr"><a href="../../suite/rk-mezclador.html">Orchestration</a> : les 314 exemples des <i>Principes d’orchestration</i> de Rimski-Korsakov, par instrument, rôle, mouvement, registre et technique, pour les écouter en accord pythagoricien dans le Score.</span></li>
-        <li><span class="tr"><a href="../../suite/conductor/index.html">Direction d’orchestre</a> : quand l’orchestre joue bien et que quelque chose ne colle pas, le conflit d’intonation ou d’enharmonie en rouge et sa solution, l’un après l’autre.</span></li>
-      </ul>
-    </div>
-
-    <div class="spec">
-      <h3 id="composicion"><span class="tr">Composition · en construction</span></h3>
-      <p><span class="tr">Le jeu du Niveau 1 est la première porte : d’une mélodie à une œuvre à quatre voix. La suite est en construction : des machines de composition qui partent de chorals, de fugues et de quatuors du répertoire, pour construire des progressions, des répliques et des formes avec votre propre matériau, et les ouvrir dans le Score pour continuer à écrire.</span></p>
-    </div>
-
-  </div>
-</section>
-
-
 <section>
   <h2><span class="tr">Ce qui arrive</span></h2>
 
@@ -345,6 +389,10 @@
   <span class="foot-rights">© 2001–2026 Music Motion · <a href="../contacto.html#marcas"><span class="tr">Marques déposées</span></a> · <a href="../contacto.html#aviso-legal"><span class="tr">Mentions légales</span></a></span>
 </footer>
 
+<script>/* 2026-12-03: un enlace a una función plegada abre su bloque */
+(function(){function go(h){var t=h&&document.getElementById(h.slice(1));if(!t)return;var d=t.closest('details');if(d)d.open=true;setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});},30);}
+document.querySelectorAll('a[data-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));go(a.getAttribute('href'));});});
+if(location.hash)go(location.hash);})();</script>
 <script src="../../suite/mm-theme.js"></script>
 <script src="../../suite/site.js"></script>
 

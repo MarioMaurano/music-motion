@@ -19,6 +19,32 @@
 <!-- 2026-10-14 · nombres para los buscadores -->
 <meta name="keywords" content="Music Motion, MusicMotion, Music Motion Suite, mm Suite, Pythagorean Tuner, ScoreSuite, Cosmic Keyboard, Score Editor, Coach, afinación pitagórica, Pythagorean tuning, accord pythagoricien, pythagorese stemming, pythagoreische Stimmung, afinador gratis, free tuner, afinador no temperado, Re♯ ≠ Mi♭, teclado pitagórico, clases de música gratis, free music lessons, cours de musique gratuits, gratis muzieklessen, kostenloser Musikunterricht, clases de música para primaria, primary school music lessons, pedagogía musical, music education, éducation musicale, muziekeducatie, Musikpädagogik, educación musical">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Coach — Music Motion", "isPartOf": {"@type": "WebSite", "@id": "https://musicmotionsuite.com/#website", "name": "Music Motion", "alternateName": ["MusicMotion", "Music Motion Suite", "mm Suite"], "url": "https://musicmotionsuite.com/"}}</script>
+<style>
+/* 2026-12-03 Duarte · Coach (mismo modelo que keyboard.html y score.html) */
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.kb-h2{margin:44px 0 0}
+.kb-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+@media(max-width:1000px){.kb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kb-cards{grid-template-columns:1fr}}
+.kb-card{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:var(--rad);padding:16px 18px;display:flex;flex-direction:column;gap:9px}
+.kb-card b{font-size:1.08rem;color:var(--text)}.kb-card p{margin:0;font-size:var(--fs-sm);max-width:none;flex-grow:1}
+.kb-card a{font-family:var(--ff-mono);font-size:.82rem;color:var(--blue);text-decoration:none}
+.kb-card-img{display:block;height:78px;width:auto;max-width:100%;object-fit:contain;object-position:left;border-radius:6px;border:1px solid var(--border);background:#e9dcb9}
+details.kb-fold{margin-top:34px}
+details.kb-fold>summary{cursor:pointer;font-family:var(--ff-display);font-weight:700;font-size:1.35rem;color:var(--text);list-style:none}
+details.kb-fold>summary::-webkit-details-marker{display:none}
+details.kb-fold>summary::after{content:" ▸";color:var(--blue)}details.kb-fold[open]>summary::after{content:" ▾"}
+.kb-card-img.big{height:150px;background:none;border:0}
+.kb-card-img.wide{height:auto;width:100%;background:none}
+.kb-cards{grid-template-columns:1fr!important;gap:14px}
+.kb-card{display:grid!important;grid-template-columns:340px 1fr;gap:22px!important;align-items:center}
+.kb-med{display:flex;justify-content:center;align-items:center}.kb-txt{display:flex;flex-direction:column;gap:8px}
+.kb-med .kb-card-img{height:auto;width:100%}
+@media(max-width:700px){.kb-card{grid-template-columns:1fr}}
+.kb-med img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--border)}
+.kb-bridge{margin:30px 0 0;max-width:none}
+</style>
 <link rel="alternate" hreflang="es" href="https://musicmotionsuite.com/suite/coach.html"><link rel="alternate" hreflang="en" href="https://musicmotionsuite.com/suite/coach.html"><link rel="alternate" hreflang="fr" href="https://musicmotionsuite.com/fr/suite/coach.html"><link rel="alternate" hreflang="nl" href="https://musicmotionsuite.com/nl/suite/coach.html"><link rel="alternate" hreflang="de" href="https://musicmotionsuite.com/de/suite/coach.html"><link rel="alternate" hreflang="x-default" href="https://musicmotionsuite.com/suite/coach.html"><style>/* armar-idiomas: enlaces del selector con el aspecto de los botones */.langtog a{display:inline-block;color:var(--textm);font-family:var(--ff-mono);font-size:.72rem;letter-spacing:1px;padding:5px 9px;text-decoration:none;transition:all .15s}.langtog a:hover{color:var(--gold)}.langtog a.on{background:var(--gold);color:#0a0a10;font-weight:500}[data-lang="fr"] .es,[data-lang="nl"] .es,[data-lang="de"] .es{display:none}</style></head>
 <body>
 
@@ -54,30 +80,177 @@
 
 <section style="border-bottom:none">
   <a class="backlink" href="index.html#apps">← <span class="es">Volver a la suite</span><span class="en">Back to the suite</span></a>
+  <!-- 2026-12-03 Duarte: primero lo que gana el lector (un maestro que escucha y un camino para componer); el manejo, después. Antes: _HISTORY/sitio — antes de Coach Duarte 2026-12-03/ -->
+  <div class="kb-hero">
+  <div>
   <div class="app-eyebrow">⊞ Coach</div>
   <h1>
-    <span class="es">El asesor, y el aula.</span>
-    <span class="en">The advisor, and the classroom.</span>
+    <span class="es">Escribes, y un maestro te escucha.</span>
+    <span class="en">You write, and a teacher listens.</span>
   </h1>
   <p class="lead">
-    <span class="es">Dos cosas en una. Mientras escribes, el Coach mira por encima del hombro y avisa: el compás que no cierra, el salto que quedó sin resolver, la nota que ese instrumento no tiene. Y cuando quieres aprender, conduce: un nivel de composición entero, de una melodía a una obra a cuatro voces. Avisa, nunca bloquea — y no dice una palabra hasta que tú lo enciendas.</span>
-    <span class="en">Two things in one. While you write, the Coach looks over your shoulder and warns you: the bar that does not close, the leap left unresolved, the note that instrument does not have. And when you want to learn, it leads: a whole level of composition, from one melody to a four-voice piece. It warns, it never blocks — and it does not say a word until you switch it on.</span>
+    <span class="es">Mientras escribes, la aplicación Coach mira tu partitura y te avisa como lo haría un maestro: el compás que no cierra, el salto que quedó sin resolver, la nota que ese instrumento no tiene. Y si quieres aprender, te lleva de una melodía a una obra a cuatro voces escrita por ti. Avisa, nunca bloquea.</span>
+    <span class="en">While you write, the Coach app looks at your score and tells you what a teacher would: the bar that does not close, the leap left unresolved, the note that instrument does not have. And if you want to learn, it takes you from one melody to a four-voice piece written by you. It warns, it never blocks.</span>
   </p>
-
   <div class="launch">
     <a class="btn-launch" href="../apps/mm-coach.html">▶ <span class="es">Abrir la ventana del Coach</span><span class="en">Open the Coach window</span></a>
-    <a class="btn-launch" href="../apps/mmk-scorekeyboard.html">▶ <span class="es">Abrir Cosmic Keyboard</span><span class="en">Open Cosmic Keyboard</span></a>
+    <a class="btn-launch" href="../apps/mmk-scorekeyboard.html">⊞ <span class="es">Abrir la suite completa</span><span class="en">Open the full suite</span></a>
   </div>
-  <div class="note">
-    <span class="es"><b>El Coach ya enseña.</b> Además de aconsejar, conduce: el <b>Nivel 1</b> del juego de composición está terminado y se juega de punta a punta. Empiezas con una melodía modelo —<i>Ah, vous dirai-je, Maman</i>— y terminas con una obra a cuatro voces escrita por ti, sin haber estudiado teoría. Sigue creciendo, y esta página crece con él.</span><span class="en"><b>The Coach already teaches.</b> Beyond advising, it leads: <b>Level 1</b> of the composition game is finished and playable end to end. You start from a model melody —<i>Ah, vous dirai-je, Maman</i>— and end with a four-voice piece written by you, without having studied theory. It keeps growing, and this page grows with it.</span>
+  </div>
+  <figure class="kb-hero-img"><img src="media/co/co-hero.webp" alt="" width="1400" height="781"></figure>
   </div>
 
-  <p class="small" style="margin-top:14px"><span class="es">Esta página va por niveles: <a href="#manejo">el manejo</a> · <a href="#avisos">lo que te avisa mientras escribes, y el juego de composición</a> · <a href="#avanzado">el estudio avanzado</a>. Crece con cada versión.</span><span class="en">This page goes by levels: <a href="#manejo">getting around</a> · <a href="#avisos">what it tells you while you write, and the composition game</a> · <a href="#avanzado">advanced study</a>. It grows with every version.</span></p>
+  <h2 class="kb-h2"><span class="es">Qué puedes hacer</span><span class="en">What you can do</span></h2>
+  <div class="kb-cards">
+    <div class="kb-card"><div class="kb-med"><img src="media/co/co-dice.webp" alt=""></div><div class="kb-txt">
+      <b><span class="es">Escribir con alguien que te avisa</span><span class="en">Write with someone who tells you</span></b>
+      <p><span class="es">El compás que no suma, la nota fuera del registro del instrumento, la melodía que el oído no espera. El aviso llega en una frase corta y, si quieres el porqué, lo pides.</span><span class="en">The bar that does not add up, the note outside the instrument’s range, the melody the ear does not expect. The warning comes in a short sentence and, if you want the reason, you ask for it.</span></p>
+      <a href="#avisos"><span class="es">Lo que te avisa →</span><span class="en">What it tells you →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="media/co/co-juego.webp" alt=""></div><div class="kb-txt">
+      <b><span class="es">Componer de una melodía a cuatro voces</span><span class="en">Compose from one melody to four voices</span></b>
+      <p><span class="es">El juego de composición empieza con <i>Ah, vous dirai-je, Maman</i> y termina con una obra a cuatro voces escrita por ti, sin haber estudiado teoría. Es un solo archivo que crece etapa a etapa.</span><span class="en">The composition game starts with <i>Ah, vous dirai-je, Maman</i> and ends with a four-voice piece written by you, without having studied theory. It is one single file that grows stage by stage.</span></p>
+      <a href="#juego"><span class="es">El juego, etapa a etapa →</span><span class="en">The game, stage by stage →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="media/suite-salieri.webp" alt=""></div><div class="kb-txt">
+      <b><span class="es">Ir más hondo con Salieri</span><span class="en">Go deeper with Salieri</span></b>
+      <p><span class="es">Para quien ya sabe música: contrapunto, armonía y orquestación, con Salieri como maestro que corrige dentro de la aplicación.</span><span class="en">For those who already know music: counterpoint, harmony and orchestration, with Salieri as the teacher who corrects inside the app.</span></p>
+      <a href="#avanzado"><span class="es">El estudio avanzado →</span><span class="en">Advanced study →</span></a></div></div>
+    <div class="kb-card"><div class="kb-med"><img src="media/co/co-idioma.webp" alt=""></div><div class="kb-txt">
+      <b><span class="es">En tu idioma, y solo cuando quieras</span><span class="en">In your language, and only when you want</span></b>
+      <p><span class="es">Habla español, inglés, francés, neerlandés y alemán. No dice una palabra hasta que lo enciendes, y eliges quién te acompaña: el Suite Coach, cercano, o Salieri, exigente.</span><span class="en">It speaks Spanish, English, French, Dutch and German. It does not say a word until you switch it on, and you choose who keeps you company: the Suite Coach, friendly, or Salieri, demanding.</span></p>
+      <a href="#manejo"><span class="es">Cómo se enciende →</span><span class="en">How to switch it on →</span></a></div></div>
+  </div>
+
+  <p class="kb-bridge"><span class="es">Primero, lo que te dice mientras escribes; después, el juego que te enseña a componer; y al final, cómo se abre y se enciende.</span><span class="en">First, what it tells you while you write; then, the game that teaches you to compose; and at the end, how to open it and switch it on.</span></p>
 </section>
 
 
+<section id="avisos">
+  <div class="eyebrow"><span class="es">Mientras escribes</span><span class="en">While you write</span></div>
+  <h2><span class="es">Lo que el Coach te avisa</span><span class="en">What the Coach tells you</span></h2>
+  <p class="lead"><span class="es">Con la oreja despierta, el Coach mira lo que escribes y avisa como lo haría un maestro. Nunca bloquea.</span><span class="en">With the ear awake, the Coach watches what you write and tells you as a teacher would. It never blocks.</span></p>
+
+  <div class="specs">
+
+    <div class="spec">
+      <h3 id="el-compas-siempre-suma"><span class="es">El primer consejo: el compás siempre suma</span><span class="en">First advice: the bar always adds up</span></h3>
+      <p><span class="es">Si tu primera nota entra en el tiempo 3, los tiempos 1 y 2 no desaparecen: el Score los completa con silencios y te lo cuenta ahí mismo, con un solo <i>undo</i> para deshacerlo. Lo mismo con el hueco que dejas antes de una nota dentro del compás. Y si la figura que elegiste no entra en lo que queda, el Coach no la recorta: te dice que se ata con una <b>ligadura</b> a la nota siguiente, que es lo que hace un músico, y no con un puntillo que desborda el compás. Del mensajito, el 🎓 abre la minilección: el compás como caja de tiempos, el silencio gemelo de cada figura, y cómo contar los silencios para entrar a tiempo.</span><span class="en">If your first note lands on beat 3, beats 1 and 2 do not vanish: the Score fills them with rests and tells you right there, with a single <i>undo</i> to take it back. The same for a gap you leave before a note inside the bar. And if the value you picked does not fit in what is left, the Coach does not trim it: it tells you to <b>tie</b> it to the next note, which is what a musician does, rather than let a dotted value spill over the bar. From the message, the 🎓 opens the mini-lesson: the bar as a box of beats, each value's twin rest, and how to count rests to come in on time.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-registro"><span class="es">Fuera de registro, y a quién le queda mejor</span><span class="en">Out of range, and who it suits better</span></h3>
+      <p><span class="es">El Coach conoce el registro de cada instrumento. Si escribes una nota que ese instrumento no tiene, te lo dice en el momento; y al abrir un archivo hace un barrido y avisa una sola vez por caso, sin repetirse. Va un paso más: si la nota cae en una <b>zona débil</b> del instrumento —donde suena pero no habla— te sugiere cuál de los otros la diría mejor.</span><span class="en">The Coach knows every instrument's range. If you write a note that instrument does not have, it says so at once; and on opening a file it sweeps the piece and warns once per case, without repeating itself. It goes one step further: if the note falls in a <b>weak zone</b> of the instrument —where it sounds but does not speak— it suggests which of the others would say it better.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="las-reglas-melodicas"><span class="es">Las reglas de la melodía · lo que el oído espera</span><span class="en">The melodic rules · what the ear expects</span></h3>
+      <p><span class="es">Cuatro avisos, todos dichos como los diría un maestro y no un corrector. El <b>tritono</b>: el salto más difícil de entonar, y la sugerencia de llegar por grado conjunto. La <b>séptima</b>: casi incantable sin una referencia. <b>Recuperar el salto</b>: después de una sexta o más, el oído espera volver por grado conjunto en sentido contrario. Y la <b>tónica</b>: la frase arranca mejor en casa, y cierra volviendo a casa — el aviso del cierre espera a que la última nota complete el compás final, no a que sea la última que escribiste. El umbral está puesto a propósito por encima de la <a href="https://sites.google.com/view/when-sound-becomes-music/espa%C3%B1ol/sonido-natural/geometr%C3%ADa-del-sonido/quinta-perfecta" target="_blank" rel="noopener" title="El libro — para profundizar">quinta</a>: la propia melodía modelo abre con un salto de quinta y no lo recupera. Y al <b>bajo</b> no se le aplican: un bajo salta <a href="https://sites.google.com/view/when-sound-becomes-music/espa%C3%B1ol/sonido-natural/geometr%C3%ADa-del-sonido/la-octava" target="_blank" rel="noopener" title="El libro — para profundizar">octavas</a> por oficio.</span><span class="en">Four warnings, all of them spoken the way a teacher would, not a spell-checker. The <b>tritone</b>: the hardest leap to pitch, with the suggestion of arriving by step. The <b>seventh</b>: near-unsingable without a reference. <b>Recovering the leap</b>: after a sixth or more, the ear expects to come back by step in the opposite direction. And the <b>tonic</b>: a phrase starts better at home, and closes by coming home — the closing warning waits until the last note completes the final bar, not merely until it is the last one you wrote. The threshold sits deliberately above the <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-fifth" target="_blank" rel="noopener" title="The book — to go deeper">fifth</a>: the model melody itself opens with a fifth leap and never recovers it. And they are not applied to the <b>bass</b>: a bass leaps <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-octave" target="_blank" rel="noopener" title="The book — to go deeper">octaves</a> for a living.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="avisan-no-bloquean"><span class="es">Avisan, no bloquean · y la obra decide qué se vigila</span><span class="en">They warn, they do not block · and the piece decides what is watched</span></h3>
+      <p><span class="es">Ninguna regla te impide escribir nada: si tu oído prefiere otra cosa, mandas tú. Y qué reglas se vigilan no lo decide el programa: lo decide <b>el archivo</b> — cada obra o ejercicio lleva adentro la lista de reglas, con su severidad y a qué canales se aplican. Un ejercicio del Nivel 1 vigila el contrapunto; una obra tuya puede no vigilar nada. Lo único que de verdad frena la escritura es el <b>candado</b> de la voz modelo de una lección, y hasta ese se puede abrir a conciencia.</span><span class="en">No rule stops you from writing anything: if your ear prefers something else, you are in charge. And which rules are watched is not the program's decision: it is <b>the file's</b> — every piece or exercise carries the list of rules inside it, with their severity and which channels they apply to. A Level 1 exercise watches counterpoint; a piece of your own may watch nothing at all. The only thing that really holds writing back is the <b>lock</b> on a lesson's model voice, and even that one can be opened deliberately.</span></p>
+    </div>
+
+  </div>
+</section>
+
+<section id="juego">
+  <h2><span class="es">El juego de composición · Nivel 1</span><span class="en">The composition game · Level 1</span></h2>
+  <p class="lead"><span class="es">Un solo archivo que crece. Nunca cambias de documento: la misma obra se ensancha etapa a etapa y al final el archivo es el retrato de tu viaje. Las reglas te avisan, no te bloquean — siempre puedes escribir lo que quieras.</span><span class="en">One file that grows. You never change document: the same work widens stage after stage, and in the end the file is the portrait of your journey. The rules warn you; they never block you — you can always write what you want.</span></p>
+
+  <div class="steps">
+    <div class="step"><div class="n"></div><div><h3 id="etapa-melodias"><span class="es">Las melodías · sección A</span><span class="en">The melodies · section A</span></h3><p><span class="es">La melodía modelo queda fija arriba y tú escribes siete tuyas sobre el mismo molde rítmico. El Coach te avisa si un salto queda sin resolver o si la frase no vuelve a casa.</span><span class="en">The model melody stays fixed at the top and you write seven of your own on the same rhythmic mould. The Coach warns you if a leap is left unresolved or the phrase does not come home.</span></p></div></div>
+    <div class="step"><div class="n"></div><div><h3 id="etapa-seccion-b"><span class="es">La sección B</span><span class="en">Section B</span></h3><p><span class="es">La obra crece con la B del modelo, con su letra, y tú ensanchas tus siete. La B queda abierta a propósito: es una pregunta larga.</span><span class="en">The work grows with the model B, lyrics and all, and you widen your seven. B is left open on purpose: it is a long question.</span></p></div></div>
+    <div class="step"><div class="n"></div><div><h3 id="etapa-parte-c"><span class="es">Parte C + cadenza</span><span class="en">Part C + cadenza</span></h3><p><span class="es">Reexposición y cadencia. Con esto la obra cierra: A · B · C.</span><span class="en">Re-exposition and cadenza. With this the piece closes: A · B · C.</span></p></div></div>
+    <div class="step"><div class="n"></div><div><h3 id="etapa-duos"><span class="es">Los dúos</span><span class="en">The duos</span></h3><p><span class="es">Le escribes el bajo a cada melodía, en clave de Fa: la voz que sostiene la armonía. Acá entran las reglas del contrapunto — quintas y octavas paralelas, cruces. Y al nacer cada dúo el Coach te propone una idea: una quinta, un canon, una inversión, un espejo.</span><span class="en">You write the bass under each melody, in F clef: the voice that holds the harmony. Counterpoint rules come in here — parallel fifths and octaves, crossings. And as each duo is born the Coach proposes an idea: a fifth, a canon, an inversion, a mirror.</span></p></div></div>
+    <div class="step"><div class="n"></div><div><h3 id="etapa-trios"><span class="es">Los tríos</span><span class="en">The trios</span></h3><p><span class="es">La segunda voz completa el acorde dentro del marco que ya fijaron la melodía y el bajo.</span><span class="en">The second voice completes the chord inside the frame the melody and the bass have already fixed.</span></p></div></div>
+    <div class="step"><div class="n"></div><div><h3 id="etapa-cuartetos"><span class="es">Los cuartetos</span><span class="en">The quartets</span></h3><p><span class="es">El tenor entra en clave de Fa y el bajo baja una octava: cada bloque queda a cuatro voces.</span><span class="en">The tenor comes in on F clef and the bass drops an octave: each block ends up in four voices.</span></p></div></div>
+  </div>
+
+  <div class="specs">
+
+    <div class="spec">
+      <h3 id="como-se-cumple-una-etapa"><span class="es">Cuándo está cumplida una etapa</span><span class="en">When a stage is done</span></h3>
+      <p><span class="es">No hay que declarar nada ni apretar ningún botón: la etapa se cierra cuando <b>el último compás de cada voz está lleno</b> —con notas o con silencios, un acorde cuenta una vez—, en las siete melodías de las tres primeras etapas, en los ocho bajos de los dúos, en la segunda voz de los tríos y en el tenor de los cuartetos. Mientras falta, el Coach te va diciendo cuáles ya están y cuáles no, una sola vez por voz terminada.</span><span class="en">Nothing to declare and no button to press: a stage closes when <b>the last bar of every voice is full</b> —with notes or with rests, a chord counting once—, across the seven melodies of the first three stages, the eight basses of the duos, the second voice of the trios and the tenor of the quartets. While some are missing, the Coach tells you which are done and which are not, once per finished voice.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-archivo-crece"><span class="es">Y entonces el archivo crece solo</span><span class="en">And then the file grows by itself</span></h3>
+      <p><span class="es">Cerrada la etapa, la obra se ensancha sin que hagas nada: entran los compases nuevos, las notas y la letra del modelo y el letrero de la parte, y la presentación se acomoda a lo que viene —el zoom, el teclado en modo de escritura, la banda abierta y el cursor puesto en la primera voz que falta—. Tú sigues escribiendo donde quedaste.</span><span class="en">With the stage closed, the piece widens without your doing anything: the new bars come in, the model's notes and lyrics and the part label, and the layout settles into what comes next —the zoom, the keyboard in writing mode, the band open and the cursor placed in the first voice still missing. You carry on writing where you left off.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="el-candado"><span class="es">El candado de la voz modelo</span><span class="en">The lock on the model voice</span></h3>
+      <p><span class="es">La melodía modelo está sellada: si intentas escribir encima, el Coach te explica por qué no te deja en vez de dejarte adivinar. Las voces de referencia de cada bloque también se sellan a medida que las usas como base, y ésas sí se pueden <b>abrir a conciencia</b>: cuando lo haces, el Coach te avisa lo que estás a punto de pagar — que las voces que escribiste encima se pensaron contra la versión anterior.</span><span class="en">The model melody is sealed: if you try to write over it, the Coach explains why it will not let you rather than leaving you to guess. The reference voices of each block are sealed too as you use them as a base, and those ones can be <b>opened deliberately</b>: when you do, the Coach tells you what you are about to pay — that the voices you wrote above were thought against the previous version.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="las-imitaciones"><span class="es">Las ideas que propone · con tus propias notas</span><span class="en">The ideas it proposes · with your own notes</span></h3>
+      <p><span class="es">Al nacer cada dúo el Coach propone una de cuatro: imitación a la <b>quinta</b>, <b>canon</b>, <b>inversión</b> o <b>espejo</b> —el retrógrado—, una por dúo, en el orden en que los vas abriendo. Y no lo explica en abstracto: te lo cuenta sobre tus <b>primeras cuatro notas</b>, nombradas en do-re-mi. Es una propuesta, no una tarea: no queda anotada en ninguna parte.</span><span class="en">As each duo is born the Coach proposes one of four: imitation at the <b>fifth</b>, <b>canon</b>, <b>inversion</b> or <b>mirror</b> —the retrograde—, one per duo, in the order you open them. And it does not explain it in the abstract: it tells it over your own <b>first four notes</b>, named in do-re-mi. It is a proposal, not homework: it is not recorded anywhere.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="la-estrella"><span class="es">La estrella, y las que se acumulan</span><span class="en">The star, and the ones that accumulate</span></h3>
+      <p><span class="es">Cada etapa cerrada deja una <b>☆ blanca</b>; las seis, una <b>★ dorada</b>; cada cinco doradas, un <b>laurel</b>. La dorada no es un adorno: se guarda dentro del archivo con tu nombre, el ejercicio y la fecha, se acumula entre ejercicios, y además se le agrega a tu nombre de autor — así queda firmada en cada copia que saques de la obra.</span><span class="en">Every stage closed leaves a <b>white ☆</b>; all six, a <b>golden ★</b>; every five golden ones, a <b>laurel</b>. The golden star is not decoration: it is saved inside the file with your name, the exercise and the date, it accumulates across exercises, and it is also appended to your author name — so it is signed into every copy of the piece you take out.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="la-bitacora"><span class="es">La bitácora viaja en la obra</span><span class="en">The log travels in the piece</span></h3>
+      <p><span class="es">Cada hito del viaje queda anotado con su fecha <b>dentro del .mmf</b>, no en el programa: la etapa que cerraste, el premio, el candado que abriste. Guardas como, te llevas el archivo, y el viaje va adentro. Tu nombre se escribe una vez y lo heredan todos los ejercicios que abras después.</span><span class="en">Every milestone of the journey is recorded with its date <b>inside the .mmf</b>, not in the program: the stage you closed, the prize, the lock you opened. Save as, take the file with you, and the journey is inside it. Your name is written once and every exercise you open later inherits it.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="la-cuenta-del-juego"><span class="es">Tu melodía es una entre billones</span><span class="en">Your melody is one among trillions</span></h3>
+      <p><span class="es">El molde de la sección A tiene catorce casillas. Con los ocho grados de la octava son 8¹⁴ melodías posibles —más de cuatro billones— y la obra entera da un número de treinta y ocho cifras, del orden de los átomos de toda la humanidad junta. El Coach no lo tiene escrito: lo <b>calcula de tu propio archivo</b>, y lo dice al abrir el nivel. Con <b>clic derecho en el título</b> de la obra vuelves a leerlo cuando quieras. Cada elección tuya es un acto de identidad.</span><span class="en">The mould of section A has fourteen cells. With the eight degrees of the octave that is 8¹⁴ possible melodies —over four trillion— and the whole piece gives a thirty-eight-digit number, of the order of the atoms in all of humanity together. The Coach does not have it written down: it <b>computes it from your own file</b>, and says it when the level opens. <b>Right-click on the title</b> of the piece to read it again whenever you like. Every choice you make is an act of identity.</span></p>
+    </div>
+
+  </div>
+</section>
+
+<section id="avanzado">
+  <div class="eyebrow"><span class="es">Tercer nivel · estudio avanzado</span><span class="en">Third level · advanced study</span></div>
+  <h2><span class="es">Contrapunto, armonía, orquestación y composición</span><span class="en">Counterpoint, harmony, orchestration and composition</span></h2>
+  <p class="lead"><span class="es">Para quien ya sabe música y quiere ir más hondo. Esta parte está en construcción y crece con cada versión: lo que ya funciona lleva su enlace.</span><span class="en">For those who already know music and want to go deeper. This part is under construction and grows with every version: what already works has its link.</span></p>
+
+  <div class="specs">
+
+    <div class="spec">
+      <h3 id="el-contrapunto"><span class="es">El contrapunto · cuando hay dos voces</span><span class="en">Counterpoint · once there are two voices</span></h3>
+      <p><span class="es">En cuanto escribes una segunda voz, el Coach mira lo que pasa <b>entre</b> las voces: <b>quintas</b> y <b>octavas paralelas</b>, donde las dos voces se funden en una sola; el <b>movimiento directo</b> a una quinta o una octava, que deja la consonancia destapada; y el <b>cruce</b>, cuando la de abajo pasa por arriba de la de arriba. Son las reglas con las que se aprendió a escribir a cuatro voces durante cuatrocientos años, dichas en una frase y sin latín.</span><span class="en">As soon as you write a second voice, the Coach watches what happens <b>between</b> the voices: <b>parallel fifths</b> and <b>octaves</b>, where the two voices melt into one; <b>direct motion</b> into a fifth or an octave, which leaves the consonance exposed; and <b>crossing</b>, when the lower voice passes above the upper one. These are the rules by which four-voice writing was taught for four hundred years, said in one sentence and without Latin.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="rk-y-metrica"><span class="es">R·K y 3·2 · dos informes que se piden</span><span class="en">R·K and 3·2 · two reports you ask for</span></h3>
+      <p><span class="es">Dos botones del Score que no avisan solos: los llamas cuando quieres saber. <b>R·K</b> lee cada voz y dice en qué zona de su instrumento vive la mayor parte de la música, con el carácter que Rimsky-Korsakov le dio a esa zona — es el dictamen de si la línea está escrita donde ese instrumento habla. <b>3·2</b> es la <b>métrica sentida</b>: mide dónde cae el bajo, cuenta la obra en 2+2+2 y en 3+3, y te dice si lo que suena contradice la cifra escrita, o si dos canales están tocando una sesquiáltera sin que nadie la haya escrito.</span><span class="en">Two Score buttons that never speak on their own: you call them when you want to know. <b>R·K</b> reads each voice and says in which zone of its instrument most of the music lives, with the character Rimsky-Korsakov gave that zone — it is the verdict on whether the line is written where that instrument speaks. <b>3·2</b> is <b>felt metre</b>: it measures where the bass falls, counts the piece in 2+2+2 and in 3+3, and tells you whether what sounds contradicts the written signature, or whether two channels are playing a sesquialtera nobody wrote.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="pestana-orquestacion"><span class="es">🎻 Orquestación · el cofre de instrumentos de la suite</span><span class="en">🎻 Orchestration · the suite's instrument chest</span></h3>
+      <p><span class="es">Todos los instrumentos, por secciones —maderas, metales, percusión, arpa y teclados, cuerda, voz, sintetizadores—, cada uno con su rango, su régimen y una barra que muestra dónde tiene fuerza. Un clic abre su <b>ficha</b>: las cuatro zonas de Rimsky-Korsakov con el carácter y la dinámica de cada una, y —cuando existe— cómo <b>se escribe</b> y cómo <b>se toca</b>, con la fuente citada. Es el mismo cofre que usan el Score, el Keyboard y el Register: una sola fuente para toda la suite.</span><span class="en">Every instrument, by section —woodwinds, brass, percussion, harp and keyboards, strings, voice, synths—, each with its range, its regime and a bar showing where it has strength. A click opens its <b>card</b>: the four Rimsky-Korsakov zones with the character and dynamic of each, and —where it exists— how it <b>is written</b> and how it <b>is played</b>, with the source cited. It is the same chest the Score, the Keyboard and the Register use: one source for the whole suite.</span></p>
+    </div>
+
+    <div class="spec">
+      <h3 id="salieri"><span class="es">Salieri · el Music School Coach</span><span class="en">Salieri · the Music School Coach</span></h3>
+      <p><span class="es">El Suite Coach es paciente y guía a quien no sabe música. <b>Salieri</b> es el maestro exigente de la suite: sabe todo lo del Suite Coach y va más hondo. Vive en la pestaña <b>Salieri Atelier</b> del Coach y en estas páginas, que forman el <b>Music School Coach</b>. Cuesta <b>49 € al año</b> y trae la suite completa. Si ya pagaste el año de la suite (29 €) o tu colegio tiene licencia, Salieri se agrega por <b>20 €</b>, hasta la misma fecha.</span><span class="en">The Suite Coach is patient and guides someone who does not know music. <b>Salieri</b> is the suite's demanding master: he knows everything the Suite Coach teaches and goes deeper. He lives in the Coach's <b>Salieri Atelier</b> tab and in these pages, which make up the <b>Music School Coach</b>. It costs <b>€49 a year</b> and includes the whole suite. If you have already paid for the suite's year (€29) or your school has a licence, Salieri is added for <b>€20</b>, until the same date.</span></p>
+      <ul>
+        <li><span class="es"><a href="contrapunto.html">Contrapunto con Salieri</a>: las cinco especies de Fux sobre su cantus firmus, la imitación y el canon, la exposición de la fuga y la fuga completa, en ocho lecciones con ejemplos para abrir en el Score y hojas para trabajar a lápiz.</span><span class="en"><a href="contrapunto.html">Counterpoint with Salieri</a>: Fux's five species over his cantus firmus, imitation and canon, the fugue exposition and the complete fugue, in eight lessons with examples to open in the Score and sheets to work in pencil.</span></li>
+        <li><span class="es"><a href="fuga-maquina.html">La máquina de fugas</a>: los rodillos proponen un sujeto y la máquina arma la respuesta, las entradas y el largo de la fuga; se abre en el Score para seguir escribiendo.</span><span class="en"><a href="fuga-maquina.html">The fugue machine</a>: the reels propose a subject and the machine builds the answer, the entries and the length of the fugue; it opens in the Score to keep writing.</span></li>
+        <li><span class="es"><a href="armonia-maquina.html">La máquina de armonía</a>: coral, melodía acompañada y piano, por épocas —modal, barroca, clásica, romántica, impresionista y jazz— y en los siete modos; se corrige en el Score y vuelve a la máquina.</span><span class="en"><a href="armonia-maquina.html">The harmony machine</a>: chorale, accompanied melody and piano, by period —modal, baroque, classical, romantic, impressionist and jazz— and in the seven modes; it is corrected in the Score and returns to the machine.</span></li>
+        <li><span class="es"><a href="rk-mezclador.html">Orquestación</a>: los 314 ejemplos de los <i>Principios de orquestación</i> de Rimsky-Korsakov, por instrumento, papel, movimiento, registro y técnica, para oírlos en afinación pitagórica en el Score.</span><span class="en"><a href="rk-mezclador.html">Orchestration</a>: the 314 examples of Rimsky-Korsakov's <i>Principles of Orchestration</i>, by instrument, role, motion, register and technique, to hear them in Pythagorean tuning in the Score.</span></li>
+        <li><span class="es"><a href="conductor/index.html">Dirección de orquesta</a>: cuando la orquesta toca bien y algo no cuadra, el conflicto de afinación o de enarmonía en rojo y su solución, seguidos.</span><span class="en"><a href="conductor/index.html">Conducting</a>: when the orchestra plays well and something does not fit, the intonation or enharmonic conflict in red and its solution, one after the other.</span></li>
+      </ul>
+    </div>
+
+    <div class="spec">
+      <h3 id="composicion"><span class="es">Composición · en construcción</span><span class="en">Composition · under construction</span></h3>
+      <p><span class="es">El juego del Nivel 1 es la primera puerta: de una melodía a una obra a cuatro voces. Lo que sigue se está construyendo: máquinas de composición que parten de corales, fugas y cuartetos del repertorio, para armar progresiones, réplicas y formas con tu propio material y abrirlas en el Score para seguir escribiendo.</span><span class="en">The Level 1 game is the first door: from a melody to a four-part piece. What follows is being built: composition machines that start from chorales, fugues and quartets of the repertoire, to build progressions, replies and forms with your own material and open them in the Score to keep writing.</span></p>
+    </div>
+
+  </div>
+</section>
+
 <section id="manejo">
-  <div class="eyebrow"><span class="es">Primer nivel · manejo</span><span class="en">First level · getting around</span></div>
+  <div class="eyebrow"><span class="es">Lo práctico · manejo</span><span class="en">The practical side · getting around</span></div>
   <h2><span class="es">Abrir el Coach, encenderlo y elegir el idioma</span><span class="en">Opening the Coach, switching it on and choosing the language</span></h2>
   <p class="lead"><span class="es">Lo que necesitas para usarlo: dónde se abre, cómo se enciende y se apaga, en qué idioma habla y qué hay en cada pestaña.</span><span class="en">What you need to use it: where it opens, how to switch it on and off, which language it speaks and what each tab holds.</span></p>
 
@@ -156,135 +329,6 @@
   </div>
 </section>
 
-
-<section id="avisos">
-  <div class="eyebrow"><span class="es">Segundo nivel · mientras escribes</span><span class="en">Second level · while you write</span></div>
-  <h2><span class="es">Lo que el Coach te avisa</span><span class="en">What the Coach tells you</span></h2>
-  <p class="lead"><span class="es">Con la oreja despierta, el Coach mira lo que escribes y avisa como lo haría un maestro. Nunca bloquea.</span><span class="en">With the ear awake, the Coach watches what you write and tells you as a teacher would. It never blocks.</span></p>
-
-  <div class="specs">
-
-    <div class="spec">
-      <h3 id="el-compas-siempre-suma"><span class="es">El primer consejo: el compás siempre suma</span><span class="en">First advice: the bar always adds up</span></h3>
-      <p><span class="es">Si tu primera nota entra en el tiempo 3, los tiempos 1 y 2 no desaparecen: el Score los completa con silencios y te lo cuenta ahí mismo, con un solo <i>undo</i> para deshacerlo. Lo mismo con el hueco que dejas antes de una nota dentro del compás. Y si la figura que elegiste no entra en lo que queda, el Coach no la recorta: te dice que se ata con una <b>ligadura</b> a la nota siguiente, que es lo que hace un músico, y no con un puntillo que desborda el compás. Del mensajito, el 🎓 abre la minilección: el compás como caja de tiempos, el silencio gemelo de cada figura, y cómo contar los silencios para entrar a tiempo.</span><span class="en">If your first note lands on beat 3, beats 1 and 2 do not vanish: the Score fills them with rests and tells you right there, with a single <i>undo</i> to take it back. The same for a gap you leave before a note inside the bar. And if the value you picked does not fit in what is left, the Coach does not trim it: it tells you to <b>tie</b> it to the next note, which is what a musician does, rather than let a dotted value spill over the bar. From the message, the 🎓 opens the mini-lesson: the bar as a box of beats, each value's twin rest, and how to count rests to come in on time.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="el-registro"><span class="es">Fuera de registro, y a quién le queda mejor</span><span class="en">Out of range, and who it suits better</span></h3>
-      <p><span class="es">El Coach conoce el registro de cada instrumento. Si escribes una nota que ese instrumento no tiene, te lo dice en el momento; y al abrir un archivo hace un barrido y avisa una sola vez por caso, sin repetirse. Va un paso más: si la nota cae en una <b>zona débil</b> del instrumento —donde suena pero no habla— te sugiere cuál de los otros la diría mejor.</span><span class="en">The Coach knows every instrument's range. If you write a note that instrument does not have, it says so at once; and on opening a file it sweeps the piece and warns once per case, without repeating itself. It goes one step further: if the note falls in a <b>weak zone</b> of the instrument —where it sounds but does not speak— it suggests which of the others would say it better.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="las-reglas-melodicas"><span class="es">Las reglas de la melodía · lo que el oído espera</span><span class="en">The melodic rules · what the ear expects</span></h3>
-      <p><span class="es">Cuatro avisos, todos dichos como los diría un maestro y no un corrector. El <b>tritono</b>: el salto más difícil de entonar, y la sugerencia de llegar por grado conjunto. La <b>séptima</b>: casi incantable sin una referencia. <b>Recuperar el salto</b>: después de una sexta o más, el oído espera volver por grado conjunto en sentido contrario. Y la <b>tónica</b>: la frase arranca mejor en casa, y cierra volviendo a casa — el aviso del cierre espera a que la última nota complete el compás final, no a que sea la última que escribiste. El umbral está puesto a propósito por encima de la <a href="https://sites.google.com/view/when-sound-becomes-music/espa%C3%B1ol/sonido-natural/geometr%C3%ADa-del-sonido/quinta-perfecta" target="_blank" rel="noopener" title="El libro — para profundizar">quinta</a>: la propia melodía modelo abre con un salto de quinta y no lo recupera. Y al <b>bajo</b> no se le aplican: un bajo salta <a href="https://sites.google.com/view/when-sound-becomes-music/espa%C3%B1ol/sonido-natural/geometr%C3%ADa-del-sonido/la-octava" target="_blank" rel="noopener" title="El libro — para profundizar">octavas</a> por oficio.</span><span class="en">Four warnings, all of them spoken the way a teacher would, not a spell-checker. The <b>tritone</b>: the hardest leap to pitch, with the suggestion of arriving by step. The <b>seventh</b>: near-unsingable without a reference. <b>Recovering the leap</b>: after a sixth or more, the ear expects to come back by step in the opposite direction. And the <b>tonic</b>: a phrase starts better at home, and closes by coming home — the closing warning waits until the last note completes the final bar, not merely until it is the last one you wrote. The threshold sits deliberately above the <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-fifth" target="_blank" rel="noopener" title="The book — to go deeper">fifth</a>: the model melody itself opens with a fifth leap and never recovers it. And they are not applied to the <b>bass</b>: a bass leaps <a href="https://sites.google.com/view/when-sound-becomes-music/english/natural-sound/the-geometry-of-sound/the-octave" target="_blank" rel="noopener" title="The book — to go deeper">octaves</a> for a living.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="avisan-no-bloquean"><span class="es">Avisan, no bloquean · y la obra decide qué se vigila</span><span class="en">They warn, they do not block · and the piece decides what is watched</span></h3>
-      <p><span class="es">Ninguna regla te impide escribir nada: si tu oído prefiere otra cosa, mandas tú. Y qué reglas se vigilan no lo decide el programa: lo decide <b>el archivo</b> — cada obra o ejercicio lleva adentro la lista de reglas, con su severidad y a qué canales se aplican. Un ejercicio del Nivel 1 vigila el contrapunto; una obra tuya puede no vigilar nada. Lo único que de verdad frena la escritura es el <b>candado</b> de la voz modelo de una lección, y hasta ese se puede abrir a conciencia.</span><span class="en">No rule stops you from writing anything: if your ear prefers something else, you are in charge. And which rules are watched is not the program's decision: it is <b>the file's</b> — every piece or exercise carries the list of rules inside it, with their severity and which channels they apply to. A Level 1 exercise watches counterpoint; a piece of your own may watch nothing at all. The only thing that really holds writing back is the <b>lock</b> on a lesson's model voice, and even that one can be opened deliberately.</span></p>
-    </div>
-
-  </div>
-</section>
-
-
-<section>
-  <h2><span class="es">El juego de composición · Nivel 1</span><span class="en">The composition game · Level 1</span></h2>
-  <p class="lead"><span class="es">Un solo archivo que crece. Nunca cambias de documento: la misma obra se ensancha etapa a etapa y al final el archivo es el retrato de tu viaje. Las reglas te avisan, no te bloquean — siempre puedes escribir lo que quieras.</span><span class="en">One file that grows. You never change document: the same work widens stage after stage, and in the end the file is the portrait of your journey. The rules warn you; they never block you — you can always write what you want.</span></p>
-
-  <div class="steps">
-    <div class="step"><div class="n"></div><div><h3 id="etapa-melodias"><span class="es">Las melodías · sección A</span><span class="en">The melodies · section A</span></h3><p><span class="es">La melodía modelo queda fija arriba y tú escribes siete tuyas sobre el mismo molde rítmico. El Coach te avisa si un salto queda sin resolver o si la frase no vuelve a casa.</span><span class="en">The model melody stays fixed at the top and you write seven of your own on the same rhythmic mould. The Coach warns you if a leap is left unresolved or the phrase does not come home.</span></p></div></div>
-    <div class="step"><div class="n"></div><div><h3 id="etapa-seccion-b"><span class="es">La sección B</span><span class="en">Section B</span></h3><p><span class="es">La obra crece con la B del modelo, con su letra, y tú ensanchas tus siete. La B queda abierta a propósito: es una pregunta larga.</span><span class="en">The work grows with the model B, lyrics and all, and you widen your seven. B is left open on purpose: it is a long question.</span></p></div></div>
-    <div class="step"><div class="n"></div><div><h3 id="etapa-parte-c"><span class="es">Parte C + cadenza</span><span class="en">Part C + cadenza</span></h3><p><span class="es">Reexposición y cadencia. Con esto la obra cierra: A · B · C.</span><span class="en">Re-exposition and cadenza. With this the piece closes: A · B · C.</span></p></div></div>
-    <div class="step"><div class="n"></div><div><h3 id="etapa-duos"><span class="es">Los dúos</span><span class="en">The duos</span></h3><p><span class="es">Le escribes el bajo a cada melodía, en clave de Fa: la voz que sostiene la armonía. Acá entran las reglas del contrapunto — quintas y octavas paralelas, cruces. Y al nacer cada dúo el Coach te propone una idea: una quinta, un canon, una inversión, un espejo.</span><span class="en">You write the bass under each melody, in F clef: the voice that holds the harmony. Counterpoint rules come in here — parallel fifths and octaves, crossings. And as each duo is born the Coach proposes an idea: a fifth, a canon, an inversion, a mirror.</span></p></div></div>
-    <div class="step"><div class="n"></div><div><h3 id="etapa-trios"><span class="es">Los tríos</span><span class="en">The trios</span></h3><p><span class="es">La segunda voz completa el acorde dentro del marco que ya fijaron la melodía y el bajo.</span><span class="en">The second voice completes the chord inside the frame the melody and the bass have already fixed.</span></p></div></div>
-    <div class="step"><div class="n"></div><div><h3 id="etapa-cuartetos"><span class="es">Los cuartetos</span><span class="en">The quartets</span></h3><p><span class="es">El tenor entra en clave de Fa y el bajo baja una octava: cada bloque queda a cuatro voces.</span><span class="en">The tenor comes in on F clef and the bass drops an octave: each block ends up in four voices.</span></p></div></div>
-  </div>
-
-  <div class="specs">
-
-    <div class="spec">
-      <h3 id="como-se-cumple-una-etapa"><span class="es">Cuándo está cumplida una etapa</span><span class="en">When a stage is done</span></h3>
-      <p><span class="es">No hay que declarar nada ni apretar ningún botón: la etapa se cierra cuando <b>el último compás de cada voz está lleno</b> —con notas o con silencios, un acorde cuenta una vez—, en las siete melodías de las tres primeras etapas, en los ocho bajos de los dúos, en la segunda voz de los tríos y en el tenor de los cuartetos. Mientras falta, el Coach te va diciendo cuáles ya están y cuáles no, una sola vez por voz terminada.</span><span class="en">Nothing to declare and no button to press: a stage closes when <b>the last bar of every voice is full</b> —with notes or with rests, a chord counting once—, across the seven melodies of the first three stages, the eight basses of the duos, the second voice of the trios and the tenor of the quartets. While some are missing, the Coach tells you which are done and which are not, once per finished voice.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="el-archivo-crece"><span class="es">Y entonces el archivo crece solo</span><span class="en">And then the file grows by itself</span></h3>
-      <p><span class="es">Cerrada la etapa, la obra se ensancha sin que hagas nada: entran los compases nuevos, las notas y la letra del modelo y el letrero de la parte, y la presentación se acomoda a lo que viene —el zoom, el teclado en modo de escritura, la banda abierta y el cursor puesto en la primera voz que falta—. Tú sigues escribiendo donde quedaste.</span><span class="en">With the stage closed, the piece widens without your doing anything: the new bars come in, the model's notes and lyrics and the part label, and the layout settles into what comes next —the zoom, the keyboard in writing mode, the band open and the cursor placed in the first voice still missing. You carry on writing where you left off.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="el-candado"><span class="es">El candado de la voz modelo</span><span class="en">The lock on the model voice</span></h3>
-      <p><span class="es">La melodía modelo está sellada: si intentas escribir encima, el Coach te explica por qué no te deja en vez de dejarte adivinar. Las voces de referencia de cada bloque también se sellan a medida que las usas como base, y ésas sí se pueden <b>abrir a conciencia</b>: cuando lo haces, el Coach te avisa lo que estás a punto de pagar — que las voces que escribiste encima se pensaron contra la versión anterior.</span><span class="en">The model melody is sealed: if you try to write over it, the Coach explains why it will not let you rather than leaving you to guess. The reference voices of each block are sealed too as you use them as a base, and those ones can be <b>opened deliberately</b>: when you do, the Coach tells you what you are about to pay — that the voices you wrote above were thought against the previous version.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="las-imitaciones"><span class="es">Las ideas que propone · con tus propias notas</span><span class="en">The ideas it proposes · with your own notes</span></h3>
-      <p><span class="es">Al nacer cada dúo el Coach propone una de cuatro: imitación a la <b>quinta</b>, <b>canon</b>, <b>inversión</b> o <b>espejo</b> —el retrógrado—, una por dúo, en el orden en que los vas abriendo. Y no lo explica en abstracto: te lo cuenta sobre tus <b>primeras cuatro notas</b>, nombradas en do-re-mi. Es una propuesta, no una tarea: no queda anotada en ninguna parte.</span><span class="en">As each duo is born the Coach proposes one of four: imitation at the <b>fifth</b>, <b>canon</b>, <b>inversion</b> or <b>mirror</b> —the retrograde—, one per duo, in the order you open them. And it does not explain it in the abstract: it tells it over your own <b>first four notes</b>, named in do-re-mi. It is a proposal, not homework: it is not recorded anywhere.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="la-estrella"><span class="es">La estrella, y las que se acumulan</span><span class="en">The star, and the ones that accumulate</span></h3>
-      <p><span class="es">Cada etapa cerrada deja una <b>☆ blanca</b>; las seis, una <b>★ dorada</b>; cada cinco doradas, un <b>laurel</b>. La dorada no es un adorno: se guarda dentro del archivo con tu nombre, el ejercicio y la fecha, se acumula entre ejercicios, y además se le agrega a tu nombre de autor — así queda firmada en cada copia que saques de la obra.</span><span class="en">Every stage closed leaves a <b>white ☆</b>; all six, a <b>golden ★</b>; every five golden ones, a <b>laurel</b>. The golden star is not decoration: it is saved inside the file with your name, the exercise and the date, it accumulates across exercises, and it is also appended to your author name — so it is signed into every copy of the piece you take out.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="la-bitacora"><span class="es">La bitácora viaja en la obra</span><span class="en">The log travels in the piece</span></h3>
-      <p><span class="es">Cada hito del viaje queda anotado con su fecha <b>dentro del .mmf</b>, no en el programa: la etapa que cerraste, el premio, el candado que abriste. Guardas como, te llevas el archivo, y el viaje va adentro. Tu nombre se escribe una vez y lo heredan todos los ejercicios que abras después.</span><span class="en">Every milestone of the journey is recorded with its date <b>inside the .mmf</b>, not in the program: the stage you closed, the prize, the lock you opened. Save as, take the file with you, and the journey is inside it. Your name is written once and every exercise you open later inherits it.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="la-cuenta-del-juego"><span class="es">Tu melodía es una entre billones</span><span class="en">Your melody is one among trillions</span></h3>
-      <p><span class="es">El molde de la sección A tiene catorce casillas. Con los ocho grados de la octava son 8¹⁴ melodías posibles —más de cuatro billones— y la obra entera da un número de treinta y ocho cifras, del orden de los átomos de toda la humanidad junta. El Coach no lo tiene escrito: lo <b>calcula de tu propio archivo</b>, y lo dice al abrir el nivel. Con <b>clic derecho en el título</b> de la obra vuelves a leerlo cuando quieras. Cada elección tuya es un acto de identidad.</span><span class="en">The mould of section A has fourteen cells. With the eight degrees of the octave that is 8¹⁴ possible melodies —over four trillion— and the whole piece gives a thirty-eight-digit number, of the order of the atoms in all of humanity together. The Coach does not have it written down: it <b>computes it from your own file</b>, and says it when the level opens. <b>Right-click on the title</b> of the piece to read it again whenever you like. Every choice you make is an act of identity.</span></p>
-    </div>
-
-  </div>
-</section>
-
-
-<section id="avanzado">
-  <div class="eyebrow"><span class="es">Tercer nivel · estudio avanzado</span><span class="en">Third level · advanced study</span></div>
-  <h2><span class="es">Contrapunto, armonía, orquestación y composición</span><span class="en">Counterpoint, harmony, orchestration and composition</span></h2>
-  <p class="lead"><span class="es">Para quien ya sabe música y quiere ir más hondo. Esta parte está en construcción y crece con cada versión: lo que ya funciona lleva su enlace.</span><span class="en">For those who already know music and want to go deeper. This part is under construction and grows with every version: what already works has its link.</span></p>
-
-  <div class="specs">
-
-    <div class="spec">
-      <h3 id="el-contrapunto"><span class="es">El contrapunto · cuando hay dos voces</span><span class="en">Counterpoint · once there are two voices</span></h3>
-      <p><span class="es">En cuanto escribes una segunda voz, el Coach mira lo que pasa <b>entre</b> las voces: <b>quintas</b> y <b>octavas paralelas</b>, donde las dos voces se funden en una sola; el <b>movimiento directo</b> a una quinta o una octava, que deja la consonancia destapada; y el <b>cruce</b>, cuando la de abajo pasa por arriba de la de arriba. Son las reglas con las que se aprendió a escribir a cuatro voces durante cuatrocientos años, dichas en una frase y sin latín.</span><span class="en">As soon as you write a second voice, the Coach watches what happens <b>between</b> the voices: <b>parallel fifths</b> and <b>octaves</b>, where the two voices melt into one; <b>direct motion</b> into a fifth or an octave, which leaves the consonance exposed; and <b>crossing</b>, when the lower voice passes above the upper one. These are the rules by which four-voice writing was taught for four hundred years, said in one sentence and without Latin.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="rk-y-metrica"><span class="es">R·K y 3·2 · dos informes que se piden</span><span class="en">R·K and 3·2 · two reports you ask for</span></h3>
-      <p><span class="es">Dos botones del Score que no avisan solos: los llamas cuando quieres saber. <b>R·K</b> lee cada voz y dice en qué zona de su instrumento vive la mayor parte de la música, con el carácter que Rimsky-Korsakov le dio a esa zona — es el dictamen de si la línea está escrita donde ese instrumento habla. <b>3·2</b> es la <b>métrica sentida</b>: mide dónde cae el bajo, cuenta la obra en 2+2+2 y en 3+3, y te dice si lo que suena contradice la cifra escrita, o si dos canales están tocando una sesquiáltera sin que nadie la haya escrito.</span><span class="en">Two Score buttons that never speak on their own: you call them when you want to know. <b>R·K</b> reads each voice and says in which zone of its instrument most of the music lives, with the character Rimsky-Korsakov gave that zone — it is the verdict on whether the line is written where that instrument speaks. <b>3·2</b> is <b>felt metre</b>: it measures where the bass falls, counts the piece in 2+2+2 and in 3+3, and tells you whether what sounds contradicts the written signature, or whether two channels are playing a sesquialtera nobody wrote.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="pestana-orquestacion"><span class="es">🎻 Orquestación · el cofre de instrumentos de la suite</span><span class="en">🎻 Orchestration · the suite's instrument chest</span></h3>
-      <p><span class="es">Todos los instrumentos, por secciones —maderas, metales, percusión, arpa y teclados, cuerda, voz, sintetizadores—, cada uno con su rango, su régimen y una barra que muestra dónde tiene fuerza. Un clic abre su <b>ficha</b>: las cuatro zonas de Rimsky-Korsakov con el carácter y la dinámica de cada una, y —cuando existe— cómo <b>se escribe</b> y cómo <b>se toca</b>, con la fuente citada. Es el mismo cofre que usan el Score, el Keyboard y el Register: una sola fuente para toda la suite.</span><span class="en">Every instrument, by section —woodwinds, brass, percussion, harp and keyboards, strings, voice, synths—, each with its range, its regime and a bar showing where it has strength. A click opens its <b>card</b>: the four Rimsky-Korsakov zones with the character and dynamic of each, and —where it exists— how it <b>is written</b> and how it <b>is played</b>, with the source cited. It is the same chest the Score, the Keyboard and the Register use: one source for the whole suite.</span></p>
-    </div>
-
-    <div class="spec">
-      <h3 id="salieri"><span class="es">Salieri · el Music School Coach</span><span class="en">Salieri · the Music School Coach</span></h3>
-      <p><span class="es">El Suite Coach es paciente y guía a quien no sabe música. <b>Salieri</b> es el maestro exigente de la suite: sabe todo lo del Suite Coach y va más hondo. Vive en la pestaña <b>Salieri Atelier</b> del Coach y en estas páginas, que forman el <b>Music School Coach</b>. Cuesta <b>49 € al año</b> y trae la suite completa. Si ya pagaste el año de la suite (29 €) o tu colegio tiene licencia, Salieri se agrega por <b>20 €</b>, hasta la misma fecha.</span><span class="en">The Suite Coach is patient and guides someone who does not know music. <b>Salieri</b> is the suite's demanding master: he knows everything the Suite Coach teaches and goes deeper. He lives in the Coach's <b>Salieri Atelier</b> tab and in these pages, which make up the <b>Music School Coach</b>. It costs <b>€49 a year</b> and includes the whole suite. If you have already paid for the suite's year (€29) or your school has a licence, Salieri is added for <b>€20</b>, until the same date.</span></p>
-      <ul>
-        <li><span class="es"><a href="contrapunto.html">Contrapunto con Salieri</a>: las cinco especies de Fux sobre su cantus firmus, la imitación y el canon, la exposición de la fuga y la fuga completa, en ocho lecciones con ejemplos para abrir en el Score y hojas para trabajar a lápiz.</span><span class="en"><a href="contrapunto.html">Counterpoint with Salieri</a>: Fux's five species over his cantus firmus, imitation and canon, the fugue exposition and the complete fugue, in eight lessons with examples to open in the Score and sheets to work in pencil.</span></li>
-        <li><span class="es"><a href="fuga-maquina.html">La máquina de fugas</a>: los rodillos proponen un sujeto y la máquina arma la respuesta, las entradas y el largo de la fuga; se abre en el Score para seguir escribiendo.</span><span class="en"><a href="fuga-maquina.html">The fugue machine</a>: the reels propose a subject and the machine builds the answer, the entries and the length of the fugue; it opens in the Score to keep writing.</span></li>
-        <li><span class="es"><a href="armonia-maquina.html">La máquina de armonía</a>: coral, melodía acompañada y piano, por épocas —modal, barroca, clásica, romántica, impresionista y jazz— y en los siete modos; se corrige en el Score y vuelve a la máquina.</span><span class="en"><a href="armonia-maquina.html">The harmony machine</a>: chorale, accompanied melody and piano, by period —modal, baroque, classical, romantic, impressionist and jazz— and in the seven modes; it is corrected in the Score and returns to the machine.</span></li>
-        <li><span class="es"><a href="rk-mezclador.html">Orquestación</a>: los 314 ejemplos de los <i>Principios de orquestación</i> de Rimsky-Korsakov, por instrumento, papel, movimiento, registro y técnica, para oírlos en afinación pitagórica en el Score.</span><span class="en"><a href="rk-mezclador.html">Orchestration</a>: the 314 examples of Rimsky-Korsakov's <i>Principles of Orchestration</i>, by instrument, role, motion, register and technique, to hear them in Pythagorean tuning in the Score.</span></li>
-        <li><span class="es"><a href="conductor/index.html">Dirección de orquesta</a>: cuando la orquesta toca bien y algo no cuadra, el conflicto de afinación o de enarmonía en rojo y su solución, seguidos.</span><span class="en"><a href="conductor/index.html">Conducting</a>: when the orchestra plays well and something does not fit, the intonation or enharmonic conflict in red and its solution, one after the other.</span></li>
-      </ul>
-    </div>
-
-    <div class="spec">
-      <h3 id="composicion"><span class="es">Composición · en construcción</span><span class="en">Composition · under construction</span></h3>
-      <p><span class="es">El juego del Nivel 1 es la primera puerta: de una melodía a una obra a cuatro voces. Lo que sigue se está construyendo: máquinas de composición que parten de corales, fugas y cuartetos del repertorio, para armar progresiones, réplicas y formas con tu propio material y abrirlas en el Score para seguir escribiendo.</span><span class="en">The Level 1 game is the first door: from a melody to a four-part piece. What follows is being built: composition machines that start from chorales, fugues and quartets of the repertoire, to build progressions, replies and forms with your own material and open them in the Score to keep writing.</span></p>
-    </div>
-
-  </div>
-</section>
-
-
 <section>
   <h2><span class="es">Lo que viene</span><span class="en">What is coming</span></h2>
 
@@ -345,6 +389,10 @@
   <span class="foot-rights">© 2001–2026 Music Motion · <a href="../contacto.html#marcas"><span class="es">Marcas registradas</span><span class="en">Trademarks</span></a> · <a href="../contacto.html#aviso-legal"><span class="es">Aviso legal</span><span class="en">Legal notice</span></a></span>
 </footer>
 
+<script>/* 2026-12-03: un enlace a una función plegada abre su bloque */
+(function(){function go(h){var t=h&&document.getElementById(h.slice(1));if(!t)return;var d=t.closest('details');if(d)d.open=true;setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});},30);}
+document.querySelectorAll('a[data-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));go(a.getAttribute('href'));});});
+if(location.hash)go(location.hash);})();</script>
 <script src="mm-theme.js"></script>
 <script src="site.js"></script>
 
