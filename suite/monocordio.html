@@ -330,12 +330,13 @@ window.addEventListener('load',()=>{if(!/^https?:$/.test(location.protocol))retu
  f.onload=()=>{const t0=Date.now();const chk=setInterval(()=>{try{if(typeof f.contentWindow.getCtx==='function'&&typeof f.contentWindow.scoreNoteOn==='function'){motorOk=true;clearInterval(chk)}}catch(e){clearInterval(chk)}if(Date.now()-t0>8000)clearInterval(chk)},200)};
  document.body.appendChild(f);motor=f});
 const msg=m=>{try{motor.contentWindow.postMessage(m,'*')}catch(e){}};
-function harp(f,when,dur,vol){try{const c=motor.contentWindow.getCtx();if(c.state==='suspended')c.resume()}catch(e){}
+/* dos cuerdas: la cuerda al aire por el canal 0, la nota del punto por el canal 1; l.v., sin apagado: cada una suena hasta extinguirse */
+function harp(f,when,dur,vol,ch){try{const c=motor.contentWindow.getCtx();if(c.state==='suspended')c.resume()}catch(e){}
  const at=performance.timeOrigin+performance.now()+when*1000,id='mc'+(++mcN);
- msg({cmd:'NOTE_ON',id,freq:f,vel:Math.min(1,vol*1.1),dur:Math.round(dur*1000),chId:0,instr:'harp',at,source:'minikeyboard'});
- msg({cmd:'NOTE_OFF',id,chId:0,at:at+dur*1000,source:'minikeyboard'});setTimeout(()=>{vib=1},when*1000)}
+ msg({cmd:'NOTE_ON',id,freq:f,vel:Math.min(1,vol*1.1),dur:Math.round(dur*1000),chId:ch,lv:true,instr:'harp',at,source:'minikeyboard'});
+setTimeout(()=>{vib=1},when*1000)}
 let ctx=null;const ac=()=>{if(!ctx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;ctx=new C()}if(ctx.state==='suspended')ctx.resume();return ctx};
-function sound(f,when,dur,vol){if(motorOk&&snd==='pluck'&&f>0){harp(f,when,dur,vol);return}const a=ac();if(!a||!(f>0))return;const t=a.currentTime+when;
+function sound(f,when,dur,vol,ch=1){if(motorOk&&snd==='pluck'&&f>0){harp(f,when,dur,vol,ch);return}const a=ac();if(!a||!(f>0))return;const t=a.currentTime+when;
  if(snd==='bow'){const o=a.createOscillator(),o2=a.createOscillator(),g=a.createGain(),lp=a.createBiquadFilter();o.type='sawtooth';o2.type='sawtooth';o.frequency.value=f;o2.frequency.value=f*1.0015;
   lp.type='lowpass';lp.frequency.value=Math.min(6000,f*8);lp.Q.value=.7;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol*.32,t+.18);g.gain.setValueAtTime(vol*.32,t+dur-.25);g.gain.linearRampToValueAtTime(0,t+dur);
   o.connect(lp);o2.connect(lp);lp.connect(g).connect(a.destination);o.start(t);o2.start(t);o.stop(t+dur+.05);o2.stop(t+dur+.05)}
@@ -344,7 +345,7 @@ function sound(f,when,dur,vol){if(motorOk&&snd==='pluck'&&f>0){harp(f,when,dur,v
   const damp=f<120?.9985:.996;let ix=0,prev=0;for(let i=0;i<n;i++){const a0=ring[ix],a1=ring[(ix+1)%ring.length],s=a0+(a1-a0)*fr,o=damp*.5*(s+prev);prev=s;d[i]=o;ring[ix]=o;ix=(ix+1)%N}
   const src=a.createBufferSource(),g=a.createGain();g.gain.value=vol;src.buffer=buf;src.connect(g).connect(a.destination);src.start(t)}
  setTimeout(()=>{vib=1},when*1000)}
-$('play').onclick=()=>{const f=Fx();sound(Fc,0,1.6,.55);sound(f,1.4,1.6,.5);sound(Fc,2.9,2.6,.4);sound(f,2.9,2.6,.38)};
+$('play').onclick=()=>{const f=Fx();sound(Fc,0,1.6,.55,0);sound(f,1.4,1.6,.5,1);sound(Fc,2.9,2.6,.4,0);sound(f,2.9,2.6,.38,1)};
 (function loop(){if(vib>0.01){vib*=.965;draw()}else if(vib){vib=0;draw()}requestAnimationFrame(loop)})();
 $('iLc').oninput=e=>{const v=parseFloat(e.target.value);if(v>=10&&v<=300){const r=Lx/Lc;Lc=v;Lx=r*Lc;draw()}};
 $('iFc').oninput=e=>{const v=parseFloat(e.target.value);if(v>0){Fc=v;draw()}};
