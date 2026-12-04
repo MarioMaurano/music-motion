@@ -24,10 +24,11 @@
 .mc-head>div{flex:1}
 .mc-head h1{margin:0;text-wrap:balance}
 .mc-box{background:var(--panel);border:1px solid var(--border);border-radius:var(--rad);padding:22px 24px;margin-top:22px}
-.mc-read{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.mc-read{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:10px;overflow:hidden}
 .mc-read>div{background:var(--panel);padding:12px 16px}
 .mc-read small{display:block;color:var(--textd);font-size:.78rem;font-family:var(--ff-mono);letter-spacing:.5px}
 .mc-read b{display:block;font-size:clamp(1.3rem,2.6vw,2rem);line-height:1.2;white-space:nowrap;color:var(--text)}
+.mc-read #oLx{margin-top:4px;font-size:.85rem;color:var(--rose)}
 .mc-read b.long{font-size:clamp(.8rem,1.3vw,1rem);white-space:normal;word-break:break-all;line-height:1.35}
 .mc-read .hz b{color:var(--rose);font-size:clamp(1.6rem,3.4vw,2.6rem)}
 .mc-fig{position:relative;height:230px;margin-top:16px;touch-action:none;cursor:pointer}
@@ -59,6 +60,7 @@
 .mc-when{font-family:var(--ff-mono);font-size:.76rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--violet)}
 .mc-txt h3{margin:4px 0 8px;font-size:1.3rem}
 .mc-txt p{margin:0 0 8px;max-width:none}
+.mc-own{margin:40px 0 14px;font-size:1.25rem}
 .mc-card.maurano{border-left:6px solid var(--rose)}
 .mc-more{margin-top:24px;font-size:1.1rem;font-weight:600}
 .mc-src{font-size:.82rem;color:var(--textd);margin-top:26px}
@@ -114,9 +116,8 @@
   <div class="mc-box">
     <div class="mc-read" aria-live="polite">
       <div class="hz"><small><span class="es">Fx · frecuencia del punto</span><span class="en">Fx · frequency at the point</span></small><b id="oFx"></b></div>
-      <div><small><span class="es">Nota</span><span class="en">Note</span></small><b id="oN"></b></div>
+      <div><small><span class="es">Nota</span><span class="en">Note</span></small><b id="oN"></b><small id="oLx"></small></div>
       <div><small><span class="es">Proporción</span><span class="en">Ratio</span></small><b id="oR"></b></div>
-      <div><small><span class="es">Cents sobre la cuerda al aire</span><span class="en">Cents above the open string</span></small><b id="oC"></b></div>
     </div>
     <div class="mc-fig" id="fig" tabindex="0" role="slider" aria-label="Lx"><svg id="sv"></svg></div>
     <p class="mc-hint"><span class="es">Arrastra el puente rojo o toca la cuerda. Con el teclado: flechas para mover, espacio para sonar.</span><span class="en">Drag the red bridge or tap the string. With the keyboard: arrows to move, space to sound.</span></p>
@@ -128,7 +129,6 @@
         <div><span class="v" id="fFx"></span> = <span id="fFc"></span> · <span id="fLc"></span> ⁄ (<span id="fLc2"></span> − <span id="fLx"></span>)</div>
         <div style="margin-top:6px">Lx = Lc − Fc · Lc ⁄ Fx &nbsp;→&nbsp; <span class="v" id="fLx2"></span></div>
              <p class="mc-words"><span class="es"><b>Fc</b> frecuencia de la cuerda · <b>Fx</b> frecuencia buscada · <b>Lc</b> longitud de la cuerda · <b>Lx</b> longitud hasta el punto x</span><span class="en"><b>Fc</b> frequency of the string · <b>Fx</b> frequency sought · <b>Lc</b> length of the string · <b>Lx</b> length to point x</span></p>
-        <p class="mc-words"><span class="es"><b>Fc</b> frecuencia de la cuerda · <b>Fx</b> frecuencia buscada · <b>Lc</b> longitud de la cuerda · <b>Lx</b> longitud hasta el punto x</span><span class="en"><b>Fc</b> frequency of the string · <b>Fx</b> frequency sought · <b>Lc</b> length of the string · <b>Lx</b> length to point x</span></p>
         <p><span class="es">La cuerda que vibra es la que queda entre el puente móvil y el extremo: Lc − Lx. Si esa parte es la mitad, suena la octava; si son dos tercios, la quinta.</span><span class="en">The vibrating string is the part between the moving bridge and the end: Lc − Lx. If that part is half, you hear the octave; if it is two thirds, the fifth.</span></p>
       </div>
       <div class="mc-ctl">
@@ -144,7 +144,7 @@
 
 <section id="historia">
   <div class="eyebrow"><span class="es">Qué hay dentro de un tono</span><span class="en">What lies inside a whole tone</span></div>
-  <h2><span class="es">De Pitágoras a Maurano</span><span class="en">From Pythagoras to Maurano</span></h2>
+  <h2><span class="es">De Pitágoras a hoy</span><span class="en">From Pythagoras to today</span></h2>
   <p><span class="es">Durante 2.500 años muchos se hicieron la misma pregunta. Cada uno la contestó con lo que podía medir.</span><span class="en">For 2,500 years many people asked the same question. Each answered it with what they could measure.</span></p>
 
   <div class="mc-cards">
@@ -227,14 +227,19 @@
       <p><span class="es">Poco después de Mozart, violinistas y chelistas empiezan a tocar el sostenido más alto que el bemol, como en la espiral pitagórica. Pau Casals lo llamó entonación expresiva: los intervalos mayores, un poco más grandes; los menores, un poco más pequeños. Es la afinación que un músico de orquesta aprende de oído.</span><span class="en">Shortly after Mozart, violinists and cellists begin to play the sharp higher than the flat, as in the Pythagorean spiral. Pau Casals called it expressive intonation: major intervals a little larger, minor ones a little smaller. It is the tuning an orchestral musician learns by ear.</span></p>
     </div></article>
 
-    <article class="mc-card maurano"><div class="mc-img" data-img="media/mono-14-maurano.webp"><span class="ph">mono-14-maurano · Gemini</span></div><div class="mc-txt">
-      <div class="mc-when"><span class="es">Años 80 → 2001 → 2027</span><span class="en">1980s → 2001 → 2027</span></div>
-      <h3>Mario Maurano</h3>
-      <p><span class="es">Un contrabajista busca qué hay exactamente dentro de un tono. Con su instrumento encuentra su propia forma de la ley de la cuerda, escrita desde el dedo: Fx = Fc · Lc ⁄ (Lc − Lx). En 2001 la convierte en un programa, el Virtual Monochord; en 2027 la cuerda suena. Con la espiral completa de 35 nombres, de Fa♭♭ a Si♯♯, el tono deja de ser «9 comas» y se vuelve puntos que se pueden ver y oír.</span><span class="en">A double bassist looks for what exactly lies inside a whole tone. With his instrument he finds his own form of the string law, written from the finger: Fx = Fc · Lc ⁄ (Lc − Lx). In 2001 he turns it into a program, the Virtual Monochord; in 2027 the string sounds. With the full spiral of 35 names, from F♭♭ to B♯♯, the tone stops being “9 commas” and becomes points you can see and hear.</span></p>
-    </div></article>
+
 
   </div>
 
+
+  <!-- 2026-12-04 (Mario: «¿mi nombre al lado de gigantes como ellos?» → «cámbialas»): la tarjeta de Maurano sale de la línea
+       histórica y queda aparte, como la historia de este monocordio. -->
+  <h3 class="mc-own"><span class="es">Y este monocordio</span><span class="en">And this monochord</span></h3>
+  <article class="mc-card maurano"><div class="mc-img" data-img="media/mono-14-maurano.webp"><span class="ph">mono-14-maurano · Gemini</span></div><div class="mc-txt">
+      <div class="mc-when"><span class="es">Años 80 → 2001 → 2027</span><span class="en">1980s → 2001 → 2027</span></div>
+      <h3>Mario Maurano</h3>
+      <p><span class="es">Este monocordio lo construyó un contrabajista. En los años 80, buscando qué hay exactamente dentro de un tono, encontró con su instrumento una forma propia de escribir la ley de la cuerda, desde el dedo: Fx = Fc · Lc ⁄ (Lc − Lx). La ley es de Mersenne y la espiral es antigua; lo suyo fue reunirlas desde el atril. En 2001 la convirtió en un programa, el Virtual Monochord; en 2027 la cuerda suena, con la espiral completa de 35 nombres, de Fa♭♭ a Si♯♯.</span><span class="en">This monochord was built by a double bassist. In the 1980s, looking for what exactly lies inside a whole tone, he found on his instrument his own way of writing the string law, from the finger: Fx = Fc · Lc ⁄ (Lc − Lx). The law is Mersenne’s and the spiral is ancient; his part was bringing them together from the music stand. In 2001 he turned it into a program, the Virtual Monochord; in 2027 the string sounds, with the full spiral of 35 names, from F♭♭ to B♯♯.</span></p>
+    </div></article>
   <!-- 2026-12-04 (Mario: «procede»): enlace al artículo completo, teorema-cuerda.html -->
   <p class="mc-more"><a href="teorema-cuerda.html"><span class="es">Leer el artículo completo: por qué se oye al solista →</span><span class="en">Read the full article: why the soloist is heard →</span></a></p>
   <p class="mc-src"><span class="es">Fuentes:</span><span class="en">Sources:</span>
@@ -276,8 +281,9 @@ function marks(){const m=[];for(let o=0;o<2;o++)for(let k=-14-open;k<=20-open;k+
  m.push({r:2,k:0,num:2,den:1});m.push({r:4,k:0,num:4,den:1});return m}
 let MK=marks();
 const Fx=()=>Fc*Lc/(Lc-Lx);
-function nearest(){const r=Lc/(Lc-Lx);let best=MK[0],bd=1e9;for(const m of MK){const d=Math.abs(1200*Math.log2(r/m.r));if(d<bd){bd=d;best=m}}
- if(Math.abs(1200*Math.log2(r))<bd)return {m:{r:1,k:0,num:1,den:1},c:1200*Math.log2(r)};return {m:best,c:1200*Math.log2(r/best.r)}}
+/* distancia en proporción: q = mayor/menor ≥ 1; el imán actúa a menos de media coma pitagórica (q² < 531441:524288) */
+const COMA=531441/524288,qd=(a,b)=>a>b?a/b:b/a;
+function nearest(){const r=Lc/(Lc-Lx);let best={r:1,k:0,num:1,den:1},bq=qd(r,1);for(const m of MK){const q=qd(r,m.r);if(q<bq){bq=q;best=m}}return {m:best,q:bq}}
 const oct=r=>r>=4?'″':r>=2?'′':'';
 function draw(){
  const sv=$('sv'),W=sv.clientWidth,H=sv.clientHeight,x0=24,x1=W-24,y=H/2,X=lx=>x0+(x1-x0)*lx/Lc,bx=X(Lx),small=W<560;
@@ -291,17 +297,18 @@ function draw(){
  s+=`<path d="${d}" stroke="#2a1d0e" stroke-width="2.4" fill="none"/>`;
  s+=`<rect x="${x0-6}" y="${y-22}" width="8" height="44" rx="2" fill="#2a1d0e"/><rect x="${x1-2}" y="${y-22}" width="8" height="44" rx="2" fill="#2a1d0e"/>`;
  s+=`<path d="M${bx-11} ${y+26} L${bx} ${y-4} L${bx+11} ${y+26}Z" fill="var(--rose)"/><circle cx="${bx}" cy="${y}" r="5" fill="var(--rose)"/>`;
+ s+=`<text x="${x0}" y="${H-8}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--textm)">0</text>`;
+ if(bx-x0>70)s+=`<text x="${(x0+bx)/2}" y="${H-8}" text-anchor="middle" font-size="13" fill="var(--rose)">Lx = ${fmt(Lx)} cm</text>`;
  s+=`<text x="${(bx+x1)/2}" y="${H-8}" text-anchor="middle" font-size="13" fill="var(--textm)">Lc − Lx = ${fmt(Lc-Lx)} cm</text>`;
  sv.innerHTML=s;
- const f=Fx(),n=nearest(),r=Lc/(Lc-Lx),exact=Math.abs(n.c)<0.5;
+ const f=Fx(),n=nearest(),r=Lc/(Lc-Lx),exact=n.q<1+1e-9;
  $('oFx').textContent=fmt(f)+' Hz';
- $('oN').textContent=nm(open+n.m.k)+oct(n.m.r)+(exact?'':` ${n.c>0?'+':'−'}${fmt(Math.abs(n.c),0)}¢`);
- const rt=exact?`${n.m.num}:${n.m.den}`:fmt(r,4);$('oR').textContent=rt;$('oR').classList.toggle('long',rt.length>11);
- $('oC').textContent=fmt(1200*Math.log2(r),1)+' ¢';
+ $('oN').textContent=(exact?'':'≈ ')+nm(open+n.m.k)+oct(n.m.r);
+ const rt=exact?`${n.m.num}:${n.m.den}`:fmt(r,4);$('oLx').textContent=`Lx = ${fmt(Lx)} cm`;$('oR').textContent=rt;$('oR').classList.toggle('long',rt.length>11);
  $('fFx').textContent=fmt(f);$('fFc').textContent=fmt(Fc);$('fLc').textContent=$('fLc2').textContent=fmt(Lc);$('fLx').textContent=$('fLx2').textContent=fmt(Lx);
  $('fig').setAttribute('aria-valuenow',Lx.toFixed(2));
 }
-function setLx(v,doSnap){Lx=Math.max(0,Math.min(Lc*0.78,v));if(doSnap&&snap){const n=nearest();if(Math.abs(n.c)<12)Lx=Lc*(1-1/n.m.r)}draw()}
+function setLx(v,doSnap){Lx=Math.max(0,Math.min(Lc*0.78,v));if(doSnap&&snap){const n=nearest();if(n.q*n.q<COMA)Lx=Lc*(1-1/n.m.r)}draw()}
 const fig=$('fig');let dragging=false;
 const toLx=e=>{const r=fig.getBoundingClientRect();return Lc*((e.clientX-r.left)-24)/(r.width-48)};
 fig.addEventListener('pointerdown',e=>{dragging=true;fig.setPointerCapture(e.pointerId);setLx(toLx(e),true)});
@@ -337,7 +344,7 @@ $('play').onclick=()=>{const f=Fx();sound(Fc,0,1.6,.55);sound(f,1.4,1.6,.5);soun
 $('iLc').oninput=e=>{const v=parseFloat(e.target.value);if(v>=10&&v<=300){const r=Lx/Lc;Lc=v;Lx=r*Lc;draw()}};
 $('iFc').oninput=e=>{const v=parseFloat(e.target.value);if(v>0){Fc=v;draw()}};
 function fillNames(){$('iNm').innerHTML=[1,3,5,0,2,4,6].map(p=>`<option value="${p}"${p===open?' selected':''}>${nm(p)}</option>`).join('')}
-$('iNm').onchange=e=>{open=+e.target.value;MK=marks();draw()};
+$('iNm').onchange=e=>{open=+e.target.value;Fc=+(130.37*red(open-1)).toFixed(2);$('iFc').value=Fc;MK=marks();draw()};
 $('snap').onclick=e=>{snap=!snap;e.currentTarget.setAttribute('aria-pressed',snap);if(snap)setLx(Lx,true)};
 document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{snd=b.dataset.s;document.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
 /* imágenes de las tarjetas: si el archivo ya está, se muestra; si no, queda el recuadro de reserva */
