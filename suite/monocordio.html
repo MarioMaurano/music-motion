@@ -288,10 +288,15 @@ const oct=r=>r>=4?'″':r>=2?'′':'';
 function draw(){
  const sv=$('sv'),W=sv.clientWidth,H=sv.clientHeight,x0=24,x1=W-24,y=H/2,X=lx=>x0+(x1-x0)*lx/Lc,bx=X(Lx),small=W<560;
  let s=`<rect x="${x0-14}" y="${y-30}" width="${x1-x0+28}" height="60" rx="12" fill="#d9b77e"/><rect x="${x0-14}" y="${y+14}" width="${x1-x0+28}" height="16" rx="8" fill="#b98c4c" opacity=".55"/>`;
+ const LB=[];
  for(const m of MK){const lx=Lc*(1-1/m.r);if(lx<=0||lx>=Lc*0.78)continue;const x=X(lx),up=m.k>0,base=m.k===0||Math.abs(m.k)===1&&m.r<=2;
   const col=base?'var(--text)':up?'var(--rose)':'var(--teal)';
   s+=`<line x1="${x}" x2="${x}" y1="${up||base?y-46:y+18}" y2="${up||base?y-18:y+46}" stroke="${col}" stroke-width="${base?2:1.3}"/>`;
-  if(base||(m.r<2&&Math.abs(m.k)<=(small?3:6))){const ly=(up||base)?y-54:y+62;s+=`<text x="${x}" y="${ly}" text-anchor="middle" font-size="${base?14:12}" font-weight="${base?700:500}" fill="${col}">${nm(open+m.k)}${oct(m.r)}</text>`}}
+  const pos=open+m.k;if(base||(m.r<2&&pos>=-7&&pos<=13&&(!small||Math.abs(m.k)<=3)))LB.push({x,top:up||base,base,col,t:nm(pos)+oct(m.r)})}
+ /* nombres: una sola alteración (Fa♭…Si♯); si dos chocan, el segundo sube (o baja) una fila */
+ LB.sort((p,q)=>(q.base-p.base)||p.x-q.x);const rows={true:[[],[],[]],false:[[],[],[]]};
+ for(const l of LB){const w=l.t.length*(l.base?9:7.5)+4,a=l.x-w/2-2,b=l.x+w/2+2,R=rows[l.top];let i=0;while(i<2&&R[i].some(([c,d])=>a<d&&b>c))i++;R[i].push([a,b]);
+  const ly=l.top?y-54-i*16:y+62+i*16;s+=`<text x="${l.x}" y="${ly}" text-anchor="middle" font-size="${l.base?14:12}" font-weight="${l.base?700:500}" fill="${l.col}">${l.t}</text>`}
  s+=`<line x1="${x0}" x2="${bx}" y1="${y}" y2="${y}" stroke="var(--textd)" stroke-width="2" opacity=".6"/>`;
  const amp=vib*10,seg=x1-bx;let d=`M${bx} ${y}`;for(let i=1;i<=40;i++){const t=i/40;d+=` L${bx+seg*t} ${y+amp*Math.sin(Math.PI*t)*Math.sin(performance.now()/18)}`}
  s+=`<path d="${d}" stroke="#2a1d0e" stroke-width="2.4" fill="none"/>`;
