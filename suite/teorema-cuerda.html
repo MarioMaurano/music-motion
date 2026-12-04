@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Por qué se oye al solista — Music Motion</title>
+<meta name="description" content="La cuerda, la espiral de quintas y la afinación tonal: qué hay dentro de un tono y por qué un solista se oye sobre la orquesta. Mario Maurano (contrabajista). / The string, the spiral of fifths and tonal tuning: what lies inside a whole tone and why a soloist is heard above the orchestra.">
+<link rel="canonical" href="https://musicmotionsuite.com/suite/teorema-cuerda.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="mm-theme.css">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" type="image/svg+xml" href="/icons/mm-web-tab.svg">
+<link rel="apple-touch-icon" href="/icons/mm-web-180.png">
+<meta name="theme-color" content="#07070e">
+<!-- 2026-12-04 (Mario: «¿dónde lo integramos?» → página junto al monocordio → «procede»). Texto del artículo
+     «Por qué se oye al solista» (doc de Claude, revisado por Mario), en ES y EN. Se entra desde monocordio.html. -->
+<style>
+.ar{max-width:760px}
+.ar h1{margin:0 0 6px}
+.ar .ar-by{color:var(--textm);margin:0 0 26px}
+.ar h2{margin:36px 0 12px;font-size:1.45rem}
+.ar p,.ar li{max-width:none}
+.ar ol,.ar ul{padding-left:1.3em}
+.ar li{margin:6px 0}
+.ar-formula{font-size:1.35rem;padding:14px 18px;border:1px solid var(--border);border-radius:10px;background:var(--panel);display:inline-block}
+.ar table{border-collapse:collapse;width:100%;margin:14px 0;font-size:.93rem}
+.ar th,.ar td{border-bottom:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+.ar th{color:var(--textm);font-weight:600}
+.ar-tw{overflow-x:auto}
+.ar-src{font-size:.88rem}
+.ar-src a{color:var(--textm)}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="../index.html" class="brand" title="Music Motion — inicio del sitio / site home"><img class="brand-logo-img logo-ondark" src="mm-logo.svg" alt="m Δ° m"><img class="brand-logo-img logo-onlight" src="mm-logo-dark.svg" alt="m Δ° m"> Music Motion <small>v.2</small></a>
+  <nav>
+    <a href="../index.html"><span class="es">Inicio</span><span class="en">Home</span></a>
+    <a href="index.html#inicio"><span class="es">La Suite</span><span class="en">The Suite</span></a>
+    <a href="index.html#apps"><span class="es">Las apps</span><span class="en">The apps</span></a>
+    <a href="index.html#howto"><span class="es">Cómo empezar</span><span class="en">How to start</span></a>
+    <a href="instruments.html"><span class="es">Instrumentos</span><span class="en">Instruments</span></a>
+    <a href="coach.html"><span class="es">Coach</span><span class="en">Coach</span></a>
+    <a href="mmf.html"><span class="es">Formato MMF</span><span class="en">MMF format</span></a>
+    <a href="index.html#aula"><span class="es">Aula del Coach</span><span class="en">Coach Classroom</span></a>
+    <a href="ejercicios/index.html"><span class="es">Ejercicios</span><span class="en">Exercises</span></a>
+    <a href="UserGuide.html"><span class="es">Guía de uso</span><span class="en">User Guide</span></a>
+    <a href="../faq.html" data-local="../portal/faq.html"><span class="es">Preguntas</span><span class="en">FAQ</span></a>
+  </nav>
+  <div class="tools">
+    <div class="sizetog" title="Tamaño del texto / Text size">
+      <button data-sz="100" class="on" title="Normal">A</button>
+      <button data-sz="115" title="Grande / Larger">A</button>
+      <button data-sz="130" title="Mayor / Largest">A</button>
+    </div>
+    <div class="themetog" title="Tema / Theme">
+      <button data-th="dark" class="on" style="background:#0e0e1a" title="Dark"></button>
+      <button data-th="gray" style="background:#2c2e38" title="Classic Gray"></button>
+      <button data-th="clear" style="background:#f6efda" title="Clear"></button>
+      <button data-th="contrast" style="background:#000;border-color:#ffcf48" title="High Contrast"></button>
+    </div>
+    <div class="langtog">
+      <button id="b-es" class="on" onclick="setLang('es')">ES</button>
+      <button id="b-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="inicio" class="ar">
+  <a class="backlink" href="monocordio.html">← <span class="es">Volver al monocordio</span><span class="en">Back to the monochord</span></a>
+  <div class="eyebrow"><span class="es">El teorema de la cuerda · artículo</span><span class="en">The string’s theorem · article</span></div>
+  <h1><span class="es">Por qué se oye al solista</span><span class="en">Why the soloist is heard</span></h1>
+  <p class="ar-by"><span class="es">La cuerda, la espiral de quintas y la afinación tonal · Mario Maurano (contrabajista) · diciembre de 2026</span><span class="en">The string, the spiral of fifths and tonal tuning · Mario Maurano (double bassist) · December 2026</span></p>
+  <div class="es"><h2>Resumen</h2>
+<p>Un violín o una voz se oyen por encima de una orquesta o de un piano que suenan más fuerte. Este artículo reúne, en un solo lugar, una explicación que suele encontrarse dispersa entre la historia de la teoría, la acústica de la voz y la psicoacústica.</p>
+<p>Las tres ideas centrales:</p>
+<ol>
+<li><strong>La cuerda.</strong> La frecuencia de un punto de la cuerda se calcula desde la posición del dedo o del puente. Con esa fórmula, cada nota de la espiral de quintas, con sus sostenidos, bemoles y dobles alteraciones, tiene un lugar exacto y distinto.</li>
+<li><strong>El tono.</strong> Un tono pitagórico no tiene «9 comas»: tiene dos limmas y una coma, unas 8,69 comas. La regla de las 9 comas es un redondeo histórico.</li>
+<li><strong>El solista.</strong> El oído separa las fuentes por su afinación. Una afinación tonal coherente (quintas puras y sensibles algo más altos) hace que el solista se oiga como un objeto distinto del acompañamiento temperado, sin necesidad de más volumen.</li>
+</ol>
+<h2>El teorema de la cuerda</h2>
+<p>La frecuencia del punto x de una cuerda se obtiene desde la posición del dedo, no comparando dos longitudes:</p>
+<p class="ar-formula">Fx = Fc · Lc ⁄ (Lc − Lx)</p>
+
+<ul>
+<li><strong>Fc</strong>: frecuencia de la cuerda al aire</li>
+<li><strong>Fx</strong>: frecuencia buscada</li>
+<li><strong>Lc</strong>: longitud de la cuerda</li>
+<li><strong>Lx</strong>: longitud desde el extremo hasta el punto x</li>
+</ul>
+<p>Despejada al revés, la fórmula dice dónde poner el dedo para una frecuencia dada: Lx = Lc − Fc · Lc ⁄ Fx.</p>
+<p>La ley de fondo es la de Mersenne (1636): la frecuencia es inversa a la longitud de la cuerda que vibra. Escrita así, desde el puente, es la forma que usan los luthiers para ubicar los trastes. El autor llegó a ella por su cuenta, en los años 80, midiendo en el contrabajo dónde caía cada nota bajo el dedo, y en 2001 la convirtió en un programa: el Virtual Monochord.</p>
+<h2>Qué hay dentro de un tono</h2>
+<p>Un tono pitagórico (9:8) mide dos limmas más una coma, es decir unas 8,69 comas, no 9. Así lo dividía ya Filolao en el siglo V a. C., según lo transmite Boecio.</p>
+<table>
+<thead>
+<tr>
+<th>Intervalo</th>
+<th>Proporción</th>
+<th>Cents</th>
+<th>Comas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Limma (semitono diatónico)</td>
+<td>256:243</td>
+<td>90,22</td>
+<td>3,85</td>
+</tr>
+<tr>
+<td>Apótome (semitono cromático)</td>
+<td>2187:2048</td>
+<td>113,69</td>
+<td>4,85</td>
+</tr>
+<tr>
+<td>Coma pitagórica</td>
+<td>531441:524288</td>
+<td>23,46</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Tono</td>
+<td>9:8</td>
+<td>203,91</td>
+<td>8,69</td>
+</tr>
+</tbody>
+</table>
+<p>La regla escolar de las «9 comas, 4 + 5» viene del siglo XVII. Si todas las comas fueran iguales, la octava tendría 5 × 9 + 2 × 4 = 53 comas. Mercator dividió la octava en 53 partes y Holder lo publicó en 1694. El 53 tiene una razón física: 53 quintas puras casi coinciden con 31 octavas, algo que ya había notado el chino Jing Fang (siglo I a. C.). Es, por tanto, la espiral cerrada en 53 pasos, no la espiral real.</p>
+<p>En la espiral real, entre Do y Re caben cinco puntos con nombre propio, a distancias desiguales:</p>
+<table>
+<thead>
+<tr>
+<th>Nota</th>
+<th>Cents sobre Do</th>
+<th>Paso desde la anterior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Si♯</td>
+<td>23,5</td>
+<td>23,5 (coma)</td>
+</tr>
+<tr>
+<td>Re♭</td>
+<td>90,2</td>
+<td>66,8</td>
+</tr>
+<tr>
+<td>Do♯</td>
+<td>113,7</td>
+<td>23,5 (coma)</td>
+</tr>
+<tr>
+<td>Si♯♯</td>
+<td>137,1</td>
+<td>23,5 (coma)</td>
+</tr>
+<tr>
+<td>Mi♭♭</td>
+<td>180,4</td>
+<td>43,3</td>
+</tr>
+<tr>
+<td>Re</td>
+<td>203,9</td>
+<td>23,5 (coma)</td>
+</tr>
+</tbody>
+</table>
+<p>Do♯ queda una coma más alto que Re♭: en la afinación pitagórica, el sostenido sube más de lo que baja el bemol equivalente.</p>
+<h2>La espiral de 35 nombres</h2>
+<p>Las siete notas, cada una en cinco formas (♭♭, ♭, natural, ♯, ♯♯), dan 35 nombres: de Fa♭♭ a Si♯♯ por la cadena de quintas. En la primera octava de la cuerda caben todos: 34 puntos entre el extremo y la mitad, más la mitad.</p>
+<p>El <a href="monocordio.html">Monochord 2027</a> los muestra sobre una cuerda que suena: los sostenidos arriba, en rojo, y los bemoles abajo, en azul. Al mover el puente se lee la frecuencia, la nota, la proporción y los cents, y se oye la cuerda al aire, el punto y los dos juntos.</p>
+<h2>Lo que ya se conocía</h2>
+<p>Ni la fórmula ni la separación de sostenidos y bemoles en la cuerda son nuevas. Estos son los antecedentes más cercanos:</p>
+<table>
+<thead>
+<tr>
+<th>Época</th>
+<th>Quién</th>
+<th>Qué hizo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Siglo V a. C.</td>
+<td>Filolao</td>
+<td>Divide el tono en dos diesis y una coma</td>
+</tr>
+<tr>
+<td>Siglo XIII</td>
+<td>Safi al-Din al-Urmawi</td>
+<td>Escala de 17 notas para el laúd, con pasos de limma y coma</td>
+</tr>
+<tr>
+<td>c. 1800</td>
+<td>Bartolomeo Campagnoli</td>
+<td>Diagrama enarmónico de digitación para violín</td>
+</tr>
+<tr>
+<td>1872–1873</td>
+<td>R. H. M. Bosanquet</td>
+<td>Armonio de 53 partes por octava, teclas ordenadas por quintas</td>
+</tr>
+<tr>
+<td>Siglo XX hasta hoy</td>
+<td>Sistema turco (Arel-Ezgi-Uzdilek)</td>
+<td>Tono de 9 comas; trastes del tanbur medidos y comparados con la teoría</td>
+</tr>
+<tr>
+<td>Hoy</td>
+<td>Luthiers</td>
+<td>Regla del 18 para ubicar trastes, la misma ley escrita desde la cejilla</td>
+</tr>
+</tbody>
+</table>
+<p>Tampoco faltan monocordios y calculadoras pitagóricas en línea. Lo que no aparece en las fuentes revisadas es la combinación de la fórmula por posición con la espiral completa de 35 nombres sobre una sola cuerda, audible y pensada desde el instrumentista.</p>
+<h2>La discusión sobre sostenidos y bemoles</h2>
+<p>La vieja pregunta de si Do♯ es más alto o más bajo que Re♭ no se resuelve con matemáticas, porque cada sistema de afinación da una respuesta distinta y coherente.</p>
+<ul>
+<li><strong>Siglo XVIII.</strong> Leopold Mozart y Quantz enseñaban que el bemol es una coma más alto que el sostenido: semitono mayor de 5 comas, menor de 4. Corresponde a los temperamentos mesotónicos de su época, los del clave y el órgano, con terceras puras.</li>
+<li><strong>Desde fines del siglo XVIII.</strong> Muchos instrumentistas de cuerda empezaron a tocar el sostenido más alto que el bemol, como en la espiral pitagórica. Pau Casals lo llamó entonación expresiva.</li>
+<li><strong>Entonación justa.</strong> Las terceras puras (5:4) bajan la tercera mayor una coma sintónica respecto de la pitagórica; es la referencia de los coros y de la música renacentista.</li>
+</ul>
+<p>Las dos corrientes dicen «9 comas, 4 + 5», pero ponen el 5 en lugares opuestos:</p>
+<table>
+<thead>
+<tr>
+<th>Corriente</th>
+<th>Semitono grande (5 comas)</th>
+<th>Nota más alta</th>
+<th>A qué se ajusta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Siglo XVIII (L. Mozart, Quantz, Tosi)</td>
+<td>Diatónico: Do–Re♭</td>
+<td>Re♭</td>
+<td>A la afinación fija del teclado mesotónico y sus terceras puras</td>
+</tr>
+<tr>
+<td>Pitagórica (cuerdas desde c. 1800, Casals)</td>
+<td>Cromático: Do–Do♯</td>
+<td>Do♯</td>
+<td>A la tonalidad y la función de cada nota, sin depender del teclado</td>
+</tr>
+</tbody>
+</table>
+<p>Por eso Leopold Mozart podía enseñar lo contrario de lo que enseñan hoy los conservatorios sin equivocarse: afinaba para otra música, en la que el violín debía acoplarse al clave.</p>
+<p>La espiral muestra con exactitud qué predice el sistema pitagórico. Qué sistema conviene depende del contexto: la melodía, la armonía y el acompañamiento.</p>
+<h2>Por qué se oye al solista</h2>
+<p>Un solista se oye sobre un acompañamiento más fuerte por dos vías: su timbre ocupa una zona donde la orquesta es débil, y su afinación hace que el oído lo separe como otra fuente.</p>
+<ol>
+<li><strong>El timbre.</strong> La energía de una orquesta se concentra hacia los 500 Hz. El cantante lírico entrenado refuerza la zona de 3000 Hz, la más sensible del oído: es el formante del cantante que describió Johan Sundberg.</li>
+<li><strong>La separación por afinación.</strong> El oído agrupa en un solo objeto los sonidos que comparten fundamental. Si una componente se aparta de esa serie, se oye aparte (Moore, Glasberg y Peters, 1986), y las desviaciones de la armonicidad facilitan separar fuentes aunque suenen a la vez. Un solista afinado de otro modo que el piano temperado no se funde con él: queda en una capa propia.</li>
+<li><strong>Los solistas lo hacen.</strong> Las mediciones muestran que cantantes e instrumentistas profesionales suelen afinar algo más alto que el acompañamiento, posiblemente para destacarse.</li>
+<li><strong>Los sensibles altos.</strong> En una prueba con estudiantes de violín, los violinistas prefirieron con más frecuencia los sensibles más altos, de unos 70 cents.</li>
+<li><strong>El límite.</strong> Pasado cierto margen, la diferencia se oye como desafinación, y el umbral cambia según el instrumento. Lo que funciona es una regla coherente, no un desvío al azar.</li>
+</ol>
+<p>Esto explica algo que el contrabajista vive en el atril: un instrumento grave, que nunca gana por volumen, se oye mejor cuando se afina tonalmente de forma consciente.</p>
+<h2>La afinación tonal y lo que aporta este trabajo</h2>
+<p>La afinación tonal que propone el autor es pitagórica para las notas fundamentales, con los sensibles y las alteraciones cromáticas subidos uno o dos pasos (SENS +1, +2). Es la práctica que observó en instrumentistas y cantantes de alto nivel, de ópera, jazz o pop, y la que comprobó como solista en el contrabajo.</p>
+<p>Lo propio de este trabajo no es la ley de la cuerda, que es de Mersenne, ni la espiral, que es antigua. Es haber unido tres cosas que la ciencia estudia por separado:</p>
+<ul>
+<li>dónde cae cada nota pitagórica en la cuerda, vista desde el dedo;</li>
+<li>por qué una afinación coherente y distinta de la del piano separa al solista;</li>
+<li>y la práctica de los sensibles altos, que los oyentes entrenados prefieren.</li>
+</ul>
+<p>Todo eso, contado desde el atril y hecho visible y audible en un monocordio. No resuelve la discusión sobre qué sistema es «el correcto», pero explica por qué la afinación tonal hace que un solista se oiga.</p></div>
+  <div class="en"><h2>Summary</h2>
+<p>A violin or a voice is heard above an orchestra or a piano that sound louder. This article brings together, in one place, an explanation usually scattered across the history of music theory, voice acoustics and psychoacoustics.</p>
+<p>The three central ideas:</p>
+<ol>
+<li><strong>The string.</strong> The frequency of a point on the string is calculated from the position of the finger or the bridge. With that formula, every note of the spiral of fifths, with its sharps, flats and double accidentals, has an exact and distinct place.</li>
+<li><strong>The tone.</strong> A Pythagorean whole tone does not hold “9 commas”: it holds two limmas and one comma, about 8.69 commas. The 9-comma rule is a historical rounding.</li>
+<li><strong>The soloist.</strong> The ear separates sources by their tuning. A coherent tonal tuning (pure fifths and slightly higher leading notes) makes the soloist heard as an object distinct from the tempered accompaniment, with no need for more volume.</li>
+</ol>
+<h2>The string’s theorem</h2>
+<p>The frequency of point x on a string is found from the position of the finger, not by comparing two lengths:</p>
+<p class="ar-formula">Fx = Fc · Lc ⁄ (Lc − Lx)</p>
+
+<ul>
+<li><strong>Fc</strong>: frequency of the open string</li>
+<li><strong>Fx</strong>: frequency sought</li>
+<li><strong>Lc</strong>: length of the string</li>
+<li><strong>Lx</strong>: length from the end to point x</li>
+</ul>
+<p>Solved the other way, the formula tells where to put the finger for a given frequency: Lx = Lc − Fc · Lc ⁄ Fx.</p>
+<p>The underlying law is Mersenne’s (1636): frequency is inverse to the length of the vibrating string. Written this way, from the bridge, it is the form luthiers use to place frets. The author reached it on his own in the 1980s, measuring on the double bass where each note fell under the finger, and in 2001 turned it into a program: the Virtual Monochord.</p>
+<h2>What lies inside a whole tone</h2>
+<p>A Pythagorean whole tone (9:8) measures two limmas plus one comma, that is about 8.69 commas, not 9. Philolaus already divided it this way in the 5th century BC, as Boethius reports.</p>
+<table>
+<thead>
+<tr>
+<th>Interval</th>
+<th>Ratio</th>
+<th>Cents</th>
+<th>Commas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Limma (diatonic semitone)</td>
+<td>256:243</td>
+<td>90.22</td>
+<td>3.85</td>
+</tr>
+<tr>
+<td>Apotome (chromatic semitone)</td>
+<td>2187:2048</td>
+<td>113.69</td>
+<td>4.85</td>
+</tr>
+<tr>
+<td>Pythagorean comma</td>
+<td>531441:524288</td>
+<td>23.46</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Whole tone</td>
+<td>9:8</td>
+<td>203.91</td>
+<td>8.69</td>
+</tr>
+</tbody>
+</table>
+<p>The school rule of “9 commas, 4 + 5” comes from the 17th century. If all commas were equal, the octave would hold 5 × 9 + 2 × 4 = 53 commas. Mercator divided the octave into 53 parts and Holder published it in 1694. The 53 has a physical reason: 53 pure fifths almost match 31 octaves, as the Chinese theorist Jing Fang (1st century BC) had noticed. It is therefore the spiral closed in 53 steps, not the real spiral.</p>
+<p>In the real spiral, five named points fit between C and D, at unequal distances:</p>
+<table>
+<thead>
+<tr>
+<th>Note</th>
+<th>Cents above C</th>
+<th>Step from the previous</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B♯</td>
+<td>23.5</td>
+<td>23.5 (comma)</td>
+</tr>
+<tr>
+<td>D♭</td>
+<td>90.2</td>
+<td>66.8</td>
+</tr>
+<tr>
+<td>C♯</td>
+<td>113.7</td>
+<td>23.5 (comma)</td>
+</tr>
+<tr>
+<td>B♯♯</td>
+<td>137.1</td>
+<td>23.5 (comma)</td>
+</tr>
+<tr>
+<td>E♭♭</td>
+<td>180.4</td>
+<td>43.3</td>
+</tr>
+<tr>
+<td>D</td>
+<td>203.9</td>
+<td>23.5 (comma)</td>
+</tr>
+</tbody>
+</table>
+<p>C♯ sits one comma higher than D♭: in Pythagorean tuning, the sharp rises more than the equivalent flat falls.</p>
+<h2>The spiral of 35 names</h2>
+<p>The seven notes, each in five forms (♭♭, ♭, natural, ♯, ♯♯), give 35 names: from F♭♭ to B♯♯ along the chain of fifths. All of them fit in the first octave of the string: 34 points between the end and the half, plus the half.</p>
+<p>The <a href="monocordio.html">Monochord 2027</a> shows them on a string that sounds: sharps above, in red, and flats below, in blue. Moving the bridge shows the frequency, the note, the ratio and the cents, and plays the open string, the point and both together.</p>
+<h2>What was already known</h2>
+<p>Neither the formula nor the separation of sharps and flats on the string is new. These are the closest precedents:</p>
+<table>
+<thead>
+<tr>
+<th>Period</th>
+<th>Who</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5th century BC</td>
+<td>Philolaus</td>
+<td>Divides the tone into two dieses and a comma</td>
+</tr>
+<tr>
+<td>13th century</td>
+<td>Safi al-Din al-Urmawi</td>
+<td>17-note scale for the oud, in steps of limma and comma</td>
+</tr>
+<tr>
+<td>c. 1800</td>
+<td>Bartolomeo Campagnoli</td>
+<td>Enharmonic fingering chart for the violin</td>
+</tr>
+<tr>
+<td>1872–1873</td>
+<td>R. H. M. Bosanquet</td>
+<td>Harmonium with 53 parts per octave, keys ordered by fifths</td>
+</tr>
+<tr>
+<td>20th century to today</td>
+<td>Turkish system (Arel-Ezgi-Uzdilek)</td>
+<td>9-comma tone; tanbur frets measured and compared with the theory</td>
+</tr>
+<tr>
+<td>Today</td>
+<td>Luthiers</td>
+<td>Rule of 18 for placing frets, the same law written from the nut</td>
+</tr>
+</tbody>
+</table>
+<p>Online monochords and Pythagorean calculators exist too. What does not appear in the sources reviewed is the combination of the formula by position with the full spiral of 35 names on a single string, audible and conceived from the player’s side.</p>
+<h2>The debate on sharps and flats</h2>
+<p>The old question of whether C♯ is higher or lower than D♭ is not settled by mathematics, because each tuning system gives a different and coherent answer.</p>
+<ul>
+<li><strong>18th century.</strong> Leopold Mozart and Quantz taught that the flat is a comma higher than the sharp: major semitone of 5 commas, minor of 4. This matches the meantone temperaments of their time, those of the harpsichord and the organ, with pure thirds.</li>
+<li><strong>From the late 18th century.</strong> Many string players began to play the sharp higher than the flat, as in the Pythagorean spiral. Pablo Casals called it expressive intonation.</li>
+<li><strong>Just intonation.</strong> Pure thirds (5:4) lower the major third by a syntonic comma compared with the Pythagorean one; it is the reference for choirs and Renaissance music.</li>
+</ul>
+<p>Both currents say “9 commas, 4 + 5”, but they put the 5 in opposite places:</p>
+<table>
+<thead>
+<tr>
+<th>Current</th>
+<th>Large semitone (5 commas)</th>
+<th>Higher note</th>
+<th>Adjusts to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>18th century (L. Mozart, Quantz, Tosi)</td>
+<td>Diatonic: C–D♭</td>
+<td>D♭</td>
+<td>The fixed tuning of the meantone keyboard and its pure thirds</td>
+</tr>
+<tr>
+<td>Pythagorean (strings from c. 1800, Casals)</td>
+<td>Chromatic: C–C♯</td>
+<td>C♯</td>
+<td>The key and the function of each note, independent of the keyboard</td>
+</tr>
+</tbody>
+</table>
+<p>That is why Leopold Mozart could teach the opposite of what conservatories teach today without being wrong: he tuned for another music, in which the violin had to match the harpsichord.</p>
+<p>The spiral shows exactly what the Pythagorean system predicts. Which system suits depends on the context: melody, harmony and accompaniment.</p>
+<h2>Why the soloist is heard</h2>
+<p>A soloist is heard above a louder accompaniment in two ways: their timbre fills a zone where the orchestra is weak, and their tuning makes the ear separate them as another source.</p>
+<ol>
+<li><strong>Timbre.</strong> An orchestra’s energy peaks around 500 Hz. A trained opera singer strengthens the region around 3000 Hz, the ear’s most sensitive range: the singer’s formant described by Johan Sundberg.</li>
+<li><strong>Separation by tuning.</strong> The ear groups into one object the sounds that share a fundamental. When a component departs from that series, it is heard apart (Moore, Glasberg and Peters, 1986), and departures from harmonicity help separate sources even when they sound together. A soloist tuned differently from the tempered piano does not merge with it: they stay on a layer of their own.</li>
+<li><strong>Soloists do it.</strong> Measurements show that professional singers and instrumentalists tend to tune slightly higher than the accompaniment, possibly to stand out.</li>
+<li><strong>High leading notes.</strong> In a test with violin students, violinists more often preferred the highest leading notes, of about 70 cents.</li>
+<li><strong>The limit.</strong> Beyond a certain margin, the difference is heard as out of tune, and the threshold varies with the instrument. What works is a coherent rule, not a random deviation.</li>
+</ol>
+<p>This explains something the double bassist lives at the music stand: a low instrument, which never wins by volume, is heard better when consciously tuned tonally.</p>
+<h2>Tonal tuning and what this work contributes</h2>
+<p>The tonal tuning the author proposes is Pythagorean for the fundamental notes, with the leading notes and chromatic alterations raised one or two steps (SENS +1, +2). It is the practice he observed in top-level instrumentalists and singers, in opera, jazz or pop, and verified himself as a soloist on the double bass.</p>
+<p>What belongs to this work is not the string law, which is Mersenne’s, nor the spiral, which is ancient. It is having joined three things that science studies separately:</p>
+<ul>
+<li>where each Pythagorean note falls on the string, seen from the finger;</li>
+<li>why a coherent tuning, different from the piano’s, separates the soloist;</li>
+<li>and the practice of high leading notes, which trained listeners prefer.</li>
+</ul>
+<p>All of it told from the music stand and made visible and audible on a monochord. It does not settle which system is “the right one”, but it explains why tonal tuning makes a soloist heard.</p></div>
+  <h2><span class="es">Fuentes</span><span class="en">Sources</span></h2>
+  <ul class="ar-src"><li><a href="https://arxiv.org/pdf/2608.22572" target="_blank" rel="noopener"><span class="es">Boecio y Filolao: la división del tono (arXiv)</span><span class="en">Boethius and Philolaus: the division of the tone (arXiv)</span></a></li><li><a href="https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_29025.html" target="_blank" rel="noopener"><span class="es">Limma, apótome y coma: la división medieval del tono</span><span class="en">Limma, apotome and comma: the medieval division of the tone</span></a></li><li><a href="https://microtonal.miraheze.org/wiki/Holdrian_comma" target="_blank" rel="noopener"><span class="es">Holdrian comma: las 9 comas y la división en 53</span><span class="en">Holdrian comma: the 9 commas and the 53 division</span></a></li><li><a href="https://cavac.at/cavacopedia/53%20equal%20temperament" target="_blank" rel="noopener"><span class="es">53 equal temperament: Jing Fang y Mercator</span><span class="en">53 equal temperament: Jing Fang and Mercator</span></a></li><li><a href="https://preinfarction.blogspot.com/2023/09/the-17-tone-system-of-safi-al-din-al.html" target="_blank" rel="noopener"><span class="es">Safi al-Din al-Urmawi y la escala de 17 notas</span><span class="en">Safi al-Din al-Urmawi and the 17-note scale</span></a></li><li><a href="https://en.wikipedia.org/wiki/Turkish_makam" target="_blank" rel="noopener"><span class="es">Turkish makam: el tono de 9 comas</span><span class="en">Turkish makam: the 9-comma tone</span></a></li><li><a href="https://eprints.hud.ac.uk/35116/1/FINAL%20THESIS%20-%20BENJAMIN.pdf" target="_blank" rel="noopener"><span class="es">Tesis sobre la entonación de cuerdas: Campagnoli y la espiral de quintas</span><span class="en">Thesis on string intonation: Campagnoli and the spiral of fifths</span></a></li><li><a href="https://casfaculty.case.edu/ross-duffin/baroque-ensemble-tuning/" target="_blank" rel="noopener"><span class="es">Ross Duffin: Leopold Mozart, Quantz y Tosi sobre sostenidos y bemoles</span><span class="en">Ross Duffin: Leopold Mozart, Quantz and Tosi on sharps and flats</span></a></li><li><a href="https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_23952.html" target="_blank" rel="noopener"><span class="es">La enseñanza de la entonación después de Mozart</span><span class="en">The teaching of intonation after Mozart</span></a></li><li><a href="https://dme.mozarteum.at/?p=2921" target="_blank" rel="noopener"><span class="es">Violinschule de Leopold Mozart, edición digital del Mozarteum</span><span class="en">Leopold Mozart’s Violinschule, Mozarteum digital edition</span></a></li><li><a href="https://liutaiomottola.com/PrevPubs/RuleOf18/RuleOf18.htm" target="_blank" rel="noopener"><span class="es">La regla del 18 para los trastes</span><span class="en">The rule of 18 for frets</span></a></li><li><a href="https://timbreandorchestration.org/tor/timbre-lingo/2019/12/10/the-singers-formant" target="_blank" rel="noopener"><span class="es">El formante del cantante</span><span class="en">The singer’s formant</span></a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2763406" target="_blank" rel="noopener"><span class="es">Sundberg y la zona de 3 a 4 kHz (NIH)</span><span class="en">Sundberg and the 3–4 kHz region (NIH)</span></a></li><li><a href="https://mcdermottlab.mit.edu/mcusi/bass/fig6.html" target="_blank" rel="noopener"><span class="es">Moore, Glasberg y Peters (1986): armónicos desafinados que se oyen aparte</span><span class="en">Moore, Glasberg and Peters (1986): mistuned harmonics heard apart</span></a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3579859" target="_blank" rel="noopener"><span class="es">Micheyl y otros: armonicidad y separación de fuentes</span><span class="en">Micheyl et al.: harmonicity and source separation</span></a></li><li><a href="https://arxiv.org/pdf/1902.00956" target="_blank" rel="noopener"><span class="es">Los solistas afinan más alto que el acompañamiento</span><span class="en">Soloists tune higher than the accompaniment</span></a></li><li><a href="https://lup.lub.lu.se/record/eb4b4896-f056-4cd5-8317-3f6e3fc83e2e" target="_blank" rel="noopener"><span class="es">Semitonos expresivos: preferencias de estudiantes de violín</span><span class="en">Expressive semitones: violin students’ preferences</span></a></li><li><a href="https://soar.wichita.edu/handle/10057/11318" target="_blank" rel="noopener"><span class="es">Desafinación percibida en violín, voz y trompeta</span><span class="en">Perceived mistuning in violin, voice and trumpet</span></a></li><li><a href="https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/ParncuttHair2018Pythagoras.pdf" target="_blank" rel="noopener"><span class="es">Parncutt y Hair (2018): límites de la teoría de las proporciones</span><span class="en">Parncutt and Hair (2018): limits of ratio theory</span></a></li></ul>
+</section>
+</main>
+
+<footer class="foot-bar">
+  <a href="../index.html" class="foot-brand" title="Music Motion — inicio del sitio / site home"><img class="brand-logo-img logo-ondark" src="mm-logo.svg" alt="m Δ° m"><img class="brand-logo-img logo-onlight" src="mm-logo-dark.svg" alt="m Δ° m"><b>Music Motion</b></a>
+  <span class="foot-id"><span class="es">Basado en «Virtual Monochord v 1.4» (Visual Basic, 2001) de Mario Maurano</span><span class="en">Based on “Virtual Monochord v 1.4” (Visual Basic, 2001) by Mario Maurano</span></span>
+  <span class="foot-rights">© 2001–2026 Music Motion · <a href="../contacto.html#marcas"><span class="es">Marcas registradas</span><span class="en">Trademarks</span></a> · <a href="../contacto.html#aviso-legal"><span class="es">Aviso legal</span><span class="en">Legal notice</span></a></span>
+</footer>
+
+<script src="mm-theme.js"></script>
+<script src="site.js"></script>
+<script>document.querySelectorAll('.ar table').forEach(t=>{const w=document.createElement('div');w.className='ar-tw';t.parentNode.insertBefore(w,t);w.appendChild(t)});</script>
+</body>
+</html>
