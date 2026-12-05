@@ -54,20 +54,37 @@
 
 <section style="border-bottom:none">
   <a class="backlink" href="index.html">← <span class="es">Volver al inicio</span><span class="en">Back home</span></a>
-  <div class="app-eyebrow">User Guide</div>
+  <!-- 2026-12-05 Duarte: el principiante primero (empieza aquí, cinco minutos) y cómo moverse por la guía. Antes: _HISTORY/sitio — antes de Guia Duarte 2026-12-05/ -->
+<style>
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+</style>
+  <div class="kb-hero">
+  <div>
+  <div class="app-eyebrow"><span class="es">Guía de uso</span><span class="en">User Guide</span></div>
   <h1>
-    <span class="es">La guía de uso.</span>
-    <span class="en">The user guide.</span>
+    <span class="es">Empieza aquí: la suite te lleva paso a paso.</span>
+    <span class="en">Start here: the suite takes you step by step.</span>
   </h1>
   <p class="lead">
-    <span class="es">Cada palabra en color es un enlace a su explicación: haz clic para leerla, y para volver adonde estabas usa la flecha <b>←</b> de tu navegador (o <b>Alt + ←</b>). Así no pierdes el hilo. Aquí está lo que hace cada control de cada app, explicado paso a paso para quien nunca usó un programa de música; crece a medida que crece la suite.</span>
-    <span class="en">Every coloured word is a link to its explanation: click to read it, and to go back to where you were use the <b>←</b> arrow of your browser (or <b>Alt + ←</b>). That way you never lose the thread. Here is what each control of each app does, explained step by step for someone who has never used a music program; it grows as the suite grows.</span>
+    <span class="es">No necesitas saber de informática ni de programas de música. En cinco minutos escribes cuatro notas, las escuchas y las guardas. Después, cuando busques algo concreto, escríbelo en el buscador.</span>
+    <span class="en">You don’t need to know about computers or music programs. In five minutes you write four notes, hear them and save them. Later, when you look for something specific, type it in the search box.</span>
   </p>
-  <div class="note">
-    <span class="es">Las apps se abren en el navegador —<b>desde cualquier lugar con internet</b>, en computadora, tablet o teléfono— y se conectan solas entre ellas. La parte técnica está en el <b>Manual</b> de la suite.</span>
-    <span class="en">The apps open in the browser —<b>from anywhere with an internet connection</b>, on computer, tablet or phone— and connect to each other by themselves. The technical side is in the suite’s <b>Manual</b>.</span>
+  <div class="launch">
+    <a class="btn-launch" href="#primeros-pasos" style="--c:var(--teal)">▸ <span class="es">Tu primera partitura, en cinco minutos</span><span class="en">Your first score, in five minutes</span></a>
   </div>
-  <p><!-- 2026-11-21: las notas de cambios pasaron a novedades.html --><span class="es">Los cambios de cada versión —lo nuevo y lo corregido— están aparte, en la página <a href="novedades.html">Novedades</a>.</span><span class="en">The changes of each version — what is new and what was fixed — are kept apart, on the <a href="novedades.html">What’s new</a> page.</span></p>
+  </div>
+  <figure class="kb-hero-img"><img src="media/gu/gu-hero.webp" alt="" width="1000" height="747"></figure>
+  </div>
+  <div class="note">
+    <span class="es"><b>Para moverte por la guía:</b> cada palabra en color es un enlace a su explicación; para volver adonde estabas usa la flecha <b>←</b> de tu navegador (o <b>Alt + ←</b>). Arriba a la derecha, junto a los idiomas, eliges el tamaño de la letra (<b>A A A</b>) y el tema de colores (los cuatro círculos: Dark, Classic Gray, Clear y High Contrast).</span>
+    <span class="en"><b>To find your way around the guide:</b> every coloured word is a link to its explanation; to go back to where you were use the <b>←</b> arrow of your browser (or <b>Alt + ←</b>). At the top right, next to the languages, you choose the text size (<b>A A A</b>) and the colour theme (the four circles: Dark, Classic Gray, Clear and High Contrast).</span>
+  </div>
+  <p style="font-size:var(--fs-sm);color:var(--textm)">
+    <span class="es">Las apps se abren en el navegador —desde cualquier lugar con internet, en computadora, tablet o teléfono— y se conectan solas entre ellas. La parte técnica está en el <b>Manual</b> de la suite.</span>
+    <span class="en">The apps open in the browser —from anywhere with an internet connection, on computer, tablet or phone— and connect to each other by themselves. The technical side is in the suite’s <b>Manual</b>.</span>
+  </p>
 <!-- 2026-11-20 (Mario: «es difícil de encontrar print»): BUSCADOR + ÍNDICE de la guía. Se arma solo desde los h3 y
      las secciones que ya existen, así que sale traducido en cada idioma sin segmentos nuevos; las pocas palabras de la
      interfaz van en el diccionario T (es · en · fr · nl · de). Busca en todo el texto de la sección —en la página
@@ -162,7 +179,7 @@ document.addEventListener('DOMContentLoaded',function(){
     <div class="spec">
       <h3 id="pp-pantalla"><span class="es">1 · Abre el Score y mira la pantalla</span><span class="en">1 · Open the Score and look at the screen</span></h3>
       <p><span class="es">Abre el Score. Aparece una partitura en blanco con dos pentagramas: el de arriba en clave de sol, el de abajo en clave de fa. No hace falta abrir nada más: el Score busca solo su sonido.</span><span class="en">Open the Score. A blank score appears with two staves: the top one in treble clef, the bottom one in bass clef. You do not need to open anything else: the Score finds its sound by itself.</span></p>
-      <figure style="margin:10px 0 12px"><img src="ug-pp-pantalla.png" alt="La pantalla entera del Score, recién abierto, con seis números" width="1400" height="860" loading="lazy" style="display:block;width:100%;height:auto;max-width:1000px;border:1px solid var(--border);border-radius:var(--rad)">
+      <figure class="ug-wide" style="margin:10px 0 12px"><img src="ug-pp-pantalla.png" alt="La pantalla entera del Score, recién abierto, con seis números" width="1400" height="860" loading="lazy" style="display:block;width:100%;height:auto;max-width:1000px;border:1px solid var(--border);border-radius:var(--rad)">
       <figcaption style="font-family:var(--ff-mono);font-size:.82rem;letter-spacing:.5px;color:var(--teal);margin-top:4px"><span class="es">① la barra de arriba, con los botones · ② la partitura · ③ 🎹 KEYBOARD abre y cierra el teclado · ④ el teclado, en WRITE · ⑤ el transporte: ⏮ ▶ ⏸ ⏹ · ⑥ 💾 SAVE.</span><span class="en">① the top bar, with the buttons · ② the score · ③ 🎹 KEYBOARD opens and closes the keyboard · ④ the keyboard, in WRITE · ⑤ the transport: ⏮ ▶ ⏸ ⏹ · ⑥ 💾 SAVE.</span></figcaption></figure>
       <p><span class="es">El teclado ④ ya está abierto y dice <b>WRITE</b>: eso quiere decir que lo que toques se escribe. Si no lo ves, haz clic en <b>🎹 KEYBOARD</b> ③.</span><span class="en">The keyboard ④ is already open and says <b>WRITE</b>: that means what you play gets written. If you do not see it, click <b>🎹 KEYBOARD</b> ③.</span></p>
     </div>
@@ -201,6 +218,30 @@ document.addEventListener('DOMContentLoaded',function(){
 </section>
 
 <section>
+<!-- 2026-12-05 (Mario): en toda la guía, cada imagen va chica a la izquierda con el texto al lado (tarjeta horizontal) y un clic la abre a su tamaño original. La pantalla entera de Primeros pasos queda a todo el ancho (ug-wide). -->
+<style>
+main .spec>figure:has(img):not(.ug-wide){float:left;clear:left;width:200px;margin:6px 22px 10px 0!important}
+main .spec:has(>figure img)>:not(figure):not(h3){overflow:hidden}
+main .spec:has(>figure img)>h3{clear:both}
+main .spec::after{content:"";display:block;clear:both}
+main .spec figure:not(.ug-wide) img{width:auto!important;max-width:100%!important;max-height:220px!important;cursor:zoom-in}
+main .spec div>figure:not(.ug-wide){max-width:200px}
+main .spec figure:not(.ug-wide) figcaption{font-size:.74rem!important}
+main .spec figure.ug-wide img{cursor:zoom-in}
+@media(max-width:700px){main .spec>figure:has(img):not(.ug-wide){float:none;width:auto}}
+#ugZoom{position:fixed;inset:0;z-index:200;display:none;overflow:auto;background:rgba(0,0,0,.72);cursor:zoom-out;padding:24px;text-align:center}
+#ugZoom.on{display:block}
+#ugZoom::before{content:"";display:inline-block;height:100%;vertical-align:middle}
+#ugZoom img{display:inline-block;max-width:none;max-height:none;width:auto;height:auto;vertical-align:middle;border-radius:var(--rad);box-shadow:0 10px 40px rgba(0,0,0,.5);background:var(--panel)}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var Z=document.createElement('div'); Z.id='ugZoom'; Z.innerHTML='<img alt="">'; document.body.appendChild(Z);
+  function off(){ Z.classList.remove('on'); }
+  Z.addEventListener('click',off); document.addEventListener('keydown',function(e){ if(e.key==='Escape') off(); });
+  document.addEventListener('click',function(e){ var im=e.target.closest('main .spec figure img'); if(!im) return; if(im.closest('a')) return; e.preventDefault(); Z.firstChild.src=im.currentSrc||im.src; Z.classList.add('on'); });
+});
+</script>
   <div class="app-eyebrow">⊞ Console</div>
   <h1 style="font-size:1.6em">
     <span class="es">La mesa de mezcla.</span>
@@ -585,7 +626,6 @@ document.addEventListener('DOMContentLoaded',function(){
 
   </div>
 
-  <p class="lead" style="margin-top:14px"><span class="es">Los cambios de cada versión —lo nuevo y lo corregido— están aparte, en la página <a href="novedades.html">Novedades</a>.</span><span class="en">The changes of each version — what is new and what was fixed — are kept apart, on the <a href="novedades.html">What’s new</a> page.</span></p>
 
   <p class="lead" style="margin-top:14px">
     <span class="es">El recorrido completo de funciones está en <a href="score.html">su página</a>.</span>

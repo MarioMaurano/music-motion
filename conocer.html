@@ -90,6 +90,7 @@ img.hero{display:block;width:100%;height:auto;border-radius:10px;border:1px soli
 .gains{display:flex;flex-direction:column;gap:12px}
 .gain{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;padding-right:14px}
 .gain img{display:block;width:150px;height:100%;min-height:100px;object-fit:cover}
+img[src$="col-casa.webp"]{object-position:30% 50%} /* 2026-12-05: el recorte deja entera a la familia (la madre quedaba cortada) */
 .gain b{display:block;font-size:17px;line-height:1.25;margin:10px 0 4px}
 .gain p{font-size:15px;color:var(--muted);margin-bottom:10px}
 @media(max-width:480px){.gain{grid-template-columns:1fr;padding:0}.gain img{width:100%;height:auto;aspect-ratio:16/9}.gain div{padding:0 14px}}

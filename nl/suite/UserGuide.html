@@ -54,20 +54,37 @@
 
 <section style="border-bottom:none">
   <a class="backlink" href="index.html">← <span class="tr">Terug naar home</span></a>
-  <div class="app-eyebrow">User Guide</div>
+  <!-- 2026-12-05 Duarte: el principiante primero (empieza aquí, cinco minutos) y cómo moverse por la guía. Antes: _HISTORY/sitio — antes de Guia Duarte 2026-12-05/ -->
+<style>
+.kb-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+@media(max-width:900px){.kb-hero{grid-template-columns:1fr;gap:20px}}
+.kb-hero-img{margin:0}.kb-hero-img img{display:block;width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+</style>
+  <div class="kb-hero">
+  <div>
+  <div class="app-eyebrow"><span class="tr">Gebruikshandleiding</span></div>
   <h1>
     
-    <span class="tr">De gebruikshandleiding.</span>
+    <span class="tr">Begin hier: de suite neemt je stap voor stap mee.</span>
   </h1>
   <p class="lead">
     
-    <span class="tr">Elk gekleurd woord is een link naar de uitleg ervan: klik om die te lezen, en om terug te gaan naar waar je was, gebruik je de pijl <b>←</b> van je browser (of <b>Alt + ←</b>). Zo verlies je nooit de draad. Hier staat wat elke bediening van elke app doet, stap voor stap uitgelegd voor wie nog nooit een muziekprogramma gebruikte; de gids groeit mee met de suite.</span>
+    <span class="tr">Je hoeft niets van computers of muziekprogramma’s te weten. In vijf minuten schrijf je vier noten, beluister je ze en bewaar je ze. Zoek je later iets specifieks, typ het dan in het zoekvak.</span>
   </p>
+  <div class="launch">
+    <a class="btn-launch" href="#primeros-pasos" style="--c:var(--teal)">▸ <span class="tr">Je eerste partituur, in vijf minuten</span></a>
+  </div>
+  </div>
+  <figure class="kb-hero-img"><img src="../../suite/media/gu/gu-hero.webp" alt="" width="1000" height="747"></figure>
+  </div>
   <div class="note">
     
-    <span class="tr">De apps openen in de browser —<b>overal waar je een internetverbinding hebt</b>, op computer, tablet of telefoon— en verbinden zich vanzelf met elkaar. De technische kant staat in de <b>handleiding</b> van de suite.</span>
+    <span class="tr"><b>Zo vind je je weg in de handleiding:</b> elk gekleurd woord is een link naar de uitleg; om terug te gaan naar waar je was, gebruik je de pijl <b>←</b> van je browser (of <b>Alt + ←</b>). Rechtsboven, naast de talen, kies je de tekstgrootte (<b>A A A</b>) en het kleurthema (de vier cirkels: Dark, Classic Gray, Clear en High Contrast).</span>
   </div>
-  <p><!-- 2026-11-21: las notas de cambios pasaron a novedades.html --><span class="tr">De wijzigingen van elke versie — wat nieuw is en wat verbeterd werd — staan apart, op de pagina <a href="novedades.html">Wat is er nieuw</a>.</span></p>
+  <p style="font-size:var(--fs-sm);color:var(--textm)">
+    
+    <span class="tr">De apps openen in de browser — overal met een internetverbinding, op computer, tablet of telefoon — en verbinden zich vanzelf met elkaar. Het technische deel staat in de <b>Handleiding</b> van de suite.</span>
+  </p>
 <!-- 2026-11-20 (Mario: «es difícil de encontrar print»): BUSCADOR + ÍNDICE de la guía. Se arma solo desde los h3 y
      las secciones que ya existen, así que sale traducido en cada idioma sin segmentos nuevos; las pocas palabras de la
      interfaz van en el diccionario T (es · en · fr · nl · de). Busca en todo el texto de la sección —en la página
@@ -162,7 +179,7 @@ document.addEventListener('DOMContentLoaded',function(){
     <div class="spec">
       <h3 id="pp-pantalla"><span class="tr">1 · Open de Score en bekijk het scherm</span></h3>
       <p><span class="tr">Open de Score. Er verschijnt een lege partituur met twee notenbalken: de bovenste in de solsleutel, de onderste in de fasleutel. Je hoeft niets anders te openen: de Score vindt zelf zijn klank.</span></p>
-      <figure style="margin:10px 0 12px"><img src="../../suite/ug-pp-pantalla.png" alt="La pantalla entera del Score, recién abierto, con seis números" width="1400" height="860" loading="lazy" style="display:block;width:100%;height:auto;max-width:1000px;border:1px solid var(--border);border-radius:var(--rad)">
+      <figure class="ug-wide" style="margin:10px 0 12px"><img src="../../suite/ug-pp-pantalla.png" alt="La pantalla entera del Score, recién abierto, con seis números" width="1400" height="860" loading="lazy" style="display:block;width:100%;height:auto;max-width:1000px;border:1px solid var(--border);border-radius:var(--rad)">
       <figcaption style="font-family:var(--ff-mono);font-size:.82rem;letter-spacing:.5px;color:var(--teal);margin-top:4px"><span class="tr">① de bovenste balk, met de knoppen · ② de partituur · ③ 🎹 KEYBOARD opent en sluit het klavier · ④ het klavier, in WRITE · ⑤ het transport: ⏮ ▶ ⏸ ⏹ · ⑥ 💾 SAVE.</span></figcaption></figure>
       <p><span class="tr">Het klavier ④ staat al open en zegt <b>WRITE</b>: dat betekent dat wat je speelt, geschreven wordt. Zie je het niet, klik dan op <b>🎹 KEYBOARD</b> ③.</span></p>
     </div>
@@ -201,6 +218,30 @@ document.addEventListener('DOMContentLoaded',function(){
 </section>
 
 <section>
+<!-- 2026-12-05 (Mario): en toda la guía, cada imagen va chica a la izquierda con el texto al lado (tarjeta horizontal) y un clic la abre a su tamaño original. La pantalla entera de Primeros pasos queda a todo el ancho (ug-wide). -->
+<style>
+main .spec>figure:has(img):not(.ug-wide){float:left;clear:left;width:200px;margin:6px 22px 10px 0!important}
+main .spec:has(>figure img)>:not(figure):not(h3){overflow:hidden}
+main .spec:has(>figure img)>h3{clear:both}
+main .spec::after{content:"";display:block;clear:both}
+main .spec figure:not(.ug-wide) img{width:auto!important;max-width:100%!important;max-height:220px!important;cursor:zoom-in}
+main .spec div>figure:not(.ug-wide){max-width:200px}
+main .spec figure:not(.ug-wide) figcaption{font-size:.74rem!important}
+main .spec figure.ug-wide img{cursor:zoom-in}
+@media(max-width:700px){main .spec>figure:has(img):not(.ug-wide){float:none;width:auto}}
+#ugZoom{position:fixed;inset:0;z-index:200;display:none;overflow:auto;background:rgba(0,0,0,.72);cursor:zoom-out;padding:24px;text-align:center}
+#ugZoom.on{display:block}
+#ugZoom::before{content:"";display:inline-block;height:100%;vertical-align:middle}
+#ugZoom img{display:inline-block;max-width:none;max-height:none;width:auto;height:auto;vertical-align:middle;border-radius:var(--rad);box-shadow:0 10px 40px rgba(0,0,0,.5);background:var(--panel)}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var Z=document.createElement('div'); Z.id='ugZoom'; Z.innerHTML='<img alt="">'; document.body.appendChild(Z);
+  function off(){ Z.classList.remove('on'); }
+  Z.addEventListener('click',off); document.addEventListener('keydown',function(e){ if(e.key==='Escape') off(); });
+  document.addEventListener('click',function(e){ var im=e.target.closest('main .spec figure img'); if(!im) return; if(im.closest('a')) return; e.preventDefault(); Z.firstChild.src=im.currentSrc||im.src; Z.classList.add('on'); });
+});
+</script>
   <div class="app-eyebrow">⊞ Console</div>
   <h1 style="font-size:1.6em">
     
@@ -579,7 +620,6 @@ document.addEventListener('DOMContentLoaded',function(){
 
   </div>
 
-  <p class="lead" style="margin-top:14px"><span class="tr">De wijzigingen van elke versie — wat nieuw is en wat verbeterd werd — staan apart, op de pagina <a href="novedades.html">Wat is er nieuw</a>.</span></p>
 
   <p class="lead" style="margin-top:14px">
     
