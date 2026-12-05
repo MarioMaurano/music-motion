@@ -233,6 +233,6 @@
 // En _RELEASE\sitio\ y publicado, el enlace canonico suite/index.html ya resuelve solo.
 if(location.protocol==='file:'&&/\/portal\//i.test(location.pathname)){document.querySelectorAll('a[data-local]').forEach(function(a){a.href=a.getAttribute('data-local');});}
 </script>
-<script>/* armar-idiomas: site.js pone lang=es|en; aqui manda el idioma de la pagina */document.documentElement.setAttribute('lang','fr');</script>
+<script>/* armar-idiomas: site.js pone lang=es|en; aqui manda el idioma de la pagina */document.documentElement.setAttribute('lang','fr');document.documentElement.setAttribute('data-lang','fr');</script>
 </body>
 </html>

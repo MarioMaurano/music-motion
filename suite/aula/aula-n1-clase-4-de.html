@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Der Violinschlüssel · Im Unterricht · Music Motion</title>
+<style>
+  :root {
+    --navy:#0e2934; --amber:#f0b03c; --gray:#454545; --lightgray:#9a9a9a;
+    --hilite:#d6e9f5; --paper:#ffffff; --bg:#eef1f3;
+    box-sizing:border-box;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--bg); font-family:Calibri, Arial, sans-serif;
+    color:#1a1a1a; -webkit-font-smoothing:antialiased;
+  }
+  .page {
+    max-width:900px; margin:24px auto; background:var(--paper);
+    padding:0; box-shadow:0 2px 18px rgba(0,0,0,0.12); border-radius:4px; overflow:hidden;
+  }
+  header.doc-header {
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 40px; border-bottom:3px solid var(--amber);
+  }
+  .logo { font-family:Georgia, serif; font-weight:bold; font-size:18px; color:var(--navy); }
+  .logo .delta { color:var(--amber); }
+  .logo .brand { font-family:Calibri, Arial, sans-serif; letter-spacing:1.5px; font-size:13px; margin-left:6px;}
+  .doc-title { font-style:italic; color:var(--gray); font-size:14px; }
+  main { padding:8px 40px 40px; }
+  h1.title { text-align:center; font-family:Georgia, serif; color:var(--navy); font-size:34px; margin:30px 0 6px; }
+  h2.exercise { font-family:Georgia, serif; font-style:italic; font-weight:bold; color:var(--navy); font-size:22px; margin:26px 0 10px; }
+  p.rights { font-size:13px; line-height:1.5; color:var(--gray); margin:-4px 0 18px; }
+  h2.section { text-align:center; font-family:Georgia, serif; color:var(--navy); font-size:24px; margin:40px 0 18px; }
+  p { font-size:15px; line-height:1.5; margin:10px 0; }
+  .tip b { color:#000; }
+  a.link { color:#2a6db5; word-break:break-all; }
+  img.shot { display:block; width:100%; border-radius:6px; margin:14px 0 18px; box-shadow:0 1px 8px rgba(0,0,0,.25); break-inside:avoid; }
+  ol, ul { font-size:15px; line-height:1.5; }
+  ol.alpha { list-style-type:lower-alpha; }
+  .caption { text-align:center; font-style:italic; color:var(--gray); font-size:13px; margin:8px 0 26px; }
+  table.extable { border-collapse:collapse; width:100%; margin-top:10px; table-layout:fixed; }
+  table.extable thead th {
+    background:var(--navy); color:#fff; font-size:14px; padding:8px 4px; border:1px solid var(--navy);
+  }
+  table.extable td { border:1px solid #999; vertical-align:top; padding:4px 2px; }
+  table.extable td.mcol {
+    text-align:center; vertical-align:middle; font-weight:bold; color:var(--navy);
+    font-size:16px; border:2px solid var(--navy); width:9%;
+  }
+  table.extable td.sub { text-align:center; width: 11.375%; border-top:2px solid var(--navy); border-bottom:2px solid var(--navy); border-left:none; border-right:none;}
+  table.extable td.subcell-end { border-right:2px solid var(--navy) !important; }
+  table.extable tr.grouprow td:nth-child(2) { border-left:2px solid var(--navy); }
+  table.extable tr.grouprow td:nth-child(6) { border-left:2px solid var(--navy); }
+  .ln { font-weight:bold; line-height:1.3; min-height:1em; }
+  .ln.hilite { background:var(--hilite); }
+  tr.grouprow { break-inside: avoid; page-break-inside: avoid; }
+  .congrats {
+    text-align:center; font-family:Georgia,serif; font-style:italic; font-weight:bold;
+    color:var(--navy); font-size:18px; border-top:2px solid var(--amber); padding-top:16px; margin-top:30px;
+  }
+  footer.doc-footer {
+    display:flex; justify-content:space-between; padding:14px 40px; border-top:1px solid #ccc;
+    font-size:13px; color:var(--lightgray);
+  }
+
+  /* ── Bloques de apoyo para el usuario no musico (2026-09-25) ── */
+  .intro { border:1px solid #cfdae1; background:#f8fbfd; border-radius:4px;
+    padding:14px 18px; margin:16px 0 22px; }
+  .intro p { margin:6px 0; font-size:15px; }
+  .leerbox { border:1px solid var(--navy); border-left:5px solid var(--amber);
+    background:#f8fbfd; border-radius:4px; padding:14px 18px; margin:18px 0 6px; }
+  .leerbox h3 { font-family:Georgia, serif; color:var(--navy); font-size:17px; margin:0 0 8px; }
+  .leerbox dl { display:grid; grid-template-columns:auto 1fr; gap:4px 14px; margin:0;
+    font-size:14.5px; line-height:1.45; }
+  .leerbox dt { font-weight:bold; color:var(--navy); white-space:nowrap; }
+  .leerbox dd { margin:0; }
+  .leerbox .ej { margin:12px 0 0; padding-top:10px; border-top:1px dashed #b9cdd8; font-size:14.5px; }
+  .check { background:#f1f7ef; border-left:5px solid #4d8b3f; border-radius:4px;
+    padding:10px 14px; margin:12px 0; font-size:14.5px; }
+  .check b { color:#2f5c26; }
+  .ojo { background:#fdf5e8; border-left:5px solid var(--amber); border-radius:4px;
+    padding:10px 14px; margin:12px 0; font-size:14.5px; }
+  .siguiente { text-align:center; font-size:14.5px; color:var(--gray); margin:6px 0 0; }
+  .teclas{display:flex;justify-content:center;gap:8px;margin:14px 0 6px;flex-wrap:wrap}
+  .tecla{width:62px;border:1px solid var(--navy);border-bottom-width:4px;border-radius:6px;text-align:center;padding:8px 0 6px;background:#fff6df;break-inside:avoid}
+  .tecla .k{font-family:Consolas,monospace;font-weight:bold;font-size:22px;color:var(--navy)}
+  .tecla .nt{font-family:Georgia,serif;font-size:16px;color:#24485a;margin-top:2px}
+  .teclas.mini .tecla{width:48px;padding:5px 0 4px}
+  .teclas.mini .tecla .k{font-size:17px} .teclas.mini .tecla .nt{font-size:13px}
+  /* 2026-10-14 · el teclado de tres filas, como en el Coach (QWERTY · AZERTY · QWERTZ) */
+  .kbd3{border:1px solid #c9d6de;border-radius:8px;padding:10px 12px 4px;margin:12px 0 8px;break-inside:avoid}
+  .kbd3 .lay{display:flex;gap:6px;justify-content:center;margin-bottom:4px}
+  .kbd3 .lay button{font:bold 12px Consolas,monospace;padding:4px 9px;border:1px solid var(--navy);border-radius:5px;background:#fff;color:var(--navy);cursor:pointer}
+  .kbd3 .lay button[aria-pressed="true"]{background:var(--navy);color:#fff}
+  .kbd3 .kname{display:block;text-align:center;font-size:13px;color:#3f4954;margin-top:6px}
+  .kbd3 .teclas{margin:4px 0 4px}
+  @media print{.kbd3 .lay button:not([aria-pressed="true"]){display:none}}
+  h2.section{break-after:avoid}
+  .pulsobox{border:1px solid var(--navy);border-left:5px solid var(--amber);background:#f8fbfd;border-radius:4px;padding:14px 18px;margin:18px 0}
+  .pulsobox h3{font-family:Georgia,serif;color:var(--navy);font-size:18px;margin:0 0 8px}
+  .pulsobox ol{margin:6px 0 0 0}
+  img.shot2{display:block;width:100%;border-radius:6px;margin:10px 0 6px;box-shadow:0 1px 8px rgba(0,0,0,.25)}
+  @media print { .intro, .leerbox, .check, .ojo { break-inside:avoid; } }
+  @media print {
+    body { background:#fff; }
+    .page { box-shadow:none; margin:0; max-width:100%; }
+    header.doc-header { position:running(pageHeader); }
+    footer.doc-footer { position:running(pageFooter); }
+    @page { margin:70px 50px 60px; }
+  }
+
+  /* teléfono (2026-09-30): nombres largos de archivo, la tabla y el pie caben en la pantalla; no toca la impresión */
+  @media screen and (max-width:640px){
+    code, kbd, .btn { overflow-wrap:anywhere; word-break:break-word; white-space:normal; }
+    table { max-width:100%; }
+    table.mov td:first-child { white-space:normal; }
+    footer.doc-footer { flex-direction:column; gap:4px; padding:14px 16px; text-align:left; }
+  }
+
+  /* ── Para el aula (2026-10-07) ── */
+  .pasos{counter-reset:paso;list-style:none;padding:0;margin:10px 0}
+  .pasos>li{counter-increment:paso;position:relative;padding:10px 14px 10px 54px;margin:10px 0;border:1px solid #cfdae1;border-radius:4px;background:#fff;break-inside:avoid}
+  .pasos>li::before{content:counter(paso);position:absolute;left:12px;top:10px;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:bold;display:grid;place-items:center;font-size:15px}
+  .pasos .min{float:right;color:var(--gray);font-size:13px;font-style:italic}
+  .pasos h3{margin:0 0 4px;font-family:Georgia,serif;color:var(--navy);font-size:17px}
+  .pasos p{margin:4px 0;font-size:14.5px}
+  .dice{font-style:italic;color:#24485a}
+  kbd{font-family:Consolas,monospace;background:#eef1f3;border:1px solid #b9cdd8;border-bottom-width:2px;border-radius:3px;padding:0 5px;font-size:13.5px;font-weight:bold;color:var(--navy)}
+  .tarjeta{border:2px dashed var(--navy);border-radius:8px;padding:18px 22px;margin:34px 0 10px;background:#fffdf6;break-inside:avoid;page-break-before:always}
+  .tarjeta .tij{font-size:13px;color:var(--gray);text-align:center;margin:-8px 0 10px;letter-spacing:1px}
+  .tarjeta h2{font-family:Georgia,serif;color:var(--navy);font-size:21px;margin:0 0 4px}
+  .tarjeta .sub{color:var(--gray);font-size:13.5px;margin:0 0 12px}
+  .tarjeta ol{font-size:15px}
+  .tarjeta .priv{font-size:13px;color:var(--gray);border-top:1px solid #e3d9b8;padding-top:8px;margin-top:12px}
+  @media print{body{background:#fff}.page{box-shadow:none;margin:0;max-width:none}}
+  /* Nivel 1 · Clase 2 (2026-10-15): el dibujo del sonido */
+  .dibujo{border:1px solid #c9d6de;border-radius:8px;padding:12px 14px 6px;margin:12px 0 8px;background:#fff;break-inside:avoid}
+  @media print{.pulsobox{break-inside:avoid}}
+  .dibujo svg{display:block;width:100%;height:auto}
+  .dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media screen and (max-width:640px){.dos{grid-template-columns:1fr}}
+  /* Nivel 1 · Clase 3 y 4 (2026-10-18) */
+  .sabias{background:#f4f1fb;border-left:5px solid #7b5ea7;border-radius:4px;padding:10px 14px;margin:12px 0;font-size:14.5px;break-inside:avoid}
+  .sabias b{color:#4b3575}
+  .partitura{border:1px solid #c9d6de;border-radius:8px;padding:10px 12px 4px;margin:12px 0 8px;background:#fff;break-inside:avoid;overflow-x:auto}
+  .partitura svg{display:block;width:100%;height:auto;margin:0 auto}
+  .partitura .pie{font-size:13px;color:#3f4954;text-align:center;margin:2px 0 6px}
+  .pantalla{font-size:13.5px;color:#3f4954;margin:4px 0 0;font-style:italic}
+</style>
+
+<!-- 2026-10-08 · icono de inicio: grupo web (ver _Brand/iconos-de-inicio.md) -->
+
+
+
+<meta name="theme-color" content="#07070e">
+<meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>.mm-nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px max(14px,env(safe-area-inset-right,0px)) 8px max(14px,env(safe-area-inset-left,0px));background:#0e2934;font:600 14px/1.2 Lato,Calibri,Arial,sans-serif}.mm-nav a{color:#fff;text-decoration:none;padding:6px 10px;border-radius:6px;border:1px solid #33586a;white-space:nowrap}.mm-nav a:hover,.mm-nav a:focus-visible{background:#f0b03c;color:#0e2934;border-color:#f0b03c;outline:none}.mm-nav span{display:flex;gap:8px}.mm-nav a.off{visibility:hidden}@media print{.mm-nav{display:none}}</style></head>
+<body><nav class="mm-nav" aria-label="Programm"><a href="../../de/suite/ejercicios/index.html#nivel-1">&#9776; Programm</a><span><a href="aula-n1-clase-3-de.html">&larr; Zurück</a><a href="aula-n1-clase-5-de.html">Weiter &rarr;</a></span></nav><script>/* 2026-11-10 (Mario): si la clase se abrió desde Conocer (?invitado=), «☰ Programa» vuelve a Conocer y no a la lista pública del sitio. Dura lo que dura la pestaña. */(function(){try{var q=/[?&]invitado=mmk7q4/.test(location.search);if(q)sessionStorage.setItem('mmDesdeConocer','1');if(!q&&sessionStorage.getItem('mmDesdeConocer')!=='1')return;var a=document.querySelector('.mm-nav > a');if(!a)return;var l=(document.documentElement.lang||'es').slice(0,2),T={es:'Conocer',en:'Discover',fr:'Découvrir',nl:'Kennismaken',de:'Kennenlernen'};if(!T[l])l='es';a.href=(/^\/website\//.test(location.pathname)?'/portal/conocer.html':'/conocer.html')+'#'+l;a.innerHTML='&#9776; '+T[l];}catch(e){}})();</script>
+<div class="page">
+  <header class="doc-header">
+    <div class="logo">m<span class="delta">&Delta;</span>m<span class="brand">MUSIC MOTION</span></div>
+    <div class="doc-title">Im Unterricht &mdash; Der Violinschlüssel</div>
+  </header>
+  <main>
+    <h1 class="title">Der Violinschlüssel</h1>
+    <h2 class="exercise">Stufe 1 · Stunde 4 · die Namen der Noten</h2>
+    <p class="rights">Leitfaden für Lehrkräfte. &copy; 2026 Music Motion.</p>
+    <div class="intro"><p><b>Für:</b> Kinder von 8 bis 12 Jahren, die ganze Klasse. <b>Dauer:</b> 50 Minuten.</p>
+<p><b>Hauptziel:</b> Am Ende der Stunde liest jedes Paar die Notennamen einer kurzen Melodie im Violinschlüssel an der Tafel laut vor, indem es vom G aus zählt, und spielt sie auf dem Keyboard; die Klasse bestätigt mit einem Daumen nach oben, ob die geschriebene Melodie dem Gehörten entsprach.</p>
+<p><b>Nebenziele:</b> (1) den Violinschlüssel zeichnen und auf die 2. Linie zeigen, wo das G wohnt; (2) die Nachbarn des G benennen: A eine Stufe höher und F eine Stufe tiefer.</p>
+<p><b>Was Sie brauchen:</b> einen Computer mit Lautsprechern und Internet, die Tafel und, wenn vorhanden, einen Beamer. Das Blatt mit fünf Linien aus Stunde 3. Es hilft, wenn die Stunden 1 bis 3 schon gemacht wurden. <b>Keine Musikkenntnisse nötig:</b> Das Keyboard macht die Arbeit; Sie leiten an.</p>
+<p><b>Ist ein Knopf nicht klar?</b> Die <a class="link" href="https://musicmotionsuite.com/de/suite/UserGuide.html" target="_blank" rel="noopener">Bedienungsanleitung</a> erklärt jeden mit Bildern. Oben gibt es ein Suchfeld: Tippen Sie zum Beispiel „pulse“, „drucken“ oder „wav“ ein.</p>
+<p><b>Vor der Stunde (10 Minuten, zu Hause): Üben Sie am Keyboard und mit der Geschichte.</b> Im Unterricht muss Ihre Aufmerksamkeit bei den Kindern sein, nicht bei den Tasten. Wiederholen Sie diese Schritte, bis Sie sie ohne Blick in den Leitfaden können:</p>
+<ul style="margin:4px 0 6px"><li>Öffnen Sie <a class="link" href="https://musicmotionsuite.com/de/suite/seikilos-ninos.html" target="_blank" rel="noopener">die Kinderfassung des Seikilos-Lieds</a>. Drücken Sie <b>Start</b> und gehen Sie mit <b>Next</b> durch die ersten drei Seiten: das älteste Lied, die Stadt Tralleis und das in Stein gemeißelte Lied. Gehen Sie dann weiter zur Seite <b>Listen to it!</b> und drücken Sie <b>Listen</b>.</li><li>Nur für Sie: Öffnen Sie <a class="link" href="https://musicmotionsuite.com/apps/mm-score-page.html?demo&amp;file=../suite/demos/seikilos-de.mmf&amp;page" target="_blank" rel="noopener">das Seikilos-Lied im Score</a> und hören Sie es an, während Sie den Noten mit dem Text darunter folgen. Sie müssen es im Unterricht nicht zeigen: Die Melodie steht im 6/8-Takt und reicht vom tiefen D bis zum hohen D, mehr, als die Kinder in Stufe 1 lesen. Achten Sie darauf, dass sie mit G beginnt, auf der 2. Linie: Damit schließen Sie die Stunde ab.</li><li>Lassen Sie, bevor die Kinder kommen, zwei Tabs auf dem Computer offen: die Kinderfassung (für die Geschichte) und das Seikilos-Lied im Score (für die Herausforderung). So können Sie ohne Suchen von einem zum anderen wechseln. In der Leiste über der Partitur schaltet <b>⛶ FULL</b> zum Projizieren auf Vollbild (Esc zum Verlassen), und <b>−</b> / <b>+</b> machen die Seite kleiner oder größer, bis das ganze Stück hineinpasst. Ohne Beamer drucken Sie die Partitur mit der Taste <b>PRINT</b> des Score aus.</li><li><b>Der Tempo-Drehknopf (neu):</b> In derselben Leiste öffnet <b>♩ PULSE</b> ein kleines Feld mit einem Drehknopf. Ziehen Sie ihn nach oben, und die Musik wird schneller; nach unten, langsamer. Die Tempobezeichnung auf der Seite ändert sich mit: die Zahl und das Wort (Lento, Adagio, Andante, Allegro …). Ein Doppelklick bringt ihn zum notierten Tempo zurück. Probieren Sie es vor der Stunde mit dem Seikilos-Lied aus; Sie brauchen ihn in jeder Stunde mit einer Partitur.</li><li>Zeichnen Sie den Violinschlüssel auf ein Blatt Papier und beginnen Sie mit der Spirale um die 2. Linie. Wiederholen Sie es, bis er Ihnen ohne Nachdenken gelingt.</li><li>Öffnen Sie <a class="link" href="https://musicmotionsuite.com/apps/mmk-demo.html" target="_blank" rel="noopener">das Cosmic Keyboard®</a>. Spielen Sie <kbd>B</kbd>: Das ist das G der unteren Reihe. Dann seine Nachbarn: <kbd>N</kbd> (A) und <kbd>V</kbd> (F).</li><li>Spielen Sie langsam die kurze Melodie aus diesem Leitfaden: <kbd>W</kbd> <kbd>C</kbd> <kbd>B</kbd> <kbd>C</kbd> <kbd>X</kbd> <kbd>V</kbd> <kbd>C</kbd> <kbd>W</kbd>.</li></ul></div>
+
+    <h2 class="section">Bevor wir anfangen: der Schlüssel zum Haus</h2>
+<div class="pulsobox">
+<h3>Das Lied im Stein</h3>
+<p>Vor fast zweitausend Jahren ließ in Tralleis, einer griechischen Stadt in der heutigen Türkei, ein Mann namens <b>Seikilos</b> ein Lied in eine kleine Marmorsäule meißeln. Über jede Silbe setzte er <b>einen Buchstaben, der angibt, welcher Ton zu singen ist</b>. Es ist das älteste vollständige Lied, das wir kennen, und man kann es noch heute singen, weil die Töne Namen hatten und aufgeschrieben wurden.</p>
+<p>Der Stein ist wie ein Buch in einer Bibliothek: Fast zweitausend Jahre lang war das Lied da, für alle sichtbar, und doch stumm für alle, die diese Buchstaben nicht lesen konnten. Es erklang wieder, als jemand sie lesen konnte. Genau das beginnt die Klasse heute zu lernen: Musik zu lesen, damit ihr keine Bibliothek der Klänge verschlossen bleibt.</p>
+<p>Das Lied wurde mit den <b>Naturtönen</b> der Griechen gesungen, denselben, die das Cosmic Keyboard spielt. In dieser Stunde müssen Sie das nicht erklären: Sie erzählen den Kindern einfach die Geschichte, und sie hören das Lied.</p>
+<p>Der Rest der Geschichte (die Eisenbahn, die Säule als Blumentopf, der Brand und die Reise nach Kopenhagen) wird in Stufe 2 erzählt.</p>
+</div>
+<div class="pulsobox">
+<h3>Der Violinschlüssel</h3>
+<p>Am Anfang des Notensystems steht ein <b>Schlüssel</b>. Am häufigsten wird der <b>Violinschlüssel</b> verwendet, auch G-Schlüssel genannt: Seine Spirale legt sich um die <b>2. Linie</b> und gibt dieser Linie den Namen <b>G</b>. Er ist aus einem Buchstaben <b>G</b> entstanden, genau wie das C der Mönche; im Lauf der Jahrhunderte wurde er zu einer Spirale. Wie der Schlüssel zu einem Haus: Von diesem G aus wissen wir, wie alle anderen Noten heißen: eine Stufe höher ist A, eine Stufe tiefer ist F.</p>
+<div class="partitura"><svg viewBox="0 0 544.2 132.0" role="img" aria-label="Die Treppe von C bis C im Violinschlüssel" style="max-width:871px"><rect x="6.00" y="45.35" width="534.20" height="1.30" fill="#0e2934"/><rect x="6.00" y="55.35" width="534.20" height="1.30" fill="#0e2934"/><rect x="6.00" y="65.35" width="534.20" height="1.30" fill="#0e2934"/><rect x="6.00" y="75.35" width="534.20" height="1.30" fill="#0e2934"/><rect x="6.00" y="85.35" width="534.20" height="1.30" fill="#0e2934"/><path fill="#0e2934" transform="translate(10.00,76.00) scale(0.0400,-0.0400)" d="M376 415C374 427 376 428 382 434C490 535 572 662 572 815C572 902 548 988 507 1048C492 1070 466 1098 455 1098C441 1098 410 1072 390 1050C316 968 292 843 292 739C292 681 299 616 306 575C308 563 309 561 297 551C153 432 0 289 0 87C0 -87 119 -252 364 -252C387 -252 413 -250 433 -246C444 -244 446 -243 448 -255C460 -322 475 -409 475 -456C475 -604 375 -622 316 -622C262 -622 236 -606 236 -593C236 -586 245 -583 268 -576C299 -567 335 -540 335 -482C335 -427 300 -380 239 -380C172 -380 132 -433 132 -495C132 -560 171 -658 322 -658C389 -658 519 -628 519 -458C519 -401 501 -306 490 -244C488 -232 489 -233 503 -227C604 -187 671 -102 671 11C671 139 577 252 430 252C404 252 404 252 401 270ZM470 943C503 943 530 916 530 861C530 750 435 660 356 591C349 585 345 586 343 599C339 625 337 659 337 691C337 847 409 943 470 943ZM361 262C364 243 364 244 346 238C258 208 201 129 201 44C201 -46 248 -110 316 -133C324 -136 336 -139 343 -139C351 -139 355 -134 355 -128C355 -121 347 -118 340 -115C298 -97 268 -54 268 -8C268 49 307 92 368 109C384 113 386 112 388 101L438 -197C440 -208 439 -208 424 -211C408 -214 388 -216 368 -216C193 -216 80 -119 80 20C80 79 90 158 173 252C233 319 279 356 326 394C336 402 338 401 340 390ZM430 103C428 115 429 118 441 117C522 110 589 42 589 -46C589 -109 551 -160 495 -188C483 -194 481 -194 479 -182Z"/><rect x="50.44" y="95.20" width="20.00" height="1.60" fill="#0e2934"/><path fill="#0e2934" transform="translate(52.00,96.00) scale(0.0400,-0.0400)" d="M216 125C83 125 0 70 0 2C0 -65 57 -125 206 -125C370 -125 422 -68 422 2C422 73 309 125 216 125ZM111 63C122 98 159 103 190 103C259 103 314 29 314 -31C314 -62 301 -90 268 -98C258 -101 247 -102 237 -102C201 -102 164 -78 143 -50C123 -27 108 7 108 39C108 47 109 55 111 63Z"/><text x="58.00" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">C</text><text x="58.00" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">W</text><path fill="#0e2934" transform="translate(112.90,91.00) scale(0.0400,-0.0400)" d="M216 125C83 125 0 70 0 2C0 -65 57 -125 206 -125C370 -125 422 -68 422 2C422 73 309 125 216 125ZM111 63C122 98 159 103 190 103C259 103 314 29 314 -31C314 -62 301 -90 268 -98C258 -101 247 -102 237 -102C201 -102 164 -78 143 -50C123 -27 108 7 108 39C108 47 109 55 111 63Z"/><text x="118.90" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">D</text><text x="118.90" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">X</text><path fill="#0e2934" transform="translate(173.80,86.00) scale(0.0400,-0.0400)" d="M216 125C83 125 0 70 0 2C0 -65 57 -125 206 -125C370 -125 422 -68 422 2C422 73 309 125 216 125ZM111 63C122 98 159 103 190 103C259 103 314 29 314 -31C314 -62 301 -90 268 -98C258 -101 247 -102 237 -102C201 -102 164 -78 143 -50C123 -27 108 7 108 39C108 47 109 55 111 63Z"/><text x="179.80" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">E</text><text x="179.80" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">C</text><path fill="#0e2934" transform="translate(234.70,81.00) scale(0.0400,-0.0400)" d="M216 125C83 125 0 70 0 2C0 -65 57 -125 206 -125C370 -125 422 -68 422 2C422 73 309 125 216 125ZM111 63C122 98 159 103 190 103C259 103 314 29 314 -31C314 -62 301 -90 268 -98C258 -101 247 -102 237 -102C201 -102 164 -78 143 -50C123 -27 108 7 108 39C108 47 109 55 111 63Z"/><text x="240.70" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">F</text><text x="240.70" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">V</text><path fill="#0e2934" transform="translate(295.60,76.00) scale(0.0400,-0.0400)" d="M216 125C83 125 0 70 0 2C0 -65 57 -125 206 -125C370 -125 422 -68 422 2C422 73 309 125 216 125ZM111 63C122 98 159 103 190 103C259 103 314 29 314 -31C314 -62 301 -90 268 -98C258 -101 247 -102 237 -102C201 -102 164 -78 143 -50C123 -27 108 7 108 39C108 47 109 55 111 63Z"/><text x="301.60" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">G</text><text x="301.60" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">B</text><path fill="#0e2934" transform="translate(356.50,71.00) scale(0.0400,-0.0400)" d="M216 125C83 125 0 70 0 2C0 -65 57 -125 206 -125C370 -125 422 -68 422 2C422 73 309 125 216 125ZM111 63C122 98 159 103 190 103C259 103 314 29 314 -31C314 -62 301 -90 268 -98C258 -101 247 -102 237 -102C201 -102 164 -78 143 -50C123 -27 108 7 108 39C108 47 109 55 111 63Z"/><text x="362.50" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">A</text><text x="362.50" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">N</text><path fill="#0e2934" transform="translate(417.40,66.00) scale(0.0400,-0.0400)" d="M216 125C83 125 0 70 0 2C0 -65 57 -125 206 -125C370 -125 422 -68 422 2C422 73 309 125 216 125ZM111 63C122 98 159 103 190 103C259 103 314 29 314 -31C314 -62 301 -90 268 -98C258 -101 247 -102 237 -102C201 -102 164 -78 143 -50C123 -27 108 7 108 39C108 47 109 55 111 63Z"/><text x="423.40" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">H</text><text x="423.40" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">,</text><path fill="#0e2934" transform="translate(478.30,61.00) scale(0.0400,-0.0400)" d="M216 125C83 125 0 70 0 2C0 -65 57 -125 206 -125C370 -125 422 -68 422 2C422 73 309 125 216 125ZM111 63C122 98 159 103 190 103C259 103 314 29 314 -31C314 -62 301 -90 268 -98C258 -101 247 -102 237 -102C201 -102 164 -78 143 -50C123 -27 108 7 108 39C108 47 109 55 111 63Z"/><text x="484.30" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">C</text><text x="484.30" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">Q</text></svg><p class="pie">Die Treppe im Violinschlüssel, mit ihren Notennamen und ihren Tasten. Das erste C braucht eine eigene kleine Linie: eine Hilfslinie unter dem Notensystem.</p></div>
+<div class="sabias"><b>Der Tempo-Drehknopf:</b> Über der Partitur steht links ein Wort und eine Zahl, zum Beispiel „Adagio ♩ = 72“. Das Wort gibt den Charakter an (Adagio ist ruhig, Allegro fröhlich und schnell), und die Zahl sagt, wie viele Schläge es pro Minute gibt. Die Wörter sind italienisch, und Musiker auf der ganzen Welt benutzen sie. Sie müssen sie nicht unterrichten: Wenn Sie den Drehknopf PULSE drehen, sehen die Kinder, wie sie sich ändern, und lernen sie von selbst, durch Zuhören.</div><div class="sabias"><b>Wussten Sie schon …?</b> Auf den Linien wohnen <b>E, G, H, D, F</b> (von unten nach oben) und in den Zwischenräumen <b>F, A, C, E</b>. Manche Lehrkräfte merken sie sich mit einem Satz, den die Klasse erfindet, ein Wort pro Linie (ein bekannter lautet „Eine Gans hat dicke Füße“); die Zwischenräume ergeben das englische Wort FACE.</div>
+</div>
+
+<h2 class="section">Die Stunde Schritt für Schritt</h2>
+    <p style="font-size:14.5px">Die Stunde folgt fünf Phasen: das Ziel, was sie schon wissen, das Neue, die Anwendung und die Überprüfung des Ziels. <b>Bei jeder Aktivität machen Sie es zuerst vor, und die Klasse folgt Ihnen.</b></p>
+    <ol class="pasos"><li><span class="min">5 Min.</span><h3>Das Ziel: das Lied im Stein</h3><p>Projizieren Sie <a class="link" href="https://musicmotionsuite.com/de/suite/seikilos-ninos.html" target="_blank" rel="noopener">die Kinderfassung des Seikilos-Lieds</a> und gehen Sie mit der Klasse durch die ersten drei Seiten. Erzählen Sie die Geschichte mit eigenen Worten oder lesen Sie den Text jeder Seite vor. Gehen Sie dann weiter zur Seite <b>Listen to it!</b> und drücken Sie <b>Listen</b>: Die Klasse hört zu und sieht, wie die Silben auf dem Stein beim Abspielen aufleuchten.</p><p class="dice">„Dieses Lied ist fast zweitausend Jahre alt, und wir können es noch hören, weil seine Töne aufgeschrieben wurden. Viele Jahrhunderte lang war es stumm, bis jemand es lesen konnte. Heute lernen wir, unsere eigenen zu lesen. Am Ende liest jedes Paar die Notennamen einer Melodie an der Tafel und spielt sie auf dem Keyboard.“</p><p>Schreiben Sie das Ziel an die Tafel: <b>Ich kann die Namen der Noten im Violinschlüssel lesen.</b></p></li><li><span class="min">5 Min.</span><h3>Was sie schon wissen: das Haus mit fünf Stockwerken</h3><p>Zeichnen Sie das Notensystem. Sie zählen die Linien von unten nach oben; beim zweiten Mal zählt die Klasse mit. Spielen Sie dann „Linie oder Zwischenraum?“ mit drei oder vier Noten und den Gesten aus Stunde 3: Arme verschränkt für eine Linie, Handflächen aneinander für einen Zwischenraum.</p><p class="dice">„Wir wissen, wo jede Note im Haus wohnt. Aber wie heißt sie?“</p></li><li><span class="min">17 Min.</span><h3>Neues: der Schlüssel zum Haus</h3><ol style="margin:4px 0 8px;padding-left:22px"><li><b>Der Schlüssel</b> (7 Min.). Zeichnen Sie den Violinschlüssel ohne Eile und beginnen Sie mit der Spirale um die 2. Linie. Dann zeichnen ihn alle groß in die Luft, mit dem ganzen Arm, während Sie ihn noch einmal an die Tafel zeichnen. Danach zeichnet jedes Kind ihn auf sein Blatt. Fahren Sie gemeinsam die 2. Linie nach: „Hier wohnt das G.“ Spielen Sie <kbd>B</kbd>: „Das ist G.“ Die Klasse singt es.</li><li><b>Die Nachbarn des G</b> (10 Min.). Vom G aus ist eine Stufe höher das A (<kbd>N</kbd>), eine Stufe tiefer das F (<kbd>V</kbd>). Zeigen Sie es zuerst selbst: Zeigen Sie auf das G, gehen Sie mit dem Finger eine Stufe nach oben und sagen Sie „A“, während Sie <kbd>N</kbd> spielen. Schreiben Sie dann die ganze Treppe von C bis C mit den Namen darunter, wie auf der Zeichnung unter „Bevor wir anfangen“. Die Klasse liest die Namen laut, während Sie jede Taste spielen; dann liest die eine Hälfte der Klasse, und die andere hört zu und prüft, ob es übereinstimmt, und sie tauschen.</li></ol><p class="pantalla">Mit einem interaktiven Whiteboard oder einem Beamer sieht die Klasse die Zeichnung auf dem Bildschirm; ohne Bildschirm übertragen Sie sie an die Tafel. Das erste C braucht eine eigene kleine Linie unter dem Haus: Das ist die, die in Stunde 3 versprochen wurde.</p></li><li><span class="min">18 Min.</span><h3>Anwendung: lesen und spielen</h3><p><b>Notendetektive</b> (8 Min.). Schreiben Sie vier einzelne Noten an die Tafel, zum Beispiel E, G, C, A. Lösen Sie die erste selbst laut: „Das G steht auf der 2. Linie. Diese Note steht auf der 1. Linie: eine Stufe tiefer, F; noch eine Stufe tiefer, E. Es ist E.“ Die Klasse löst die anderen drei, zuerst alle gemeinsam, dann zu zweit. Ein Kind, das sich meldet, spielt sie: Wenn der Name stimmt, passen die Note an der Tafel und der Ton auf dem Keyboard zusammen.</p><p><b>Die Melodie des Ziels</b> (10 Min.). Schreiben Sie die kurze Melodie unten ab, ohne Namen und ohne Tasten. Lesen Sie sie zuerst selbst und sagen Sie dabei die Namen; spielen Sie sie mit langsam eingestelltem Metronom.</p><div class="partitura"><svg viewBox="0 0 334.6 132.0" role="img" aria-label="Eine kurze Melodie zum Lesen" style="max-width:535px"><rect x="6.00" y="45.35" width="324.60" height="1.30" fill="#0e2934"/><rect x="6.00" y="55.35" width="324.60" height="1.30" fill="#0e2934"/><rect x="6.00" y="65.35" width="324.60" height="1.30" fill="#0e2934"/><rect x="6.00" y="75.35" width="324.60" height="1.30" fill="#0e2934"/><rect x="6.00" y="85.35" width="324.60" height="1.30" fill="#0e2934"/><path fill="#0e2934" transform="translate(10.00,76.00) scale(0.0400,-0.0400)" d="M376 415C374 427 376 428 382 434C490 535 572 662 572 815C572 902 548 988 507 1048C492 1070 466 1098 455 1098C441 1098 410 1072 390 1050C316 968 292 843 292 739C292 681 299 616 306 575C308 563 309 561 297 551C153 432 0 289 0 87C0 -87 119 -252 364 -252C387 -252 413 -250 433 -246C444 -244 446 -243 448 -255C460 -322 475 -409 475 -456C475 -604 375 -622 316 -622C262 -622 236 -606 236 -593C236 -586 245 -583 268 -576C299 -567 335 -540 335 -482C335 -427 300 -380 239 -380C172 -380 132 -433 132 -495C132 -560 171 -658 322 -658C389 -658 519 -628 519 -458C519 -401 501 -306 490 -244C488 -232 489 -233 503 -227C604 -187 671 -102 671 11C671 139 577 252 430 252C404 252 404 252 401 270ZM470 943C503 943 530 916 530 861C530 750 435 660 356 591C349 585 345 586 343 599C339 625 337 659 337 691C337 847 409 943 470 943ZM361 262C364 243 364 244 346 238C258 208 201 129 201 44C201 -46 248 -110 316 -133C324 -136 336 -139 343 -139C351 -139 355 -134 355 -128C355 -121 347 -118 340 -115C298 -97 268 -54 268 -8C268 49 307 92 368 109C384 113 386 112 388 101L438 -197C440 -208 439 -208 424 -211C408 -214 388 -216 368 -216C193 -216 80 -119 80 20C80 79 90 158 173 252C233 319 279 356 326 394C336 402 338 401 340 390ZM430 103C428 115 429 118 441 117C522 110 589 42 589 -46C589 -109 551 -160 495 -188C483 -194 481 -194 479 -182Z"/><rect x="48.00" y="95.20" width="20.00" height="1.60" fill="#0e2934"/><path fill="#0e2934" transform="translate(52.00,96.00) scale(0.0400,-0.0400)" d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z"/><text x="58.00" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">C</text><text x="58.00" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">W</text><path fill="#0e2934" transform="translate(82.45,86.00) scale(0.0400,-0.0400)" d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z"/><text x="88.45" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">E</text><text x="88.45" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">C</text><path fill="#0e2934" transform="translate(112.90,76.00) scale(0.0400,-0.0400)" d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z"/><text x="118.90" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">G</text><text x="118.90" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">B</text><path fill="#0e2934" transform="translate(143.35,86.00) scale(0.0400,-0.0400)" d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z"/><text x="149.35" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">E</text><text x="149.35" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">C</text><rect x="176.80" y="46.00" width="1.60" height="40.00" fill="#0e2934"/><path fill="#0e2934" transform="translate(188.80,91.00) scale(0.0400,-0.0400)" d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z"/><text x="194.80" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">D</text><text x="194.80" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">X</text><path fill="#0e2934" transform="translate(219.25,81.00) scale(0.0400,-0.0400)" d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z"/><text x="225.25" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">F</text><text x="225.25" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">V</text><path fill="#0e2934" transform="translate(249.70,86.00) scale(0.0400,-0.0400)" d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z"/><text x="255.70" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">E</text><text x="255.70" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">C</text><rect x="276.15" y="95.20" width="20.00" height="1.60" fill="#0e2934"/><path fill="#0e2934" transform="translate(280.15,96.00) scale(0.0400,-0.0400)" d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z"/><text x="286.15" y="118.00" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="14.5" fill="#24485a">C</text><text x="286.15" y="26.00" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="13.5" fill="#24485a">W</text><rect x="313.60" y="46.00" width="1.60" height="40.00" fill="#0e2934"/><rect x="318.60" y="46.00" width="5.00" height="40.00" fill="#0e2934"/><rect x="62.60" y="61.00" width="1.70" height="33.30" fill="#0e2934"/><rect x="93.05" y="51.00" width="1.70" height="33.30" fill="#0e2934"/><rect x="123.50" y="41.00" width="1.70" height="33.30" fill="#0e2934"/><rect x="153.95" y="51.00" width="1.70" height="33.30" fill="#0e2934"/><rect x="199.40" y="56.00" width="1.70" height="33.30" fill="#0e2934"/><rect x="229.85" y="46.00" width="1.70" height="33.30" fill="#0e2934"/><rect x="260.30" y="51.00" width="1.70" height="33.30" fill="#0e2934"/><rect x="290.75" y="61.00" width="1.70" height="33.30" fill="#0e2934"/></svg><p class="pie">Die Melodie des Ziels: acht Viertelnoten mit C, D, E, F und G. Die Namen und die Tasten lassen sich abdecken, damit die Klasse sie herausfindet.</p></div><ol style="margin:4px 0 8px;padding-left:22px"><li>Die ganze Klasse liest die Namen laut, Note für Note, während Sie darauf zeigen.</li><li>Ein Paar kommt an den Computer: Eines sagt jeden Namen, das andere spielt die Taste.</li><li>Die Klasse zeigt einen Daumen nach oben, wenn die geschriebene Melodie dem Gehörten entspricht. Wenn nicht, liest das Paar sie noch einmal langsam.</li><li>Die Paare wechseln sich ab und tauschen die Rollen. Während ein Paar spielt, singt der Rest der Klasse leise die Namen.</li></ol></li><li><span class="min">5 Min.</span><h3>Das Ziel überprüfen</h3><p>Gehen Sie zurück zum Satz an der Tafel. Schreiben Sie eine letzte Melodie aus vier Noten mit C, D, E, F und G; die Paare, die noch nicht dran waren, lesen und spielen sie, und die Klasse zeigt einen Daumen nach oben, wenn es übereinstimmt.</p><p>Schreiben Sie zum Schluss eine einzelne Note an die Tafel: die erste Note des Seikilos-Lieds, eine Viertelnote auf der 2. Linie. Die Klasse sagt ihren Namen, und ein Kind spielt sie (<kbd>B</kbd>).</p><p class="dice">„Es ist G, die Note unseres Schlüssels. Das älteste Lied der Welt beginnt mit G.“</p><p class="dice">„Woher wusstet ihr den Namen jeder Note? Von wo aus habt ihr gezählt?“</p><p>Hören Sie sich die Antworten an: die 2. Linie finden, vom G aus nach oben oder nach unten zählen.</p></li></ol>
+<div class="sabias"><b>Eine Herausforderung für schnelle Kinder:</b> Während sich die Paare am Computer abwechseln, kann, wer zuerst fertig ist, die Gs im Seikilos-Lied suchen. Projizieren Sie <a class="link" href="https://musicmotionsuite.com/apps/mm-score-page.html?demo&amp;file=../suite/demos/seikilos-de.mmf&amp;page" target="_blank" rel="noopener">das Seikilos-Lied im Score</a> (mit <b>−</b> passen alle 9 Takte hinein) und fragen Sie: „Wie viele Gs gibt es im oberen Notensystem?“ Sie müssen nur die Noten suchen, die auf der 2. Linie wohnen, auch wenn sie die Notenwerte noch nicht kennen. <b>Lösung: 8.</b> Das untere Notensystem, mit einem anderen Schlüssel, ist die Begleitung: Die lernen sie in Stufe 2 kennen. Und wenn noch eine Minute bleibt, öffnen Sie <b>♩ PULSE</b>, drehen Sie den Knopf und spielen Sie das Seikilos-Lied langsamer oder schneller: Die Klasse sieht, wie sich das Wort oben auf der Seite ändert, und sagt, ob es ihr ruhig oder fröhlich besser gefällt.</div>
+<div class="pulsobox"><h3>Mit der Melodiemaschine: lesen mit dem Schlüssel</h3>
+<p>Zum Abschluss der Stunde oder als Einstieg in die nächste. Öffnen Sie die <a class="link" href="https://musicmotionsuite.com/suite/tragamonedas.html?lang=de" target="_blank" rel="noopener">Melodiemaschine</a> und drücken Sie <b>SPIN</b>.</p>
+<ol style="margin:4px 0 6px;padding-left:22px">
+<li><b>Das G finden.</b> Der Violinschlüssel steht am Anfang des Takts. Die Klasse sucht in der Melodie die Noten auf der zweiten Linie: Das sind Gs.</li>
+<li><b>Die Namen lesen.</b> Drücken Sie <b>READ</b>: Eine Note leuchtet auf. Ein Kind sagt ihren Namen, indem es vom G aus zählt, und die Klasse singt sie.</li>
+<li><b>Überprüfen.</b> Drücken Sie <b>PLAY</b>: Die Klasse singt die Namen des ersten Takts mit, während er erklingt.</li></ol></div>
+<div class="ojo"><b>Wenn es ihnen schwerfällt:</b><ul style="margin:6px 0 0;padding-left:20px"><li><b>Sie finden die 2. Linie nicht:</b> Zählen Sie gemeinsam von unten, wie in Stunde 3, und fahren Sie sie auf dem Blatt farbig nach.</li><li><b>Sie können den Violinschlüssel nicht zeichnen:</b> Lassen Sie sie immer mit der Spirale auf der 2. Linie beginnen; der Rest der Form darf schief werden. Wichtig ist, wo er sich einrollt.</li><li><b>Sie kommen mit den Namen durcheinander:</b> Singen Sie „C, D, E, F, G“ beim Hinaufsteigen auf der geschriebenen Treppe und lassen Sie die Treppe mit ihren Namen in einer Ecke der Tafel stehen, damit die Kinder nachsehen können.</li><li><b>Sie lesen richtig, spielen aber eine andere Taste:</b> Lassen Sie sie in diesem Leitfaden unter „Die Tasten und ihre Töne“ nachsehen; G ist <kbd>B</kbd>, und von dort zählt man auf dem Keyboard genauso wie auf dem Papier.</li><li><b>Die Seikilos-Seite lädt nicht:</b> Sie braucht Internet. Wenn keines da ist, erzählen Sie die Geschichte aus „Bevor wir anfangen“ mit eigenen Worten.</li></ul></div>
+
+    <h2 class="section">Die Tasten und ihre Töne</h2>
+<div class="kbd3"><div class="lay"><button type="button" data-lay="QWERTY">QWERTY</button><button type="button" data-lay="AZERTY">AZERTY</button><button type="button" data-lay="QWERTZ">QWERTZ</button></div><span class="kname">Oben · hohe Töne</span><div class="teclas"><div class="tecla"><div class="k" data-r="top" data-j="0">Q</div><div class="nt" data-i="0"></div></div><div class="tecla"><div class="k" data-r="top" data-j="1">W</div><div class="nt" data-i="1"></div></div><div class="tecla"><div class="k" data-r="top" data-j="2">E</div><div class="nt" data-i="2"></div></div><div class="tecla"><div class="k" data-r="top" data-j="3">R</div><div class="nt" data-i="3"></div></div><div class="tecla"><div class="k" data-r="top" data-j="4">T</div><div class="nt" data-i="4"></div></div><div class="tecla"><div class="k" data-r="top" data-j="5">Y</div><div class="nt" data-i="5"></div></div><div class="tecla"><div class="k" data-r="top" data-j="6">U</div><div class="nt" data-i="6"></div></div></div><span class="kname">In der Mitte</span><div class="teclas"><div class="tecla"><div class="k" data-r="mid" data-j="0">A</div><div class="nt" data-i="0"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="1">S</div><div class="nt" data-i="1"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="2">D</div><div class="nt" data-i="2"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="3">F</div><div class="nt" data-i="3"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="4">G</div><div class="nt" data-i="4"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="5">H</div><div class="nt" data-i="5"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="6">J</div><div class="nt" data-i="6"></div></div></div><span class="kname">Unten · tiefe Töne</span><div class="teclas"><div class="tecla"><div class="k" data-r="low" data-j="0">Z</div><div class="nt" data-i="0"></div></div><div class="tecla"><div class="k" data-r="low" data-j="1">X</div><div class="nt" data-i="1"></div></div><div class="tecla"><div class="k" data-r="low" data-j="2">C</div><div class="nt" data-i="2"></div></div><div class="tecla"><div class="k" data-r="low" data-j="3">V</div><div class="nt" data-i="3"></div></div><div class="tecla"><div class="k" data-r="low" data-j="4">B</div><div class="nt" data-i="4"></div></div><div class="tecla"><div class="k" data-r="low" data-j="5">N</div><div class="nt" data-i="5"></div></div><div class="tecla"><div class="k" data-r="low" data-j="6">M</div><div class="nt" data-i="6"></div></div></div></div>
+<p class="caption">In dieser Stunde spielen Sie die untere Reihe: G ist <kbd>B</kbd>, A ist <kbd>N</kbd> und F ist <kbd>V</kbd>. Die Taste <kbd>Q</kbd> in der mittleren Reihe ist das nächste C.</p>
+<p class="caption"><b>Notennamen:</b> C = Do · D = Re · E = Mi · F = Fa · G = Sol · A = La · H = Si. Manche Materialien verwenden die Silben: Beide bezeichnen denselben Ton.</p>
+<div class="check"><b>Woran Sie merken, dass es geklappt hat:</b> Mindestens drei von vier Paaren lesen die Namen der Melodie und spielen sie richtig, und die Klasse bestätigt es mit einem Daumen nach oben. Außerdem zeichnen die meisten Kinder den Violinschlüssel auf der 2. Linie und nennen F und A als Nachbarn des G.</div>
+
+    <div class="intro ampliar"><p><b>Diese Stunden sind ein Ausgangspunkt.</b> Jede Lehrkraft kann die Beispiele passend für ihre eigene Klasse gestalten. Wir unsererseits werden weitere Themen für Stunden hinzufügen, je nach den Wünschen, die uns über das <a class="link" href="https://musicmotionsuite.com/contacto.html" target="_blank" rel="noopener">Kontaktformular</a> erreichen.</p></div>
+<div class="tarjeta">
+      <div class="tij">&#9986; &nbsp; ausschneiden und mit nach Hause nehmen</div>
+      <h2>Der Schlüssel zum Haus, zu Hause</h2>
+<p class="sub">Für Eltern · 10 Minuten pro Woche · keine Musikkenntnisse nötig</p>
+<p>Heute haben wir im Unterricht den Violinschlüssel kennengelernt: Seine Spirale markiert die Linie, auf der die Note G wohnt, und von dort aus können wir alle anderen benennen. Außerdem haben wir das älteste vollständige Lied der Welt kennengelernt. Spielen Sie diese Woche gemeinsam:</p>
+<ol>
+<li>Öffnen Sie das Keyboard auf dem Computer: <b>musicmotionsuite.com/apps/mmk-demo.html</b></li>
+<li><b>Das G und seine Nachbarn auf dem Boden:</b> Legen Sie die fünf Schnüre oder Bänder von letzter Woche wieder aus. Das Kind stellt sich auf die 2. Linie: „Hier wohnt das G.“ Sie sagen „A“ oder „F“; das Kind springt eine Stufe nach oben oder nach unten. Dann wechseln.</li>
+<li><b>Auf dem Keyboard:</b> Das Kind spielt <b>B</b> (G) und seine Nachbarn <b>N</b> (A) und <b>V</b> (F) und sagt jeweils den Namen.</li>
+<li><b>Das Lied im Stein:</b> Öffnen Sie <b>musicmotionsuite.com/suite/seikilos-ninos.html</b>. Das Kind erzählt Ihnen die Geschichte von Seikilos, und auf der letzten Seite hören Sie gemeinsam das Lied.</li>
+<li>Die Melodiemaschine: Öffnen Sie <b>musicmotionsuite.com/suite/tragamonedas.html</b> und drücken Sie <b>SPIN</b>. Suchen Sie alle Gs (auf der zweiten Linie, wo sich der Schlüssel einrollt). Mit <b>PRINT</b> können Sie die Melodie drucken und den Namen jeder Note darunterschreiben. Keine Anmeldung nötig.</li>
+</ol>
+    </div>
+  </main>
+  <footer class="doc-footer">
+    <span>musicmotionsuite.com</span>
+    <span>&copy; 2026 Music Motion</span>
+  </footer>
+</div>
+<script>/* nombres de las notas segun el idioma de la pagina (2026-10-07): el armado de idiomas no traduce
+   palabras de menos de tres letras, y en aleman la nota «B» es otra (Si = H) */
+(function(){var N={es:['Do','Re','Mi','Fa','Sol','La','Si'],en:['C','D','E','F','G','A','B'],fr:['Do','Ré','Mi','Fa','Sol','La','Si'],nl:['C','D','E','F','G','A','B'],de:['C','D','E','F','G','A','H']};
+var l=(document.documentElement.lang||'es').slice(0,2),n=N[l]||N.es;
+[].forEach.call(document.querySelectorAll('.nt[data-i]'),function(e){e.textContent=n[+e.getAttribute('data-i')];});})();</script>
+<script>(function(){/* 2026-10-07 contador de visitas: Cloudflare Web Analytics (sin cookies, sin datos personales). Solo en el sitio publicado: en local (file:// o localhost) no cuenta. */if(!/(^|\.)musicmotionsuite\.com$/.test(location.hostname))return;var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "ba1d6f58ae754b96862a9b11c409976a"}');document.head.appendChild(s);})();</script>
+<script>/* 2026-10-14 · teclado de tres filas: las letras siguen al tipo de teclado; cada idioma abre con el suyo */
+(function(){var L={QWERTY:{top:'QWERTYU',mid:'ASDFGHJ',low:'ZXCVBNM'},AZERTY:{top:'AZERTYU',mid:'QSDFGHJ',low:'WXCVBN,'},QWERTZ:{top:'QWERTZU',mid:'ASDFGHJ',low:'YXCVBNM'}};
+var lg=(document.documentElement.lang||'es').slice(0,2),cur=lg==='fr'||lg==='nl'||lg==='de'?'AZERTY':'QWERTY';
+function pon(k){cur=k;[].forEach.call(document.querySelectorAll('.k[data-r]'),function(e){e.textContent=L[k][e.getAttribute('data-r')][+e.getAttribute('data-j')];});
+[].forEach.call(document.querySelectorAll('.kbd3 .lay button'),function(b){b.textContent=b.getAttribute('data-lay');b.setAttribute('aria-pressed',b.getAttribute('data-lay')===k);});}
+[].forEach.call(document.querySelectorAll('.kbd3 .lay button'),function(b){b.addEventListener('click',function(){pon(b.getAttribute('data-lay'));});});pon(cur);})();</script>
+<!-- 2026-10-18 (Mario): desde la Clase 2, las lecciones son para cuentas que compraron créditos; la entrada es la misma de la suite (un crédito = un día). -->
+<script src="../../apps/mm-puerta.js" data-pagado="si"></script>
+</body>
+</html>

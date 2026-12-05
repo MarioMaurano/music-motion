@@ -68,11 +68,11 @@
 <section id="contacto">
   <!-- 2026-10-16 (Mario: «creo que va a ser más fácil trabajar sin representantes»): una sola página de contacto, la sede de Willebroek. La anterior (índice de representantes) y contacto-europa.html están en _HISTORY/contacto antes de sin-representantes 2026-10-16/; contacto-europa.html queda como redirección. -->
   <div class="eyebrow"><span class="tr">Kontakt</span></div>
-  <h2><span class="tr">Schreib uns: Wir antworten dir persönlich, in deiner Sprache</span></h2>
-  <p><span class="tr">Um die Suite zu nutzen, musst du niemandem schreiben: Sie ist online und öffnet sich im Browser. Der Kontakt ist für alles andere da: das Programm für Schulen und Konservatorien, eine Vorführung oder ein maßgeschneidertes Angebot.</span></p>
+  <h2><span class="tr">Schreiben Sie uns: Wir antworten Ihnen persönlich, in Ihrer Sprache</span></h2>
+  <p><span class="tr">Um die Suite zu nutzen, müssen Sie niemandem schreiben: Die Suite ist online und öffnet sich im Browser. Der Kontakt ist für alles andere da: das Programm für Schulen und Konservatorien, eine Vorführung oder ein maßgeschneidertes Angebot.</span></p>
 
 
-  <p><span class="tr">Mit dem Namen der Schule oder des Projekts, der Stadt und dem Land und einer Möglichkeit, dir zu antworten. Die Antwort kommt aus Willebroek, auf Niederländisch, Französisch, Englisch oder Spanisch.</span></p>
+  <p><span class="tr">Mit dem Namen der Schule oder des Projekts, der Stadt und dem Land und einer Möglichkeit, Ihnen zu antworten. Die Antwort kommt aus Willebroek, auf Niederländisch, Französisch, Englisch oder Spanisch.</span></p>
 
   <!-- La forma manda al Worker mm-pagos (/contacto), que valida y le pide a la planilla
        que anote el mensaje y avise por correo. El mailto: quedo descartado: 2026-09-17,
@@ -97,8 +97,8 @@
       </div>
     </div>
     <div class="pie">
-      <button type="submit"><span class="txt"><span class="tr">Die Nachricht senden</span></span></button>
-      <p class="nota"><span class="tr">Nur verwendet, um dir zu antworten. Keine Mailingliste, mit niemandem geteilt.</span></p>
+      <button type="submit"><span class="txt"><span class="tr">Nachricht senden</span></span></button>
+      <p class="nota"><span class="tr">Wird nur verwendet, um Ihnen zu antworten. Keine Mailingliste, keine Weitergabe an Dritte.</span></p>
     </div>
     <div class="aviso" role="status" aria-live="polite"></div>
   </form>
@@ -108,7 +108,7 @@
   </div>
 
   <!-- 2026-12-05 (Duarte): primero lo que gana quien escribe y el formulario; la ficha de la empresa, abajo, como dato de confianza -->
-  <h3><span class="tr">Wer dir antwortet</span></h3>
+  <h3><span class="tr">Wer Ihnen antwortet</span></h3>
   <p><span class="tr">Music Motion betreut alle Länder direkt von seinem Sitz in Belgien aus: Preise, Angebot und Rechnung kommen von dort.</span></p>
   <div class="ficha">
     <div class="retrato">
@@ -172,6 +172,6 @@
 // Vista local del PORTAL fuente (file://, carpeta portal\): la suite vive en ../website/.
 if(location.protocol==='file:'&&/\/portal\//i.test(location.pathname)){document.querySelectorAll('a[data-local]').forEach(function(a){a.href=a.getAttribute('data-local');});}
 </script>
-<script>/* armar-idiomas: site.js pone lang=es|en; aqui manda el idioma de la pagina */document.documentElement.setAttribute('lang','de');</script>
+<script>/* armar-idiomas: site.js pone lang=es|en; aqui manda el idioma de la pagina */document.documentElement.setAttribute('lang','de');document.documentElement.setAttribute('data-lang','de');</script>
 </body>
 </html>

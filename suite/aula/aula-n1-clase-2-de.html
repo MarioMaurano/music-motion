@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Hoch und tief, lang und kurz · Im Unterricht · Music Motion</title>
+<style>
+  :root {
+    --navy:#0e2934; --amber:#f0b03c; --gray:#454545; --lightgray:#9a9a9a;
+    --hilite:#d6e9f5; --paper:#ffffff; --bg:#eef1f3;
+    box-sizing:border-box;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--bg); font-family:Calibri, Arial, sans-serif;
+    color:#1a1a1a; -webkit-font-smoothing:antialiased;
+  }
+  .page {
+    max-width:900px; margin:24px auto; background:var(--paper);
+    padding:0; box-shadow:0 2px 18px rgba(0,0,0,0.12); border-radius:4px; overflow:hidden;
+  }
+  header.doc-header {
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 40px; border-bottom:3px solid var(--amber);
+  }
+  .logo { font-family:Georgia, serif; font-weight:bold; font-size:18px; color:var(--navy); }
+  .logo .delta { color:var(--amber); }
+  .logo .brand { font-family:Calibri, Arial, sans-serif; letter-spacing:1.5px; font-size:13px; margin-left:6px;}
+  .doc-title { font-style:italic; color:var(--gray); font-size:14px; }
+  main { padding:8px 40px 40px; }
+  h1.title { text-align:center; font-family:Georgia, serif; color:var(--navy); font-size:34px; margin:30px 0 6px; }
+  h2.exercise { font-family:Georgia, serif; font-style:italic; font-weight:bold; color:var(--navy); font-size:22px; margin:26px 0 10px; }
+  p.rights { font-size:13px; line-height:1.5; color:var(--gray); margin:-4px 0 18px; }
+  h2.section { text-align:center; font-family:Georgia, serif; color:var(--navy); font-size:24px; margin:40px 0 18px; }
+  p { font-size:15px; line-height:1.5; margin:10px 0; }
+  .tip b { color:#000; }
+  a.link { color:#2a6db5; word-break:break-all; }
+  img.shot { display:block; width:100%; border-radius:6px; margin:14px 0 18px; box-shadow:0 1px 8px rgba(0,0,0,.25); break-inside:avoid; }
+  ol, ul { font-size:15px; line-height:1.5; }
+  ol.alpha { list-style-type:lower-alpha; }
+  .caption { text-align:center; font-style:italic; color:var(--gray); font-size:13px; margin:8px 0 26px; }
+  table.extable { border-collapse:collapse; width:100%; margin-top:10px; table-layout:fixed; }
+  table.extable thead th {
+    background:var(--navy); color:#fff; font-size:14px; padding:8px 4px; border:1px solid var(--navy);
+  }
+  table.extable td { border:1px solid #999; vertical-align:top; padding:4px 2px; }
+  table.extable td.mcol {
+    text-align:center; vertical-align:middle; font-weight:bold; color:var(--navy);
+    font-size:16px; border:2px solid var(--navy); width:9%;
+  }
+  table.extable td.sub { text-align:center; width: 11.375%; border-top:2px solid var(--navy); border-bottom:2px solid var(--navy); border-left:none; border-right:none;}
+  table.extable td.subcell-end { border-right:2px solid var(--navy) !important; }
+  table.extable tr.grouprow td:nth-child(2) { border-left:2px solid var(--navy); }
+  table.extable tr.grouprow td:nth-child(6) { border-left:2px solid var(--navy); }
+  .ln { font-weight:bold; line-height:1.3; min-height:1em; }
+  .ln.hilite { background:var(--hilite); }
+  tr.grouprow { break-inside: avoid; page-break-inside: avoid; }
+  .congrats {
+    text-align:center; font-family:Georgia,serif; font-style:italic; font-weight:bold;
+    color:var(--navy); font-size:18px; border-top:2px solid var(--amber); padding-top:16px; margin-top:30px;
+  }
+  footer.doc-footer {
+    display:flex; justify-content:space-between; padding:14px 40px; border-top:1px solid #ccc;
+    font-size:13px; color:var(--lightgray);
+  }
+
+  /* ── Bloques de apoyo para el usuario no musico (2026-09-25) ── */
+  .intro { border:1px solid #cfdae1; background:#f8fbfd; border-radius:4px;
+    padding:14px 18px; margin:16px 0 22px; }
+  .intro p { margin:6px 0; font-size:15px; }
+  .leerbox { border:1px solid var(--navy); border-left:5px solid var(--amber);
+    background:#f8fbfd; border-radius:4px; padding:14px 18px; margin:18px 0 6px; }
+  .leerbox h3 { font-family:Georgia, serif; color:var(--navy); font-size:17px; margin:0 0 8px; }
+  .leerbox dl { display:grid; grid-template-columns:auto 1fr; gap:4px 14px; margin:0;
+    font-size:14.5px; line-height:1.45; }
+  .leerbox dt { font-weight:bold; color:var(--navy); white-space:nowrap; }
+  .leerbox dd { margin:0; }
+  .leerbox .ej { margin:12px 0 0; padding-top:10px; border-top:1px dashed #b9cdd8; font-size:14.5px; }
+  .check { background:#f1f7ef; border-left:5px solid #4d8b3f; border-radius:4px;
+    padding:10px 14px; margin:12px 0; font-size:14.5px; }
+  .check b { color:#2f5c26; }
+  .ojo { background:#fdf5e8; border-left:5px solid var(--amber); border-radius:4px;
+    padding:10px 14px; margin:12px 0; font-size:14.5px; }
+  .siguiente { text-align:center; font-size:14.5px; color:var(--gray); margin:6px 0 0; }
+  .teclas{display:flex;justify-content:center;gap:8px;margin:14px 0 6px;flex-wrap:wrap}
+  .tecla{width:62px;border:1px solid var(--navy);border-bottom-width:4px;border-radius:6px;text-align:center;padding:8px 0 6px;background:#fff6df;break-inside:avoid}
+  .tecla .k{font-family:Consolas,monospace;font-weight:bold;font-size:22px;color:var(--navy)}
+  .tecla .nt{font-family:Georgia,serif;font-size:16px;color:#24485a;margin-top:2px}
+  .teclas.mini .tecla{width:48px;padding:5px 0 4px}
+  .teclas.mini .tecla .k{font-size:17px} .teclas.mini .tecla .nt{font-size:13px}
+  /* 2026-10-14 · el teclado de tres filas, como en el Coach (QWERTY · AZERTY · QWERTZ) */
+  .kbd3{border:1px solid #c9d6de;border-radius:8px;padding:10px 12px 4px;margin:12px 0 8px;break-inside:avoid}
+  .kbd3 .lay{display:flex;gap:6px;justify-content:center;margin-bottom:4px}
+  .kbd3 .lay button{font:bold 12px Consolas,monospace;padding:4px 9px;border:1px solid var(--navy);border-radius:5px;background:#fff;color:var(--navy);cursor:pointer}
+  .kbd3 .lay button[aria-pressed="true"]{background:var(--navy);color:#fff}
+  .kbd3 .kname{display:block;text-align:center;font-size:13px;color:#3f4954;margin-top:6px}
+  .kbd3 .teclas{margin:4px 0 4px}
+  @media print{.kbd3 .lay button:not([aria-pressed="true"]){display:none}}
+  h2.section{break-after:avoid}
+  .pulsobox{border:1px solid var(--navy);border-left:5px solid var(--amber);background:#f8fbfd;border-radius:4px;padding:14px 18px;margin:18px 0}
+  .pulsobox h3{font-family:Georgia,serif;color:var(--navy);font-size:18px;margin:0 0 8px}
+  .pulsobox ol{margin:6px 0 0 0}
+  img.shot2{display:block;width:100%;border-radius:6px;margin:10px 0 6px;box-shadow:0 1px 8px rgba(0,0,0,.25)}
+  @media print { .intro, .leerbox, .check, .ojo { break-inside:avoid; } }
+  @media print {
+    body { background:#fff; }
+    .page { box-shadow:none; margin:0; max-width:100%; }
+    header.doc-header { position:running(pageHeader); }
+    footer.doc-footer { position:running(pageFooter); }
+    @page { margin:70px 50px 60px; }
+  }
+
+  /* teléfono (2026-09-30): nombres largos de archivo, la tabla y el pie caben en la pantalla; no toca la impresión */
+  @media screen and (max-width:640px){
+    code, kbd, .btn { overflow-wrap:anywhere; word-break:break-word; white-space:normal; }
+    table { max-width:100%; }
+    table.mov td:first-child { white-space:normal; }
+    footer.doc-footer { flex-direction:column; gap:4px; padding:14px 16px; text-align:left; }
+  }
+
+  /* ── Para el aula (2026-10-07) ── */
+  .pasos{counter-reset:paso;list-style:none;padding:0;margin:10px 0}
+  .pasos>li{counter-increment:paso;position:relative;padding:10px 14px 10px 54px;margin:10px 0;border:1px solid #cfdae1;border-radius:4px;background:#fff;break-inside:avoid}
+  .pasos>li::before{content:counter(paso);position:absolute;left:12px;top:10px;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:bold;display:grid;place-items:center;font-size:15px}
+  .pasos .min{float:right;color:var(--gray);font-size:13px;font-style:italic}
+  .pasos h3{margin:0 0 4px;font-family:Georgia,serif;color:var(--navy);font-size:17px}
+  .pasos p{margin:4px 0;font-size:14.5px}
+  .dice{font-style:italic;color:#24485a}
+  kbd{font-family:Consolas,monospace;background:#eef1f3;border:1px solid #b9cdd8;border-bottom-width:2px;border-radius:3px;padding:0 5px;font-size:13.5px;font-weight:bold;color:var(--navy)}
+  .tarjeta{border:2px dashed var(--navy);border-radius:8px;padding:18px 22px;margin:34px 0 10px;background:#fffdf6;break-inside:avoid;page-break-before:always}
+  .tarjeta .tij{font-size:13px;color:var(--gray);text-align:center;margin:-8px 0 10px;letter-spacing:1px}
+  .tarjeta h2{font-family:Georgia,serif;color:var(--navy);font-size:21px;margin:0 0 4px}
+  .tarjeta .sub{color:var(--gray);font-size:13.5px;margin:0 0 12px}
+  .tarjeta ol{font-size:15px}
+  .tarjeta .priv{font-size:13px;color:var(--gray);border-top:1px solid #e3d9b8;padding-top:8px;margin-top:12px}
+  @media print{body{background:#fff}.page{box-shadow:none;margin:0;max-width:none}}
+  /* Nivel 1 · Clase 2 (2026-10-15): el dibujo del sonido */
+  .dibujo{border:1px solid #c9d6de;border-radius:8px;padding:12px 14px 6px;margin:12px 0 8px;background:#fff;break-inside:avoid}
+  @media print{.pulsobox{break-inside:avoid}}
+  .dibujo svg{display:block;width:100%;height:auto}
+  .dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media screen and (max-width:640px){.dos{grid-template-columns:1fr}}
+</style>
+
+<!-- 2026-10-08 · icono de inicio: grupo web (ver _Brand/iconos-de-inicio.md) -->
+
+
+
+<meta name="theme-color" content="#07070e">
+<meta name="apple-mobile-web-app-title" content="Music Motion">
+<style>.mm-nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px max(14px,env(safe-area-inset-right,0px)) 8px max(14px,env(safe-area-inset-left,0px));background:#0e2934;font:600 14px/1.2 Lato,Calibri,Arial,sans-serif}.mm-nav a{color:#fff;text-decoration:none;padding:6px 10px;border-radius:6px;border:1px solid #33586a;white-space:nowrap}.mm-nav a:hover,.mm-nav a:focus-visible{background:#f0b03c;color:#0e2934;border-color:#f0b03c;outline:none}.mm-nav span{display:flex;gap:8px}.mm-nav a.off{visibility:hidden}@media print{.mm-nav{display:none}}</style></head>
+<body><nav class="mm-nav" aria-label="Programm"><a href="../../de/suite/ejercicios/index.html#nivel-1">&#9776; Programm</a><span><a href="../../de/suite/ejercicios/im-unterricht-stunde-1-de.html">&larr; Zurück</a><a href="aula-n1-clase-3-de.html">Weiter &rarr;</a></span></nav><script>/* 2026-11-10 (Mario): si la clase se abrió desde Conocer (?invitado=), «☰ Programa» vuelve a Conocer y no a la lista pública del sitio. Dura lo que dura la pestaña. */(function(){try{var q=/[?&]invitado=mmk7q4/.test(location.search);if(q)sessionStorage.setItem('mmDesdeConocer','1');if(!q&&sessionStorage.getItem('mmDesdeConocer')!=='1')return;var a=document.querySelector('.mm-nav > a');if(!a)return;var l=(document.documentElement.lang||'es').slice(0,2),T={es:'Conocer',en:'Discover',fr:'Découvrir',nl:'Kennismaken',de:'Kennenlernen'};if(!T[l])l='es';a.href=(/^\/website\//.test(location.pathname)?'/portal/conocer.html':'/conocer.html')+'#'+l;a.innerHTML='&#9776; '+T[l];}catch(e){}})();</script>
+<div class="page">
+  <header class="doc-header">
+    <div class="logo">m<span class="delta">&Delta;</span>m<span class="brand">MUSIC MOTION</span></div>
+    <div class="doc-title">Im Unterricht &mdash; Hoch und tief, lang und kurz</div>
+  </header>
+  <main>
+    <h1 class="title">Hoch und tief, lang und kurz</h1>
+    <h2 class="exercise">Stufe 1 · Stunde 2 · hoch und tief, lang und kurz</h2>
+    <p class="rights">Leitfaden für Lehrkräfte. &copy; 2026 Music Motion.</p>
+    <div class="intro"><p><b>Für:</b> Kinder von 8 bis 12 Jahren, die ganze Klasse. <b>Dauer:</b> 50 Minuten.</p>
+<p><b>Hauptziel:</b> Am Ende der Stunde liest jedes Paar eine Zeichnung aus drei oder vier Strichen an der Tafel (hoch oder tief, kurz oder lang) und spielt sie auf dem Keyboard; die Klasse zeigt einen Daumen nach oben, wenn es wie die Zeichnung geklungen hat.</p>
+<p><b>Nebenziele:</b> (1) mit dem Körper zeigen, ob ein Ton hoch oder tief ist; (2) mit dem Puls zählen, wie viele Klicks ein langer Ton dauert.</p>
+<p><b>Was Sie brauchen:</b> einen Computer mit Lautsprechern, die Tafel und, wenn vorhanden, einen Beamer. Es hilft, wenn Stunde 1 schon gemacht wurde. <b>Keine Musikkenntnisse nötig:</b> Das Keyboard macht die Arbeit; Sie leiten an.</p>
+<p><b>Ist ein Knopf nicht klar?</b> Die <a class="link" href="https://musicmotionsuite.com/de/suite/UserGuide.html" target="_blank" rel="noopener">Bedienungsanleitung</a> erklärt jeden mit Bildern. Oben gibt es ein Suchfeld: Tippen Sie zum Beispiel „pulse“, „drucken“ oder „wav“ ein.</p>
+<p><b>Vor der Stunde (10 Minuten, zu Hause): Üben Sie am Keyboard.</b> Im Unterricht muss Ihre Aufmerksamkeit bei den Kindern sein, nicht bei den Tasten. Wiederholen Sie diese Schritte, bis Sie sie ohne Blick in den Leitfaden können:</p>
+<ul style="margin:4px 0 6px"><li>Öffnen Sie <a class="link" href="https://musicmotionsuite.com/apps/mmk-demo.html" target="_blank" rel="noopener">das Cosmic Keyboard®</a>. Drücken Sie <kbd>W</kbd> und dann <kbd>U</kbd>: Der erste Ton ist tief, der zweite hoch.</li><li>Spielen Sie <kbd>W</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> <kbd>N</kbd> <kbd>,</kbd>, drücken Sie zweimal <kbd>←</kbd> und spielen Sie noch einmal: Die ganze Treppe geht nach unten. Drücken Sie zweimal <kbd>→</kbd>, um zur Mitte zurückzukehren.</li><li>Öffnen Sie das Metronom mit <b>pulse</b>, stellen Sie mit <b>tap</b> etwa 60 BPM ein, drücken Sie <b>start</b> und schalten Sie <b>click</b> ein, wie in Stunde 1. Lieber am Handy? <a class="link" href="https://musicmotionsuite.com/pulse/?lang=de" target="_blank" rel="noopener">Pulse</a> ist dasselbe Metronom, kostenlos: Tippen Sie im gewünschten Tempo auf den Kreis, und es läuft von selbst weiter.</li><li>Spielen Sie bei laufendem Metronom <kbd>W</kbd> und lassen Sie sofort los (ein Klick); halten Sie die Taste dann vier Klicks lang gedrückt. Der Ton dauert so lange, wie die Taste gedrückt bleibt.</li></ul></div>
+
+    <h2 class="section">Bevor wir anfangen: zwei Wörter aus der Musik</h2>
+<div class="pulsobox">
+<h3>Hoch und tief</h3>
+<p>Im Alltag sagt man „hoch“ und „runter“ oft für die Lautstärke: „Dreh die Musik runter.“ In der Musik nicht: <b>Hoch und tief beschreiben die Tonhöhe eines Klangs</b>. Ein <b>hoher</b> Ton ist dünn und hell, wie Vogelgesang oder ein Pfiff. Ein <b>tiefer</b> Ton ist dick und dunkel, wie Donner, eine große Trommel oder der Kontrabass im Orchester.</p>
+<p>Die Lautstärke ist etwas anderes: Ein Ton kann hoch und leise sein oder tief und laut. In dieser Stunde verändern wir die Lautstärke nicht.</p>
+</div>
+<div class="pulsobox">
+<h3>Lang und kurz</h3>
+<p>Ein Ton kann auch kurz oder lang dauern. Um zu messen, wie lange er dauert, nehmen wir den <b>Puls</b> aus Stunde 1: Ein <b>kurzer</b> Ton dauert einen Klick des Metronoms („ta“); ein <b>langer</b> Ton dauert mehrere Klicks („taaaa“). Auf dem Keyboard dauert der Ton so lange, wie die Taste gedrückt bleibt.</p>
+<p>Für das Metronom: <b>pulse</b>, ein langsames Tempo mit <b>tap</b> (etwa 60 BPM), <b>start</b> und <b>click</b>, wie in Stunde 1.</p>
+</div>
+
+<h2 class="section">Die Stunde Schritt für Schritt</h2>
+    <p style="font-size:14.5px">Die Stunde folgt fünf Phasen: das Ziel, was sie schon wissen, das Neue, die Anwendung und die Überprüfung des Ziels. <b>Bei jeder Aktivität machen Sie es zuerst vor, und die Klasse folgt Ihnen.</b></p>
+    <ol class="pasos"><li><span class="min">3 Min.</span><h3>Das Ziel</h3><p>Sagen Sie der Klasse, mit diesen oder ähnlichen Worten:</p><p class="dice">„Heute lernen wir, einen Ton zu zeichnen und eine Zeichnung zu spielen. Am Ende spielt jedes Paar auf dem Keyboard, was wir an die Tafel zeichnen.“</p><p>Schreiben Sie das Ziel an die Tafel: <b>Ich kann einen Ton zeichnen und eine Zeichnung spielen.</b></p></li><li><span class="min">5 Min.</span><h3>Was sie schon wissen: die Treppe und der Puls</h3><p>Spielen Sie bei langsamem Metronom <kbd>W</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> <kbd>N</kbd> <kbd>,</kbd>, eine Taste pro Klick. Die Klasse singt jeden Ton auf „a“ und hält den Puls mit den Füßen, wie in Stunde 1.</p><p class="dice">„Geht die Treppe nach oben oder nach unten? Wo fängt der tiefste Ton an?“</p></li><li><span class="min">17 Min.</span><h3>Neues: hoch und tief, lang und kurz</h3><ol style="margin:4px 0 8px;padding-left:22px"><li><b>Der Aufzug</b> (5 Min.). Spielen Sie einen tiefen Ton (<kbd>W</kbd>) und dann einen hohen (<kbd>U</kbd>, in der oberen Reihe). Zeigen Sie es zuerst selbst: <b>in die Hocke gehen</b> beim tiefen Ton, <b>aufrecht stehen mit erhobenen Armen</b> beim hohen. Dann einzelne Töne durcheinander: Die Klasse geht nach oben oder nach unten, je nachdem, was sie hört. Schwieriger: Spielen Sie <b>zwei Töne hintereinander</b>; geht der zweite nach oben oder nach unten? Die Klasse zeigt es mit der Hand.</li><li><b>Die singenden Gläser</b> (2 Min.). Füllen Sie vor der Stunde vier gleiche Gläser: eines voll, eines halb voll, eines zu einem Drittel und eines leer. Klopfen Sie in beliebiger Reihenfolge mit einem Löffel daran, und die Klasse macht den Aufzug: in die Hocke, wenn der Ton tief ist, aufrecht, wenn er hoch ist. Fragen Sie dann: „Welches Glas klingt am tiefsten?“ Es ist dasselbe Bild wie im Arbeitsheft „Meine kleine Musikgrammatik“ · Stufe 1, Kapitel 2.</li><li><b>Dasselbe Lied, oben und unten</b> (3 Min.). Spielen Sie die Treppe in der unteren Reihe. Drücken Sie zweimal <kbd>←</kbd> und spielen Sie noch einmal: Sie klingt viel tiefer. Drücken Sie viermal <kbd>→</kbd> (zweimal, um zur Mitte zurückzukehren, und zweimal mehr) und spielen Sie noch einmal: Jetzt ist sie sehr hoch. Es ist dieselbe Melodie, nur in einer anderen Höhe.</li><li><b>Lang und kurz</b> (7 Min.). Spielen Sie bei langsamem Metronom <kbd>W</kbd> und lassen Sie sofort los: Das ist ein <b>kurzer</b> Ton, ein Klick. Die Klasse klatscht einmal. Halten Sie dann <kbd>W</kbd> <b>vier Klicks</b> lang gedrückt: Das ist ein <b>langer</b> Ton. Die Klasse öffnet langsam die Arme, solange er klingt, und schließt sie, wenn er aufhört. Mischen Sie kurze und lange Töne ohne Vorwarnung; die Klasse zählt laut, wie viele Klicks jeder lange Ton dauert: zwei, drei oder vier.</li></ol><p class="dice">„Welches Tier wäre dieser Ton? Eine Maus oder ein Elefant? Welcher klingt wie ein Riese und welcher wie eine Fee?“</p></li><li><span class="min">20 Min.</span><h3>Anwendung: den Ton zeichnen und die Zeichnung spielen</h3><p><b>Den Ton zeichnen</b> (10 Min.). Zeichnen Sie in halber Höhe eine Linie an die Tafel: Das ist das „mittlere Stockwerk“. Ein <b>hoher</b> Ton wird über die Linie gezeichnet, ein <b>tiefer</b> darunter. Ein <b>kurzer</b> Ton ist ein kurzer Strich, ein <b>langer</b> ein langer Strich.</p><div class="dibujo"><svg viewBox="0 0 760 250" role="img" aria-label="Vier gezeichnete Töne: kurz und hoch, lang und hoch, kurz und tief, lang und tief">
+<rect x="1" y="1" width="758" height="248" rx="10" fill="#f8fbfd" stroke="#cfdae1"/>
+<line x1="40" y1="125" x2="720" y2="125" stroke="#cfdae1" stroke-dasharray="6 6"/>
+<text x="24" y="58" font-family="Georgia,serif" font-size="20" fill="#f0b03c" font-weight="bold">hoch ↑</text>
+<text x="24" y="226" font-family="Georgia,serif" font-size="20" fill="#f0b03c" font-weight="bold">tief ↓</text>
+<rect x="130" y="63" width="30" height="14" rx="7" fill="#0e2934"/><text x="145.0" y="100" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="20" fill="#24485a">kurz · hoch</text>
+<rect x="260" y="63" width="150" height="14" rx="7" fill="#0e2934"/><text x="335.0" y="100" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="20" fill="#24485a">lang · hoch</text>
+<rect x="470" y="173" width="30" height="14" rx="7" fill="#0e2934"/><text x="485.0" y="210" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="20" fill="#24485a">kurz · tief</text>
+<rect x="560" y="173" width="150" height="14" rx="7" fill="#0e2934"/><text x="635.0" y="210" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="20" fill="#24485a">lang · tief</text>
+</svg></div><p>Zuerst spielen Sie drei oder vier Töne, und ein Kind zeichnet an die Tafel, was es hört; die Klasse sagt, ob die Zeichnung stimmt. Wiederholen Sie das mit anderen Kindern.</p><p><b>Die Zeichnung spielen</b> (10 Min.). Jetzt andersherum. Zeigen Sie es zuerst selbst mit diesem Beispiel, bei laufendem Metronom: drei kurze Töne, die nach oben gehen, und ein langer Ton ganz unten.</p><div class="dibujo"><svg viewBox="0 0 760 170" role="img" aria-label="Beispiel zum Spielen: drei kurze Töne, die nach oben gehen, und ein langer Ton ganz unten">
+<rect x="1" y="1" width="758" height="168" rx="10" fill="#f8fbfd" stroke="#cfdae1"/>
+<line x1="40" y1="85" x2="720" y2="85" stroke="#cfdae1" stroke-dasharray="6 6"/>
+<rect x="90" y="118" width="34" height="14" rx="7" fill="#0e2934"/>
+<rect x="190" y="93" width="34" height="14" rx="7" fill="#0e2934"/>
+<rect x="290" y="68" width="34" height="14" rx="7" fill="#0e2934"/>
+<rect x="400" y="123" width="260" height="14" rx="7" fill="#0e2934"/>
+<text x="107" y="158" text-anchor="middle" font-family="Consolas,monospace" font-size="20" font-weight="bold" fill="#24485a">W</text>
+<text x="207" y="158" text-anchor="middle" font-family="Consolas,monospace" font-size="20" font-weight="bold" fill="#24485a">C</text>
+<text x="307" y="158" text-anchor="middle" font-family="Consolas,monospace" font-size="20" font-weight="bold" fill="#24485a">B</text>
+<text x="530" y="158" text-anchor="middle" font-family="Consolas,monospace" font-size="20" font-weight="bold" fill="#24485a">W · 4 Klicks</text>
+<text x="380" y="30" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="20" fill="#24485a">ta · ta · ta · taaaa</text>
+</svg></div><ol style="margin:4px 0 8px;padding-left:22px"><li>Ein Kind zeichnet drei oder vier Striche an die Tafel.</li><li>Ein Paar kommt an den Computer: Eines zeigt auf jeden Strich, das andere spielt ihn (untere Reihe für tief, obere Reihe für hoch; kurz ist ein Klick, lang sind mehrere Klicks).</li><li>Die Klasse zeigt einen Daumen nach oben, wenn es wie die Zeichnung geklungen hat. Wenn nicht, versucht es das Paar noch einmal.</li><li>Die Paare wechseln sich ab. Während ein Paar spielt, zeigen die anderen mit dem Körper, was sie hören: nach oben oder nach unten, Arme geschlossen oder offen.</li></ol><p>Diese Zeichnung ist die Großmutter der Partitur: In der nächsten Stunde werden die Striche zu Noten auf fünf Linien. So haben auch die Mönche im Mittelalter angefangen: Vor dem Notensystem zeichneten sie die Melodie mit kleinen Zeichen über den Wörtern, die nach oben und nach unten gingen; man nennt sie <b>Neumen</b>.</p></li><li><span class="min">5 Min.</span><h3>Das Ziel überprüfen</h3><p>Gehen Sie zurück zum Satz an der Tafel. Machen Sie eine letzte Zeichnung aus vier Strichen; die Paare, die noch nicht dran waren, spielen sie, und die Klasse zeigt einen Daumen nach oben, wenn es übereinstimmt.</p><p class="dice">„Woher wusstet ihr, ob ein Strich nach oben oder nach unten ging? Und ob er lang oder kurz war?“</p><p>Hören Sie sich die Antworten an: darauf hören, ob der Ton dünn oder dick ist, auf die Reihe des Keyboards schauen, die Klicks des Metronoms zählen.</p></li></ol>
+<div class="pulsobox"><h3>Mit der Melodiemaschine: nach oben, nach unten, lang und kurz</h3>
+<p>Zum Abschluss der Stunde oder als Einstieg in die nächste. Öffnen Sie <a class="link" href="https://musicmotionsuite.com/suite/tragamonedas.html?lang=de" target="_blank" rel="noopener">die Melodiemaschine</a>, stellen Sie das <b>Tempo</b> auf etwa 80 herunter und drücken Sie <b>SPIN</b>.</p>
+<ol style="margin:4px 0 6px;padding-left:22px">
+<li><b>Der Aufzug.</b> Drücken Sie <b>PLAY</b>: Die Klasse zeigt mit der Hand, ob die Melodie nach oben oder nach unten geht, wie beim Aufzug von heute.</li>
+<li><b>Lang und kurz.</b> Noch einmal <b>PLAY</b>: Jedes Mal, wenn ein langer Ton klingt, öffnet die Klasse langsam die Arme; bei den kurzen wird geklatscht.</li>
+<li><b>Die Zeichnung in der Maschine.</b> Zeigen Sie den Bildschirm: Jede Note steht höher oder tiefer auf fünf Linien, wie die Striche an der Tafel. In der nächsten Stunde lernen die Kinder, sie zu lesen.</li>
+<li><b>Nach oben oder nach unten?</b> Dieselbe Maschine hat das Spiel <a class="link" href="https://musicmotionsuite.com/suite/tragamonedas.html?lang=de#sube" target="_blank" rel="noopener">Nach oben oder nach unten?</a>: Zwei Töne erklingen, und die Klasse zeigt mit der Hand, ob der zweite nach oben oder nach unten geht. Es gibt zehn Runden, und die Töne liegen jedes Mal näher beieinander. Die Kinder spielen es auch in ihrem Arbeitsheft (Kapitel 2).</li></ol>
+<p>Mit <b>HOLD</b> behält die Klasse den Takt, der ihr am besten gefällt, und dreht weiter.</p></div>
+<div class="ojo"><b>Wenn es ihnen schwerfällt:</b><ul style="margin:6px 0 0;padding-left:20px"><li><b>Sie verwechseln hoch mit laut:</b> Singen Sie selbst denselben Ton, erst leise, dann laut: Es ist dieselbe Tonhöhe. Spielen Sie dann <kbd>W</kbd> und <kbd>U</kbd>: Das ist wirklich tief und hoch. Erinnern Sie sie daran: „Hoch und tief heißt dünn oder dick, nicht mehr oder weniger Lärm.“</li><li><b>Sie können zwei nahe Töne nicht unterscheiden:</b> Nehmen Sie weit auseinanderliegende Töne, <kbd>W</kbd> und <kbd>U</kbd>, und bringen Sie sie nach und nach näher zusammen. Bitten Sie die Kinder, zum Zuhören die Augen zu schließen.</li><li><b>Sie lassen die Taste zu früh los:</b> Zählen Sie die Klicks laut mit ihnen („eins, zwei, drei, vier“) und heben Sie am Ende selbst die Hand.</li><li><b>Die Zeichnung passt nicht zu dem, was sie spielen:</b> Spielen Sie sie langsam, Strich für Strich; nach jedem Ton sagt die Klasse, ob er nach oben oder nach unten ging, kurz oder lang war.</li></ul></div>
+
+    <h2 class="section">Die Tasten und ihre Töne</h2>
+<div class="kbd3"><div class="lay"><button type="button" data-lay="QWERTY">QWERTY</button><button type="button" data-lay="AZERTY">AZERTY</button><button type="button" data-lay="QWERTZ">QWERTZ</button></div><span class="kname">Oben · hohe Töne</span><div class="teclas"><div class="tecla"><div class="k" data-r="top" data-j="0">Q</div><div class="nt" data-i="0"></div></div><div class="tecla"><div class="k" data-r="top" data-j="1">W</div><div class="nt" data-i="1"></div></div><div class="tecla"><div class="k" data-r="top" data-j="2">E</div><div class="nt" data-i="2"></div></div><div class="tecla"><div class="k" data-r="top" data-j="3">R</div><div class="nt" data-i="3"></div></div><div class="tecla"><div class="k" data-r="top" data-j="4">T</div><div class="nt" data-i="4"></div></div><div class="tecla"><div class="k" data-r="top" data-j="5">Y</div><div class="nt" data-i="5"></div></div><div class="tecla"><div class="k" data-r="top" data-j="6">U</div><div class="nt" data-i="6"></div></div></div><span class="kname">In der Mitte</span><div class="teclas"><div class="tecla"><div class="k" data-r="mid" data-j="0">A</div><div class="nt" data-i="0"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="1">S</div><div class="nt" data-i="1"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="2">D</div><div class="nt" data-i="2"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="3">F</div><div class="nt" data-i="3"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="4">G</div><div class="nt" data-i="4"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="5">H</div><div class="nt" data-i="5"></div></div><div class="tecla"><div class="k" data-r="mid" data-j="6">J</div><div class="nt" data-i="6"></div></div></div><span class="kname">Unten · tiefe Töne</span><div class="teclas"><div class="tecla"><div class="k" data-r="low" data-j="0">Z</div><div class="nt" data-i="0"></div></div><div class="tecla"><div class="k" data-r="low" data-j="1">X</div><div class="nt" data-i="1"></div></div><div class="tecla"><div class="k" data-r="low" data-j="2">C</div><div class="nt" data-i="2"></div></div><div class="tecla"><div class="k" data-r="low" data-j="3">V</div><div class="nt" data-i="3"></div></div><div class="tecla"><div class="k" data-r="low" data-j="4">B</div><div class="nt" data-i="4"></div></div><div class="tecla"><div class="k" data-r="low" data-j="5">N</div><div class="nt" data-i="5"></div></div><div class="tecla"><div class="k" data-r="low" data-j="6">M</div><div class="nt" data-i="6"></div></div></div></div>
+<p class="caption">Die untere Reihe ist die tiefste, die obere die höchste; alle drei tragen dieselbe Treppe, von C bis H. Mit den Pfeiltasten <kbd>←</kbd> und <kbd>→</kbd> wechseln Sie die Oktave: Die ganze Treppe geht tiefer oder höher.</p>
+<p class="caption"><b>Notennamen:</b> C = Do · D = Re · E = Mi · F = Fa · G = Sol · A = La · H = Si. Manche Materialien verwenden die Silben: Beide bezeichnen denselben Ton.</p>
+<div class="check"><b>Woran Sie merken, dass es geklappt hat:</b> Mindestens drei von vier Paaren spielen die Zeichnung an der Tafel mit der richtigen Höhe und der richtigen Länge, und die Klasse bestätigt es mit einem Daumen nach oben. Außerdem zeigen die meisten Kinder mit dem Körper, ob ein Ton hoch oder tief ist, und zählen die Klicks eines langen Tons richtig.</div>
+
+    <div class="intro ampliar"><p><b>Diese Stunden sind ein Ausgangspunkt.</b> Jede Lehrkraft kann die Beispiele passend für ihre eigene Klasse gestalten. Wir unsererseits werden weitere Themen für Stunden hinzufügen, je nach den Wünschen, die uns über das <a class="link" href="https://musicmotionsuite.com/contacto.html" target="_blank" rel="noopener">Kontaktformular</a> erreichen.</p></div>
+<div class="tarjeta">
+      <div class="tij">&#9986; &nbsp; ausschneiden und mit nach Hause nehmen</div>
+      <h2>Zu Hause: nach oben und nach unten, lang und kurz</h2>
+<p class="sub">Für Eltern · 10 Minuten pro Woche · keine Musikkenntnisse nötig</p>
+<p>Heute haben wir im Unterricht gelernt, dass ein Ton hoch oder tief und lang oder kurz sein kann. Spielen Sie diese Woche gemeinsam:</p>
+<ol>
+<li>Öffnen Sie das Keyboard auf dem Computer: <b>musicmotionsuite.com/apps/mmk-demo.html</b></li>
+<li><b>Der Aufzug:</b> Eine Person spielt eine Taste der unteren Reihe (tief) oder der oberen Reihe (hoch); die andere geht in die Hocke oder streckt sich nach oben. Dann wechseln.</li>
+<li><b>Lang oder kurz:</b> Eine Person hält eine Taste eine Weile gedrückt oder lässt sofort los; die andere öffnet die Arme, solange der Ton dauert.</li>
+<li><b>Klangjäger:</b> Suchen Sie im Haus einen hohen Klang (eine Türklingel, einen Vogel), einen tiefen (die Waschmaschine, einen vorbeifahrenden Lastwagen), einen langen und einen kurzen. Zeichnen Sie sie wie im Unterricht: oben oder unten, ein kurzer oder ein langer Strich.</li>
+<li><b>Die Melodiemaschine:</b> Öffnen Sie <b>musicmotionsuite.com/suite/tragamonedas.html</b> und drücken Sie <b>SPIN</b> und <b>PLAY</b>. Geht die Melodie nach oben oder nach unten? Wo gibt es einen langen Ton? Mit <b>PRINT</b> können Sie die Melodie auf ein Blatt Papier drucken. Keine Anmeldung nötig.</li>
+<li><b>Der Spaziergang des Hündchens:</b> Öffnen Sie <b>musicmotionsuite.com/suite/tragamonedas.html#paseo</b>. Canelo geht im Puls der Melodie: Tippen Sie bei jedem Schritt auf <b>TAP HERE</b> (oder drücken Sie die Leertaste). Lassen Sie ihn nicht stolpern! Zuerst das Kind, dann der Erwachsene.</li>
+<li><b>Die singenden Gläser:</b> Füllen Sie mehrere gleiche Gläser mit unterschiedlich viel Wasser und klopfen Sie sanft mit einem Löffel daran. Welches klingt höher: das mit mehr Wasser oder das mit weniger?</li>
+</ol>
+    </div>
+  </main>
+  <footer class="doc-footer">
+    <span>musicmotionsuite.com</span>
+    <span>&copy; 2026 Music Motion</span>
+  </footer>
+</div>
+<script>/* nombres de las notas segun el idioma de la pagina (2026-10-07): el armado de idiomas no traduce
+   palabras de menos de tres letras, y en aleman la nota «B» es otra (Si = H) */
+(function(){var N={es:['Do','Re','Mi','Fa','Sol','La','Si'],en:['C','D','E','F','G','A','B'],fr:['Do','Ré','Mi','Fa','Sol','La','Si'],nl:['C','D','E','F','G','A','B'],de:['C','D','E','F','G','A','H']};
+var l=(document.documentElement.lang||'es').slice(0,2),n=N[l]||N.es;
+[].forEach.call(document.querySelectorAll('.nt[data-i]'),function(e){e.textContent=n[+e.getAttribute('data-i')];});})();</script>
+<script>(function(){/* 2026-10-07 contador de visitas: Cloudflare Web Analytics (sin cookies, sin datos personales). Solo en el sitio publicado: en local (file:// o localhost) no cuenta. */if(!/(^|\.)musicmotionsuite\.com$/.test(location.hostname))return;var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "ba1d6f58ae754b96862a9b11c409976a"}');document.head.appendChild(s);})();</script>
+<script>/* 2026-10-14 · teclado de tres filas: las letras siguen al tipo de teclado; cada idioma abre con el suyo */
+(function(){var L={QWERTY:{top:'QWERTYU',mid:'ASDFGHJ',low:'ZXCVBNM'},AZERTY:{top:'AZERTYU',mid:'QSDFGHJ',low:'WXCVBN,'},QWERTZ:{top:'QWERTZU',mid:'ASDFGHJ',low:'YXCVBNM'}};
+var lg=(document.documentElement.lang||'es').slice(0,2),cur=lg==='fr'||lg==='nl'||lg==='de'?'AZERTY':'QWERTY';
+function pon(k){cur=k;[].forEach.call(document.querySelectorAll('.k[data-r]'),function(e){e.textContent=L[k][e.getAttribute('data-r')][+e.getAttribute('data-j')];});
+[].forEach.call(document.querySelectorAll('.kbd3 .lay button'),function(b){b.textContent=b.getAttribute('data-lay');b.setAttribute('aria-pressed',b.getAttribute('data-lay')===k);});}
+[].forEach.call(document.querySelectorAll('.kbd3 .lay button'),function(b){b.addEventListener('click',function(){pon(b.getAttribute('data-lay'));});});pon(cur);})();</script>
+<!-- 2026-10-18 (Mario): desde la Clase 2, las lecciones son para cuentas que compraron créditos; la entrada es la misma de la suite (un crédito = un día). -->
+<script src="../../apps/mm-puerta.js" data-pagado="si"></script>
+</body>
+</html>
