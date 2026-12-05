@@ -196,6 +196,10 @@ footer.foot-bar .foot-brand b{font-family:var(--ff-display);font-weight:700;font
   letter-spacing:.5px;color:var(--brand-name)}
 footer.foot-bar .brand-logo-img{height:17px}
 footer.foot-bar .foot-id{font-family:var(--ff-mono);font-size:.82rem;letter-spacing:1px;color:var(--textm)}
+/* 2026-12-05 (Mario): «Novedades» en el pie se veía fuera de vista; ahora es un botón dorado */
+footer.foot-bar .foot-nov a{display:inline-block;padding:7px 16px;border:1.5px solid var(--gold);border-radius:999px;color:var(--gold)!important;font-size:.9rem;font-weight:600;text-decoration:none;transition:background .15s,color .15s}
+footer.foot-bar .foot-nov a::before{content:"✦ "}
+footer.foot-bar .foot-nov a:hover{background:var(--gold);color:var(--bg)!important}
 footer.foot-bar .foot-links{display:flex;gap:14px;flex-wrap:wrap;margin:0}
 footer.foot-bar .foot-links a{font-family:var(--ff-text);font-size:.92rem;letter-spacing:0;
   text-transform:none;color:var(--textm)}
